@@ -349,7 +349,6 @@ def articulo(a, todos):
     if a.get('fuentes'):
         fuentes = '<section class="fuentes"><h2>Fuentes</h2><ul>' + ''.join(f'<li><a href="{E(u)}" rel="noopener" target="_blank">{E(n)}</a></li>' for n, u in a['fuentes']) + f'</ul><p>Datos consultados el {fecha_larga(a["modificado"])}. Si alguna cifra ha cambiado, avísanos y la actualizamos.</p></section>'
     au = AUTORES[a.get('autor', 'wilson')]
-    autor_schema = AUTORES[a.get('autor_schema', a.get('autor', 'wilson'))]
     cta = a.get('cta', ['¿Quieres saber cuánto vale tu casa?', 'Valoración gratuita y sin compromiso, con datos de ventas de tu zona.', 'Pedir valoración'])
     rel_arts = [x for x in todos if x['slug'] != a['slug'] and x['categoria'] == a['categoria']][:2] or [x for x in todos if x['slug'] != a['slug']][:2]
     mig = [('Inicio', '/'), ('Blog', '/blog/'), (a['titulo_corto'] if a.get('titulo_corto') else a['titulo'], None)]
@@ -357,8 +356,8 @@ def articulo(a, todos):
             'image': WEB + a.get('imagen', '/assets/img/og-huspy.jpg'), 'datePublished': a['fecha'], 'dateModified': a['modificado'],
             'inLanguage': 'es-ES', 'mainEntityOfPage': WEB + url, 'wordCount': a['palabras'], 'articleSection': a['categoria'],
             'keywords': ', '.join(a.get('claves', [])),
-            'author': {'@id': WEB + autor_schema['url'] + '#persona', '@type': 'Person',
-                       'name': autor_schema['nombre'], 'url': WEB + autor_schema['url']},
+            'author': {'@id': WEB + au['url'] + '#persona', '@type': 'Person',
+                       'name': au['nombre'], 'url': WEB + au['url']},
             'publisher': {'@id': WEB + '/#organizacion'}, 'isPartOf': {'@id': WEB + '/blog/#blog'},
             **({'about': [{'@type': 'Place', 'name': p} for p in a['lugares']]} if a.get('lugares') else {}),
             **({'citation': [u for _, u in a['fuentes']]} if a.get('fuentes') else {})}

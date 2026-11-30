@@ -6,7 +6,6 @@
   "entradilla": "No hace falta reformar para vender bien. Con unos arreglos pequeños y una buena presentación, la casa se ve como lo que vale.",
   "categoria": "Vender",
   "autor": "alexandra",
-  "autor_schema": "wilson",
   "fecha": "2026-11-14",
   "claves": ["preparar casa para vender", "vender piso rápido", "consejos vender casa", "fotos para vender piso"],
   "respuesta": "Para vender antes y mejor, lo que más pesa es un <strong>precio realista desde el primer día</strong>. Después, la presentación: arreglar lo pequeño que se ve roto, despejar y ordenar, dar luz y hacer <strong>fotos profesionales</strong>. Son cambios baratos que cambian la primera impresión del comprador.",

@@ -6,7 +6,6 @@
   "entradilla": "Tenerlos preparados antes de poner el piso a la venta ahorra semanas y da confianza al comprador. Esta es la lista, ordenada por momentos.",
   "categoria": "Vender",
   "autor": "alexandra",
-  "autor_schema": "wilson",
   "fecha": "2026-11-14",
   "claves": ["documentos vender piso", "papeles para vender una casa", "certificado energético vender", "nota simple"],
   "lugares": ["Comunidad de Madrid"],

@@ -6,7 +6,6 @@
   "entradilla": "Además del precio, hay que contar impuestos y gastos que el banco no financia. Te los explicamos para que llegues a la notaría sin sorpresas.",
   "categoria": "Comprar",
   "autor": "alexandra",
-  "autor_schema": "wilson",
   "fecha": "2026-11-14",
   "claves": ["gastos comprar piso Madrid", "ITP Madrid 2026", "impuesto transmisiones patrimoniales Madrid", "ahorro para comprar casa"],
   "lugares": ["Comunidad de Madrid"],
