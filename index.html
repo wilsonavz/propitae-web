@@ -186,21 +186,21 @@ input,select,textarea,button{font:inherit;}
 <!-- NAV -->
 <header style="position: sticky; top: 0; z-index: 50; background: rgba(11,11,12,0.92); backdrop-filter: blur(12px); color: #FFFFFF; border-bottom: 1px solid rgba(255,255,255,0.08)">
 <div style="max-width: 1280px; margin: 0 auto; padding: 14px clamp(20px, 4vw, 56px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px">
-<a href="#inicio" aria-label="Propitae, inicio" style="display: flex; align-items: center; gap: 14px; text-decoration: none; padding: 6px 0">
+<a href="#inicio" aria-label="Wilson y Alexandra, inicio" style="display: flex; align-items: center; gap: 14px; text-decoration: none; padding: 6px 0">
 <img src="assets/img/huspy-blanco.svg" alt="Huspy" style="height: 22px; width: auto; display: block">
 <span class="byhuspy" style="display: flex; align-items: center; gap: 8px; border-left: 1px solid rgba(255,255,255,0.3); padding-left: 14px; color: #FFFFFF; font-size: 12px; font-weight: 500">Wilson y Alexandra</span>
 </a>
 <nav aria-label="Principal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 26px; font-size: 15px; font-weight: 500">
-<a class="navlink toplink" href="#vender" style="color: #FFFFFF; text-decoration: none; padding: 12px 0">Vender</a>
-<a class="navlink toplink" href="#personal-shopper" style="color: #FFFFFF; text-decoration: none; padding: 12px 0">Personal Shopper</a>
-<a class="navlink toplink" href="#financiar" style="color: #FFFFFF; text-decoration: none; padding: 12px 0">Financiación</a>
-<a class="navlink toplink" href="#nosotros" style="color: #FFFFFF; text-decoration: none; padding: 12px 0">Nosotros</a>
+<a class="navlink toplink" href="vender/" style="color: #FFFFFF; text-decoration: none; padding: 12px 0">Vender</a>
+<a class="navlink toplink" href="#comprar" style="color: #FFFFFF; text-decoration: none; padding: 12px 0">Comprar</a>
+<a class="navlink toplink" href="#nosotros" style="color: #FFFFFF; text-decoration: none; padding: 12px 0">Quiénes somos</a>
 <a class="navlink toplink" href="blog/" style="color: #FFFFFF; text-decoration: none; padding: 12px 0">Blog</a>
-<a class="btn" href="#contacto" style="background: #00A0DC; color: #0B0B0C; text-decoration: none; padding: 12px 22px; border-radius: 999px; font-weight: 700">Contactar</a>
+<a class="btn" href="vender/" style="background: #00A0DC; color: #0B0B0C; text-decoration: none; padding: 12px 22px; border-radius: 999px; font-weight: 700">Valora tu casa</a>
 </nav>
 </div>
 </header>
 
+<!-- HERO -->
 <!-- HERO -->
 <section id="inicio" style="background: #0B0B0C; color: #FFFFFF; position: relative; overflow: clip">
 <div aria-hidden="true" style="position: absolute; left: -180px; bottom: -220px; width: 520px; height: 520px; border-radius: 50%; background: radial-gradient(circle, rgba(0,160,220,0.28), rgba(0,160,220,0) 70%)"></div>
@@ -211,49 +211,21 @@ input,select,textarea,button{font:inherit;}
 Wilson y Alexandra · Asesores de Huspy en Madrid
 </p>
 <h1 style="margin: 0; font-weight: 800; font-size: clamp(44px, 6.6vw, 96px); line-height: 1.02; letter-spacing: -0.025em; text-transform: uppercase; display: flex; flex-direction: column; gap: 0.04em">
-<span style="display: block; animation: rise .9s .1s ease both">Vende, compra</span>
-<span style="display: block; animation: rise .9s .2s ease both">y financia</span>
-<span style="display: block; animation: rise .9s .3s ease both">tu casa</span>
-<span style="display: block; font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none; letter-spacing: -0.02em; font-size: 1.06em; color: #00A0DC; animation: rise .9s .4s ease both">con Huspy.</span>
+<span style="display: block; animation: rise .9s .1s ease both">Vende tu casa</span>
+<span style="display: block; font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none; letter-spacing: -0.02em; font-size: 1.06em; color: #00A0DC; animation: rise .9s .3s ease both">por lo que vale.</span>
 </h1>
-<p style="margin: 0; max-width: 540px; font-size: clamp(18px, 1.5vw, 20px); line-height: 1.55; color: #D9DCDF; animation: rise .9s .5s ease both">Llevamos tu operación en persona, de la primera visita a la notaría, con la red que vendió más de 2.300 casas el último año.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 14px; animation: rise .9s .6s ease both">
-<a class="btn" href="#contacto" style="background: #00A0DC; color: #0B0B0C; text-decoration: none; padding: 18px 30px; border-radius: 999px; font-size: 16px; font-weight: 700">Valora tu vivienda gratis</a>
-<a class="btn" href="#contacto" data-pick="comprar" style="border: 1px solid rgba(255,255,255,0.45); color: #FFFFFF; text-decoration: none; padding: 17px 30px; border-radius: 999px; font-size: 16px; font-weight: 600">Busco casa</a>
+<p style="margin: 0; max-width: 540px; font-size: clamp(18px, 1.5vw, 20px); line-height: 1.55; color: #D9DCDF; animation: rise .9s .5s ease both">Te decimos lo que vale con lo que se ha vendido de verdad en tu zona. Luego la vendemos nosotros, con la red de Huspy detrás, y antes de firmar conoces a quien la compra.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; animation: rise .9s .6s ease both">
+<a class="btn" href="vender/" style="background: #00A0DC; color: #0B0B0C; text-decoration: none; padding: 18px 30px; border-radius: 999px; font-size: 16px; font-weight: 700">Pide tu estudio de precio</a>
+<a href="#comprar" style="color: #FFFFFF; text-decoration: underline; text-underline-offset: 5px; padding: 17px 6px; font-size: 16px; font-weight: 600">¿Buscas casa o hipoteca?</a>
 </div>
+<p style="margin: 0; font-size: 14px; color: #BFC3C7; animation: rise .9s .7s ease both">Gratis y sin compromiso · Te llamamos en menos de 24 horas</p>
 </div>
 <div style="flex: 1 1 400px; min-width: 0; max-width: 500px; margin: 0 auto 18px; position: relative; animation: zoomin 1.1s .2s ease both">
 <div aria-hidden="true" style="position: absolute; top: 18px; left: 18px; right: -18px; bottom: -18px; border: 1.5px solid #00A0DC; border-radius: 999px 999px 32px 32px"></div>
 <div style="position: relative; border-radius: 999px 999px 32px 32px; overflow: clip; aspect-ratio: 4 / 5; background: #E9E4DF">
 <img class="para" src="assets/img/equipo-huspy.jpg" alt="Wilson Vásquez y Alexandra Pilapanta, asesores de Huspy" style="position: absolute; left: 0; top: -3%; width: 100%; height: 106%; object-fit: cover; object-position: 50% 50%; display: block; will-change: transform">
 </div>
-</div>
-</div>
-</section>
-
-<!-- HUSPY: LA RED QUE VENDE -->
-<section id="huspy" style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen)">
-<div style="background: #0B0B0C; color: #FFFFFF; border-radius: 32px; position: relative; overflow: clip">
-<img src="assets/img/madrid.jpg" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.22; display: block">
-<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,11,12,0.96) 30%, rgba(11,11,12,0.6))"></div>
-<div style="position: relative; padding: clamp(56px, 8vw, 104px) clamp(24px, 6vw, 88px); display: flex; flex-direction: column; gap: 56px">
-<div class="rv" style="display: flex; flex-direction: column; gap: 22px; max-width: 880px">
-<img src="assets/img/huspy-blanco.svg" alt="Huspy" style="height: 30px; width: auto; display: block; align-self: flex-start">
-<h2 style="margin: 0; font-size: clamp(34px, 4.8vw, 66px); line-height: 1; letter-spacing: -0.035em; font-weight: 700">La misma casa.<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none; color: #00A0DC">Otra forma de venderla.</span></h2>
-<p style="margin: 0; max-width: 660px; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.55; color: #D9DCDF">Huspy reúne lo que muy pocas inmobiliarias pueden ofrecer: tecnología propia, abogados, su propia firma de hipotecas y una red que enseña tu casa a compradores de toda España y de fuera. Nosotros lo ponemos a tu servicio en Madrid.</p>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0">
-<div class="rv sl" style="padding: 26px 24px 0 0; border-top: 2px solid #00A0DC; display: flex; flex-direction: column; gap: 6px"><span style="font-size: clamp(44px, 4.8vw, 64px); font-weight: 900; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums">+2.300</span><span style="font-size: 15px; font-weight: 600; text-transform: uppercase">Casas vendidas <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none; font-size: 1.2em">el último año</span></span></div>
-<div class="rv sl" style="padding: 26px 24px 0 0; border-top: 2px solid rgba(255,255,255,0.35); display: flex; flex-direction: column; gap: 6px"><span style="font-size: clamp(44px, 4.8vw, 64px); font-weight: 900; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums">+700</span><span style="font-size: 15px; font-weight: 600; text-transform: uppercase">Asesores <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none; font-size: 1.2em">en la red</span></span></div>
-<div class="rv sl" style="padding: 26px 24px 0 0; border-top: 2px solid rgba(255,255,255,0.35); display: flex; flex-direction: column; gap: 6px"><span style="font-size: clamp(44px, 4.8vw, 64px); font-weight: 900; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums">+180</span><span style="font-size: 15px; font-weight: 600; text-transform: uppercase">Agencias <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none; font-size: 1.2em">colaboradoras</span></span></div>
-</div>
-<ul class="rv" style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px">
-<li style="border: 1px solid rgba(255,255,255,0.25); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px; background: rgba(255,255,255,0.04)"><strong style="font-size: 19px; font-weight: 700">Compradores filtrados</strong><span style="font-size: 16px; line-height: 1.5; color: #D9DCDF">Antes de la visita sabemos si el comprador quiere tu casa y si puede pagarla. Entran menos curiosos y llegan mejores ofertas.</span></li>
-<li style="border: 1px solid rgba(255,255,255,0.25); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px; background: rgba(255,255,255,0.04)"><strong style="font-size: 19px; font-weight: 700">Comprador financiado</strong><span style="font-size: 16px; line-height: 1.5; color: #D9DCDF">Bayteca, la firma hipotecaria del grupo Huspy, estudia la financiación del comprador antes de que haga una oferta.</span></li>
-<li style="border: 1px solid rgba(255,255,255,0.25); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px; background: rgba(255,255,255,0.04)"><strong style="font-size: 19px; font-weight: 700">Tu casa, en todas partes</strong><span style="font-size: 16px; line-height: 1.5; color: #D9DCDF">Más de 30 portales, campañas en Meta y Google y fotografía profesional. Cada semana sabes cuánta gente la ha visto.</span></li>
-<li style="border: 1px solid rgba(255,255,255,0.25); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px; background: rgba(255,255,255,0.04)"><strong style="font-size: 19px; font-weight: 700">Equipo legal</strong><span style="font-size: 16px; line-height: 1.5; color: #D9DCDF">Ofertas, arras y escritura pasan por los abogados de Huspy. Y las arras van siempre a tu cuenta.</span></li>
-</ul>
-<p style="margin: 0; font-size: 13px; color: #BFC3C7">Cifras de la red Huspy en España.</p>
 </div>
 </div>
 </section>
@@ -285,177 +257,18 @@ Wilson y Alexandra · Asesores de Huspy en Madrid
 </div>
 </section>
 
-<!-- SERVICIOS -->
-<section id="servicios" style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen); display: flex; flex-direction: column; gap: var(--p-hueco-bloque)">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
-<h2 style="margin: 0; font-size: clamp(38px, 5vw, 70px); line-height: 1.04; letter-spacing: -0.04em; font-weight: 700">¿En qué te<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">podemos ayudar?</span></h2>
-<p style="margin: 0; max-width: 380px; font-size: 18px; line-height: 1.5; color: #44474C">Vender, comprar o financiar. Siempre con las mismas dos personas.</p>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
-<a class="lift rv" href="#vender" style="text-decoration: none; color: #0B0B0C; border: 1px solid #D5D9DD; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 18px; min-height: 300px; background: #FFFFFF">
-<span style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 14px; font-weight: 800; letter-spacing: 0.12em">01</span><span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 50%; background: #0B0B0C; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 20px">↗</span></span>
-<span style="font-size: 34px; font-weight: 700; letter-spacing: -0.025em; line-height: 1.05">Vender <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">tu casa</span></span>
-<span style="font-size: 17px; line-height: 1.5; color: #33363A; flex-grow: 1">Precio con ventas reales de tu zona y tu casa en más de 30 portales.</span>
-<span style="font-size: 15px; font-weight: 700; color: #007DB0">Para propietarios →</span>
-</a>
-<a class="lift rv d1" href="#personal-shopper" style="text-decoration: none; color: #0B0B0C; border: 1px solid #D5D9DD; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 18px; min-height: 300px; background: #FFFFFF">
-<span style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 14px; font-weight: 800; letter-spacing: 0.12em">02</span><span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 50%; background: #0B0B0C; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 20px">↗</span></span>
-<span style="font-size: 34px; font-weight: 700; letter-spacing: -0.025em; line-height: 1.05">Comprar <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">tu casa</span></span>
-<span style="font-size: 17px; line-height: 1.5; color: #33363A; flex-grow: 1">Solo ves casas que encajan contigo, y antes de firmar la revisamos por dentro.</span>
-<span style="font-size: 15px; font-weight: 700; color: #007DB0">Para compradores →</span>
-</a>
-<a class="lift rv d2" href="#financiar" style="text-decoration: none; color: #0B0B0C; border: 1px solid #D5D9DD; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 18px; min-height: 300px; background: #00A0DC">
-<span style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 14px; font-weight: 800; letter-spacing: 0.12em">03</span><span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 50%; background: #0B0B0C; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 20px">↗</span></span>
-<span style="font-size: 34px; font-weight: 700; letter-spacing: -0.025em; line-height: 1.05">Financiar <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">tu hipoteca</span></span>
-<span style="font-size: 17px; line-height: 1.5; color: #0B0B0C; flex-grow: 1">Hemos conseguido hipoteca a clientes a los que su banco se la había negado.</span>
-<span style="font-size: 15px; font-weight: 800">Financiación hipotecaria →</span>
-</a>
-</div>
-</section>
-
-<!-- HERRAMIENTAS -->
-<section id="vender" style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen); display: flex; flex-direction: column; gap: var(--p-hueco-bloque)">
-<div class="rv" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
-<div style="display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #007DB0">Vender tu casa</p>
-<h2 style="margin: 0; font-size: clamp(38px, 5vw, 70px); line-height: 1.04; letter-spacing: -0.035em; font-weight: 700">Lo que hace que tu casa<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">se venda antes.</span></h2>
-</div>
-<a class="btn" href="vender/" style="background: #0B0B0C; color: #FFFFFF; text-decoration: none; padding: 17px 28px; border-radius: 999px; font-size: 16px; font-weight: 700">Quiero vender mi casa</a>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
-<div class="lift rv" style="flex: 1 1 480px; min-width: 0; background: #0B0B0C; color: #FFFFFF; border: 1px solid transparent; border-radius: 24px; padding: clamp(28px, 4vw, 48px); display: flex; flex-direction: column; justify-content: space-between; gap: 28px; min-height: 340px; position: relative; overflow: clip">
-<div aria-hidden="true" style="position: absolute; right: -120px; bottom: -140px; width: 380px; height: 380px; border-radius: 50%; background: radial-gradient(circle, rgba(0,160,220,0.35), rgba(0,160,220,0) 70%)"></div>
-<span style="position: relative; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #BFC3C7">Tiempo medio de venta*</span>
-<div style="position: relative; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 18px">
-<span style="font-size: clamp(110px, 14vw, 190px); font-weight: 900; letter-spacing: -0.05em; line-height: 0.85; color: #00A0DC; font-variant-numeric: tabular-nums"><span class="count c60"><span class="lit">60</span></span></span>
-<span style="font-size: clamp(34px, 4vw, 54px); font-weight: 800; text-transform: uppercase; line-height: 1">días<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">de media.</span></span>
-</div>
-<p style="position: relative; margin: 0; font-size: 18px; line-height: 1.5; color: #D9DCDF; max-width: 460px">Con el plan Premium, tu casa sale al mercado lista para venderse.</p>
-</div>
-<div class="lift rv d1" style="flex: 1 1 380px; min-width: 0; background: #00A0DC; color: #0B0B0C; border: 1px solid transparent; border-radius: 24px; padding: clamp(28px, 4vw, 48px); display: flex; flex-direction: column; justify-content: space-between; gap: 28px; min-height: 340px">
-<span style="font-size: 13px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase">Máxima visibilidad</span>
-<div style="display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 18px">
-<span style="font-size: clamp(110px, 14vw, 190px); font-weight: 900; letter-spacing: -0.05em; line-height: 0.85; font-variant-numeric: tabular-nums"><span class="count c30"><span class="lit">+30</span></span></span>
-<span style="font-size: clamp(34px, 4vw, 54px); font-weight: 800; text-transform: uppercase; line-height: 1">portales</span>
-</div>
-<p style="margin: 0; font-size: 18px; line-height: 1.5; max-width: 420px">Tu vivienda publicada a la vez en más de 30 portales nacionales e internacionales.</p>
-</div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
-<div class="lift rv" style="flex: 1 1 200px; min-width: 0; border: 1px solid #D5D9DD; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF">
-<span style="width: 56px; height: 56px; border-radius: 16px; background: #0B0B0C; color: #00A0DC; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 20.5 7v10L12 21.5 3.5 17V7Z"/><path d="M3.5 7 12 11.5 20.5 7M12 11.5v10"/></svg></span>
-<strong style="font-size: 21px; font-weight: 800; letter-spacing: -0.01em">Tour 3D Matterport</strong>
-<span style="font-size: 16px; line-height: 1.5; color: #33363A">Recorren tu casa desde el móvil, y a la visita solo vienen los que ya la quieren.</span>
-</div>
-<div class="lift rv d1" style="flex: 1 1 200px; min-width: 0; border: 1px solid #D5D9DD; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF">
-<span style="width: 56px; height: 56px; border-radius: 16px; background: #0B0B0C; color: #00A0DC; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5h3l1.6-2.5h6.8L17 7.5h3a1 1 0 0 1 1 1V18a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8.5a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.6"/></svg></span>
-<strong style="font-size: 21px; font-weight: 800; letter-spacing: -0.01em">Foto, vídeo y planos</strong>
-<span style="font-size: 16px; line-height: 1.5; color: #33363A">Fotografía profesional, vídeo y planos de tu vivienda.</span>
-</div>
-<div class="lift rv d2" style="flex: 1 1 200px; min-width: 0; border: 1px solid #D5D9DD; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF">
-<span style="width: 56px; height: 56px; border-radius: 16px; background: #0B0B0C; color: #00A0DC; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3M16.5 6.5l2.5 2.5M14 9l2 2"/></svg></span>
-<strong style="font-size: 21px; font-weight: 800; letter-spacing: -0.01em">Compradores preaprobados</strong>
-<span style="font-size: 16px; line-height: 1.5; color: #33363A">Compradores con la hipoteca estudiada, para que la venta no se caiga en el banco.</span>
-</div>
-<div class="lift rv d3" style="flex: 1 1 200px; min-width: 0; border: 1px solid #D5D9DD; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF">
-<span style="width: 56px; height: 56px; border-radius: 16px; background: #0B0B0C; color: #00A0DC; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3Z"/></svg></span>
-<strong style="font-size: 21px; font-weight: 800; letter-spacing: -0.01em">Red internacional</strong>
-<span style="font-size: 16px; line-height: 1.5; color: #33363A">Tres de cada diez clientes de Huspy vienen de fuera de España.</span>
-</div>
-</div>
-<p style="margin: 0; font-size: 13px; color: #5A5F66">* Tiempo medio de venta con el plan Premium, según datos de la red Huspy.</p>
-</section>
-
-
-
-<!-- OPCIONES DE VENTA -->
-<section style="background: #F2F4F5">
-<div style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion) var(--p-margen) var(--p-seccion-media); display: flex; flex-direction: column; gap: var(--p-hueco-bloque)">
-<h2 style="margin: 0; font-size: clamp(36px, 4.8vw, 66px); line-height: 1; letter-spacing: -0.04em; font-weight: 700">Elige cómo<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">vender tu casa.</span></h2>
-<div style="background: #FFFFFF; border: 1.5px solid #D5D9DD; border-radius: 24px; padding: 26px 30px; display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-size: 15px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #007DB0">Los dos planes incluyen</p>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 12px 32px"><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Valoración de tu vivienda</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Nota simple</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Portales nacionales e internacionales</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Fotografía profesional y vídeo</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Apoyo legal y administrativo</span></li></ul>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 24px; align-items: start">
-<div style="background: #0B0B0C; color: #FFFFFF; border: 1.5px solid #0B0B0C; border-radius: 28px; padding: clamp(28px, 3.5vw, 44px); display: flex; flex-direction: column; gap: 20px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px"><h3 style="margin: 0; font-size: 30px; font-weight: 800; letter-spacing: -0.01em">PREMIUM</h3><span style="background: #00A0DC; color: #0B0B0C; font-size: 13px; font-weight: 800; padding: 7px 14px; border-radius: 999px">Recomendado</span></div>
-<p style="margin: 0; font-size: 20px; font-weight: 700">Tiempo medio de venta: <span style="color: #00A0DC">60 días</span></p>
-<p style="margin: 0; font-size: 16px; font-weight: 700; color: #BFC3C7">Además incluye:</p>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px"><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Tour 3D Matterport</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Planos de la vivienda</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Certificado energético</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Publicidad en redes sociales</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Difusión entre inversores</span></li></ul>
-<p style="margin: 6px 0 0; padding: 16px 18px; border-radius: 16px; background: rgba(0,160,220,0.14); border: 1px solid rgba(0,160,220,0.5); font-size: 17px; line-height: 1.45"><strong style="color: #00A0DC">Trabajamos tu casa al cien por cien,</strong> con toda la red de Huspy detrás.</p>
-</div>
-<div style="background: #FFFFFF; border: 1.5px solid #0B0B0C; border-radius: 28px; padding: clamp(28px, 3.5vw, 44px); display: flex; flex-direction: column; gap: 20px">
-<h3 style="margin: 0; font-size: 30px; font-weight: 800; letter-spacing: -0.01em">ESTÁNDAR</h3>
-<p style="margin: 0; font-size: 20px; font-weight: 700">Tiempo medio de venta: hasta 4 meses</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.5; color: #44474C">Todo lo necesario para que tu casa salga al mercado.</p>
-</div>
-</div>
-<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; border-top: 1.5px solid #0B0B0C; padding-top: 26px">
-<p style="margin: 0; font-size: 19px; line-height: 1.45; max-width: 640px"><strong>Lo vemos juntos en tu casa.</strong> Te enseñamos cada plan con números y eliges sin compromiso.</p>
-<a href="vender/" style="background: #0B0B0C; color: #FFFFFF; text-decoration: none; padding: 17px 28px; border-radius: 999px; font-size: 16px; font-weight: 700">Valora tu casa gratis</a>
-</div>
-</div>
-</section>
-
-<!-- PERSONAL SHOPPER -->
-<section id="personal-shopper" style="background: #F2F4F5">
-<div style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen) var(--p-seccion); display: flex; flex-direction: column; gap: var(--p-hueco-bloque)">
-<div class="rv" style="display: flex; flex-wrap: wrap; gap: 24px 72px; align-items: flex-end">
-<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #007DB0">Comprar</p>
-<h2 style="margin: 0; font-size: clamp(40px, 5.4vw, 76px); line-height: 1.04; letter-spacing: -0.04em; font-weight: 700">Personal Shopper<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">inmobiliario.</span></h2>
-</div>
-<p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 19px; line-height: 1.5; color: #33363A">Buscamos, visitamos y negociamos por ti.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
-<div class="lift rv d1" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1.5px solid #0B0B0C; border-radius: 28px; padding: clamp(28px, 3.5vw, 40px); display: flex; flex-direction: column; gap: 20px">
-<span style="font-size: 13px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #007DB0">Para inversores</span>
-<h3 style="margin: 0; font-size: clamp(26px, 2.6vw, 34px); line-height: 1.05; letter-spacing: -0.02em; font-weight: 800">Invierte <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">con los números claros.</span></h3>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
-<li style="display: flex; gap: 14px; align-items: flex-start; font-size: 17px; line-height: 1.45"><span aria-hidden="true" style="flex: 0 0 26px; height: 26px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; margin-top: 1px">✓</span><span>Estudio de rentabilidad: precio, alquiler estimado y gastos</span></li>
-<li style="display: flex; gap: 14px; align-items: flex-start; font-size: 17px; line-height: 1.45"><span aria-hidden="true" style="flex: 0 0 26px; height: 26px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; margin-top: 1px">✓</span><span>Oportunidades por debajo de precio de mercado</span></li>
-<li style="display: flex; gap: 14px; align-items: flex-start; font-size: 17px; line-height: 1.45"><span aria-hidden="true" style="flex: 0 0 26px; height: 26px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; margin-top: 1px">✓</span><span>Coste de la reforma antes de comprar</span></li>
-</ul>
-</div>
-<div class="lift rv" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1.5px solid #0B0B0C; border-radius: 28px; padding: clamp(28px, 3.5vw, 40px); display: flex; flex-direction: column; gap: 20px">
-<span style="font-size: 13px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #007DB0">Para compradores</span>
-<h3 style="margin: 0; font-size: clamp(26px, 2.6vw, 34px); line-height: 1.05; letter-spacing: -0.02em; font-weight: 800">Sin tiempo o sin experiencia <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">para buscar por tu cuenta.</span></h3>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
-<li style="display: flex; gap: 14px; align-items: flex-start; font-size: 17px; line-height: 1.45"><span aria-hidden="true" style="flex: 0 0 26px; height: 26px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; margin-top: 1px">✓</span><span>Hacemos la primera visita por ti y te contamos lo que las fotos no enseñan</span></li>
-<li style="display: flex; gap: 14px; align-items: flex-start; font-size: 17px; line-height: 1.45"><span aria-hidden="true" style="flex: 0 0 26px; height: 26px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; margin-top: 1px">✓</span><span>Negociamos el precio y las condiciones en tu nombre</span></li>
-</ul>
-</div>
-<div class="lift rv d2" style="flex: 1 1 320px; min-width: 0; background: #0B0B0C; color: #FFFFFF; border: 1.5px solid #0B0B0C; border-radius: 28px; padding: clamp(28px, 3.5vw, 40px); display: flex; flex-direction: column; gap: 20px">
-<span style="font-size: 13px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #00A0DC">Lo que nos diferencia</span>
-<h3 style="margin: 0; font-size: clamp(26px, 2.6vw, 34px); line-height: 1.05; letter-spacing: -0.02em; font-weight: 800">Revisamos la casa <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">por dentro.</span></h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.5; color: #D9DCDF">Wilson es Técnico Superior en Proyectos de Edificación. Antes de que firmes, entra contigo y te dice qué está bien, qué falla y cuánto costaría arreglarlo.</p>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
-<li style="display: flex; gap: 14px; align-items: flex-start; font-size: 17px; line-height: 1.45"><span aria-hidden="true" style="flex: 0 0 26px; height: 26px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; margin-top: 1px">✓</span><span>Instalación eléctrica</span></li>
-<li style="display: flex; gap: 14px; align-items: flex-start; font-size: 17px; line-height: 1.45"><span aria-hidden="true" style="flex: 0 0 26px; height: 26px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; margin-top: 1px">✓</span><span>Estado de conservación y calidades</span></li>
-<li style="display: flex; gap: 14px; align-items: flex-start; font-size: 17px; line-height: 1.45"><span aria-hidden="true" style="flex: 0 0 26px; height: 26px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; margin-top: 1px">✓</span><span>Qué habría que arreglar</span></li>
-</ul>
-</div>
-</div>
-<a href="#contacto" data-pick="shopper" class="btn" style="align-self: flex-start; background: #0B0B0C; color: #FFFFFF; text-decoration: none; padding: 17px 28px; border-radius: 999px; font-size: 16px; font-weight: 700">Quiero mi Personal Shopper</a>
-</div>
-</section>
-
-<!-- FINANCIACIÓN -->
-<section id="financiar" style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen); scroll-snap-align: center">
-<div style="background: #0B0B0C; color: #FFFFFF; border-radius: 32px; padding: clamp(56px, 8vw, 104px) clamp(24px, 6vw, 88px); display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: center; position: relative; overflow: clip">
-<div aria-hidden="true" style="position: absolute; right: -160px; top: -160px; width: 480px; height: 480px; border-radius: 50%; background: radial-gradient(circle, rgba(0,160,220,0.30), rgba(0,160,220,0) 70%)"></div>
-<div style="position: relative; flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #00A0DC">Financiación hipotecaria</p>
-<h2 style="margin: 0; font-size: clamp(36px, 4.8vw, 66px); line-height: 1.04; letter-spacing: -0.04em; font-weight: 700">Tu hipoteca,<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">aunque te la hayan negado.</span></h2>
-<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #D9DCDF">Estudiamos tu caso con Bayteca, la firma hipotecaria del grupo Huspy, y con los bancos con los que trabajamos.</p>
-<a href="#contacto" data-pick="financiar" style="align-self: flex-start; background: #00A0DC; color: #0B0B0C; text-decoration: none; padding: 17px 28px; border-radius: 999px; font-size: 16px; font-weight: 700">Estudiar mi hipoteca</a>
-</div>
-<ul style="position: relative; flex: 1 1 380px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
-<li style="border: 1px solid rgba(255,255,255,0.25); border-radius: 20px; padding: 20px 22px; display: flex; gap: 18px; align-items: center; background: rgba(255,255,255,0.03)"><span aria-hidden="true" style="font-size: 32px; font-weight: 800; line-height: 1; color: #00A0DC">+</span><span style="font-size: 18px; line-height: 1.4">Estudio de tu capacidad de compra <strong style="background: #00A0DC; color: #0B0B0C; padding: 2px 10px; border-radius: 999px; font-size: 15px; font-weight: 800; white-space: nowrap">GRATUITO</strong></span></li>
-<li style="border: 1px solid rgba(255,255,255,0.25); border-radius: 20px; padding: 20px 22px; display: flex; gap: 18px; align-items: center; background: rgba(255,255,255,0.03)"><span aria-hidden="true" style="font-size: 32px; font-weight: 800; line-height: 1; color: #00A0DC">+</span><span style="font-size: 18px; line-height: 1.4">Comparamos ofertas de varios bancos</span></li>
-<li style="border: 1px solid rgba(255,255,255,0.25); border-radius: 20px; padding: 20px 22px; display: flex; gap: 18px; align-items: center; background: rgba(255,255,255,0.03)"><span aria-hidden="true" style="font-size: 32px; font-weight: 800; line-height: 1; color: #00A0DC">+</span><span style="font-size: 18px; line-height: 1.4">Nos encargamos de la gestión con el banco</span></li>
-<li style="border: 1px solid rgba(255,255,255,0.25); border-radius: 20px; padding: 20px 22px; display: flex; gap: 18px; align-items: center; background: rgba(255,255,255,0.03)"><span aria-hidden="true" style="font-size: 32px; font-weight: 800; line-height: 1; color: #00A0DC">+</span><span style="font-size: 18px; line-height: 1.4">Sabes lo que vas a firmar antes de llegar al notario</span></li>
-</ul>
+<!-- QUÉ PASA DESPUÉS -->
+<section id="pasos" style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen); display: flex; flex-direction: column; gap: 40px">
+<h2 style="margin: 0; font-size: clamp(34px, 4.6vw, 60px); line-height: 1.04; letter-spacing: -0.035em; font-weight: 700">Qué pasa <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">cuando nos escribes.</span></h2>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 28px 32px">
+<li style="border-top: 2px solid #0B0B0C; padding-top: 20px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none; font-size: 40px; line-height: 1; color: #007DB0">1</span><strong style="font-size: 21px; font-weight: 800">Te llamamos</strong><span style="font-size: 17px; line-height: 1.5; color: #44474C">En menos de 24 horas, para conocer tu casa y lo que necesitas.</span></li>
+<li style="border-top: 2px solid #0B0B0C; padding-top: 20px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none; font-size: 40px; line-height: 1; color: #007DB0">2</span><strong style="font-size: 21px; font-weight: 800">Vemos tu casa</strong><span style="font-size: 17px; line-height: 1.5; color: #44474C">Wilson es Técnico Superior en Proyectos de Edificación: vemos lo que suma valor y lo que conviene arreglar antes de vender.</span></li>
+<li style="border-top: 2px solid #0B0B0C; padding-top: 20px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none; font-size: 40px; line-height: 1; color: #007DB0">3</span><strong style="font-size: 21px; font-weight: 800">Te damos el estudio</strong><span style="font-size: 17px; line-height: 1.5; color: #44474C">Con las ventas reales de tu zona y las cuentas a la vista.</span></li>
+<li style="border-top: 2px solid #0B0B0C; padding-top: 20px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none; font-size: 40px; line-height: 1; color: #007DB0">4</span><strong style="font-size: 21px; font-weight: 800">Decides tú</strong><span style="font-size: 17px; line-height: 1.5; color: #44474C">Te explicamos cómo trabajaríamos tu venta y nuestros honorarios. Si no te ayudamos a vender, no pagas.</span></li>
+</ol>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; border-top: 1px solid #D5D9DD; padding-top: 28px">
+<p style="margin: 0; font-size: 18px; line-height: 1.5; max-width: 640px"><strong>Detrás, la red de Huspy:</strong> más de 2.300 casas vendidas el último año, más de 30 portales y abogados que revisan ofertas, arras y escritura.</p>
+<a class="btn" href="vender/" style="background: #0B0B0C; color: #FFFFFF; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-size: 16px; font-weight: 700">Pide tu estudio de precio</a>
 </div>
 </section>
 
@@ -482,52 +295,28 @@ Wilson y Alexandra · Asesores de Huspy en Madrid
 </div>
 </section>
 
+<!-- COMPRAR Y FINANCIAR -->
+<section id="comprar" style="background: #F2F4F5">
+<div style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen); display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-size: clamp(32px, 4vw, 52px); line-height: 1.05; letter-spacing: -0.03em; font-weight: 700">¿Vas a comprar? <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">También te ayudamos.</span></h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px">
+<a class="lift" href="cita/" style="background: #FFFFFF; border: 1px solid #D5D9DD; border-radius: 24px; padding: 30px; text-decoration: none; color: #0B0B0C; display: flex; flex-direction: column; gap: 12px"><strong style="font-size: 23px; font-weight: 800">Buscamos casa por ti</strong><span style="font-size: 17px; line-height: 1.5; color: #44474C">Solo ves las que encajan contigo, negociamos el precio y, antes de que firmes, Wilson entra contigo y te dice qué está bien, qué falla y cuánto costaría arreglarlo. También para inversores, con la rentabilidad calculada.</span><span style="font-weight: 700; color: #007DB0">Pide una llamada →</span></a>
+<a class="lift" href="cita/" style="background: #FFFFFF; border: 1px solid #D5D9DD; border-radius: 24px; padding: 30px; text-decoration: none; color: #0B0B0C; display: flex; flex-direction: column; gap: 12px"><strong style="font-size: 23px; font-weight: 800">Tu hipoteca</strong><span style="font-size: 17px; line-height: 1.5; color: #44474C">Estudiamos gratis cuánto puedes pedir y comparamos ofertas de varios bancos con Bayteca, la firma hipotecaria del grupo Huspy. Sabes lo que vas a firmar antes de llegar al notario.</span><span style="font-weight: 700; color: #007DB0">Estudiar mi caso →</span></a>
+</div>
+</div>
+</section>
+
 <!-- CONTACTO -->
-<section id="contacto" style="scroll-snap-align: center; max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen) var(--p-seccion); display: flex; flex-wrap: wrap; gap: 48px 72px">
-<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<h2 style="margin: 0; font-size: clamp(38px, 4.8vw, 66px); line-height: 1.04; letter-spacing: -0.04em; font-weight: 700">Hablemos<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">de tu casa.</span></h2>
-<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #33363A">Cuéntanos qué necesitas y te llamamos en menos de 24 horas. La primera valoración es gratis.</p>
-<div style="display: flex; align-items: center; gap: 0">
-<img src="assets/img/wilson.webp" alt="" style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; object-position: 50% 10%; border: 3px solid #FFFFFF; background: #E6F5FB; display: block">
-<img src="assets/img/alexandra.webp" alt="" style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; object-position: 50% 10%; border: 3px solid #FFFFFF; background: #E6F5FB; margin-left: -16px; display: block">
-<span style="margin-left: 14px; font-size: 16px; font-weight: 600">Wilson y Alexandra te atienden personalmente</span>
+<section id="contacto" style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen) var(--p-seccion); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px 72px">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.04; letter-spacing: -0.035em; font-weight: 700">Hablemos <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">de tu casa.</span></h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #44474C">Llámanos, escríbenos por WhatsApp o dinos cuándo te viene bien y te llamamos nosotros.</p>
 </div>
-<div style="display: flex; flex-direction: column; gap: 0; font-size: 18px">
-<a href="tel:+34665288919" style="text-decoration: none; display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid #D5D9DD; padding: 16px 0"><span style="color: #44474C">Teléfono</span><strong>665 288 919</strong></a>
-<a href="mailto:hola@propitae.es" style="text-decoration: none; display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid #D5D9DD; padding: 16px 0"><span style="color: #44474C">Email</span><strong>hola@propitae.es</strong></a>
-<a href="https://wa.me/34665288919?text=Hola%2C%20os%20escribo%20desde%20la%20web%20propitae.es%20y%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" style="text-decoration: none; display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid #D5D9DD; border-bottom: 1px solid #D5D9DD; padding: 16px 0"><span style="color: #44474C">WhatsApp</span><strong style="color: #007DB0">Escríbenos →</strong></a>
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 12px">
+<a class="btn" href="tel:+34665288919" style="background: #0B0B0C; color: #FFFFFF; text-decoration: none; padding: 18px 26px; border-radius: 999px; font-size: 17px; font-weight: 700; text-align: center">Llamar al 665 288 919</a>
+<a class="btn" href="https://wa.me/34665288919?text=Hola%2C%20os%20escribo%20desde%20la%20web%20propitae.es%20y%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" style="border: 1.5px solid #0B0B0C; color: #0B0B0C; text-decoration: none; padding: 17px 26px; border-radius: 999px; font-size: 17px; font-weight: 700; text-align: center">Escribir por WhatsApp</a>
+<a href="cita/" style="text-align: center; padding: 10px; font-size: 16px; font-weight: 600">Prefiero que me llaméis →</a>
 </div>
-</div>
-<!-- FORMULARIO: envía a hola@propitae.es mediante FormSubmit (formsubmit.co).
-     La primera vez, FormSubmit manda un email de activación a hola@propitae.es: hay que confirmarlo. -->
-<form id="form-contacto" action="https://formsubmit.co/hola@propitae.es" method="POST" style="flex: 1 1 460px; min-width: 0; border: 1.5px solid #0B0B0C; border-radius: 28px; padding: clamp(24px, 3.5vw, 44px); display: flex; flex-direction: column; gap: 20px; box-shadow: 12px 12px 0 #00A0DC">
-<input type="hidden" name="_subject" value="Nueva consulta desde propitae.es">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="_next" value="https://propitae.es/gracias/">
-<input type="hidden" name="origen" value="Formulario de la web propitae.es">
-<input type="hidden" name="motivo" value="Vender">
-<div class="campo-trampa" aria-hidden="true"><label>No rellenes este campo<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
-<fieldset style="border: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
-<legend style="font-size: 16px; font-weight: 800; padding: 0; margin-bottom: 12px">¿Qué quieres hacer?</legend>
-<div style="display: flex; flex-wrap: wrap; gap: 10px">
-<button type="button" class="motivo on" data-motivo="vender" aria-pressed="true" style="cursor: pointer; border-radius: 999px; padding: 12px 22px; font-size: 16px; font-weight: 700; border: 1.5px solid #0B0B0C">Vender</button>
-<button type="button" class="motivo" data-motivo="comprar" aria-pressed="false" style="cursor: pointer; border-radius: 999px; padding: 12px 22px; font-size: 16px; font-weight: 700; border: 1.5px solid #0B0B0C">Comprar</button>
-<button type="button" class="motivo" data-motivo="financiar" aria-pressed="false" style="cursor: pointer; border-radius: 999px; padding: 12px 22px; font-size: 16px; font-weight: 700; border: 1.5px solid #0B0B0C">Financiar</button>
-<button type="button" class="motivo" data-motivo="shopper" aria-pressed="false" style="cursor: pointer; border-radius: 999px; padding: 12px 22px; font-size: 16px; font-weight: 700; border: 1.5px solid #0B0B0C">Personal Shopper</button>
-</div>
-</fieldset>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 600">Nombre<input type="text" name="nombre" placeholder="Tu nombre" required autocomplete="name" maxlength="80" style="border: 1px solid #8A8F95; border-radius: 14px; padding: 15px 16px; font-size: 16px; font-weight: 400"></label>
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 600">Teléfono<input type="tel" name="telefono" placeholder="600 000 000" autocomplete="tel" maxlength="20" style="border: 1px solid #8A8F95; border-radius: 14px; padding: 15px 16px; font-size: 16px; font-weight: 400"></label>
-</div>
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 600">Email (opcional)<input type="email" name="email" placeholder="tu@email.com" autocomplete="email" maxlength="120" style="border: 1px solid #8A8F95; border-radius: 14px; padding: 15px 16px; font-size: 16px; font-weight: 400"></label>
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 600">Mensaje (opcional)<textarea name="mensaje" rows="4" maxlength="2000" placeholder="Dirección aproximada, tipo de vivienda, qué buscas…" style="border: 1px solid #8A8F95; border-radius: 14px; padding: 15px 16px; font-size: 16px; font-weight: 400; resize: vertical"></textarea></label>
-<label style="display: flex; align-items: flex-start; gap: 10px; font-size: 14px; line-height: 1.4; color: #44474C"><input type="checkbox" name="privacidad" value="Acepta" required style="margin-top: 3px"> Acepto la <a href="privacidad/">política de privacidad</a> y que me contactéis para responder a mi consulta.</label>
-<label style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; font-size: 15px; font-weight: 600">Para evitar spam: ¿cuánto es <span id="suma-a">3</span> + <span id="suma-b">4</span>?<input type="text" name="verificacion" inputmode="numeric" pattern="[0-9]{1,2}" required autocomplete="off" aria-describedby="form-estado" style="width: 80px; border: 1px solid #8A8F95; border-radius: 14px; padding: 12px 14px; font-size: 16px; font-weight: 400"></label>
-<p id="form-estado" class="form-estado" role="status" aria-live="polite" hidden></p>
-<button type="submit" style="background: #0B0B0C; color: #FFFFFF; border: none; border-radius: 999px; padding: 18px 28px; font-size: 17px; font-weight: 700; cursor: pointer">Enviar consulta</button>
-</form>
 </section>
 
 <!-- FOOTER -->
@@ -561,6 +350,5 @@ Wilson y Alexandra · Asesores de Huspy en Madrid
 
 
 <script src="assets/js/site.js" defer></script>
-<script src="assets/js/main.js" defer></script>
 </body>
 </html>
