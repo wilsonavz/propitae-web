@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
-      - run: pip install markdown
+      - run: pip install markdown Pillow
       - run: python3 tools/generar.py
       - name: Guardar las páginas generadas
         run: |

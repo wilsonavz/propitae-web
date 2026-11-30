@@ -6,12 +6,13 @@ Crea a partir de datos:
   - el blog       blog/index.html y un artículo por archivo de tools/blog/*.md
   - sitemap.xml, llms.txt y llms-full.txt (para buscadores y asistentes de IA)
 
-Uso:  python3 tools/generar.py      (necesita la librería «markdown»: pip install markdown)
+Uso:  python3 tools/generar.py      (dependencias: pip install markdown Pillow)
 Lo ejecuta solo la acción de GitHub al cambiar los datos. Las páginas generadas
 no se editan a mano: se cambian los datos y se vuelve a generar.
 """
 import json, re, html, datetime, pathlib, unicodedata
 import markdown
+from PIL import Image
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 WEB = 'https://propitae.es'
@@ -67,8 +68,10 @@ def migas_html(items, depth, claro=False):
 
 
 # ---------------------------------------------------------------- piezas comunes
-def cabeza(depth, titulo, desc, url, imagen='/assets/img/og-huspy.jpg', robots='index, follow, max-image-preview:large', datos=(), tipo='website', extra=''):
+def cabeza(depth, titulo, desc, url, imagen='/assets/img/og-huspy.jpg', robots='index, follow, max-image-preview:large', datos=(), tipo='website', extra='', serif=True):
     r = rel(depth)
+    preload_serif = (f'\n<link rel="preload" href="{r}assets/fonts/instrument-serif-latin-400-italic.woff2"'
+                     ' as="font" type="font/woff2" crossorigin>') if serif else ''
     return f'''<!doctype html>
 <html lang="es">
 <head>
@@ -93,9 +96,9 @@ def cabeza(depth, titulo, desc, url, imagen='/assets/img/og-huspy.jpg', robots='
 <link rel="apple-touch-icon" href="{r}assets/img/apple-touch-icon.png">
 <link rel="manifest" href="{r}site.webmanifest">
 <link rel="alternate" type="text/plain" title="Resumen para asistentes de IA" href="/llms.txt">
-<link rel="preload" href="{r}assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{r}assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>{preload_serif}
 <link rel="stylesheet" href="{r}assets/css/marca.css">
-<link rel="stylesheet" href="{r}assets/css/base.css?v=20261121">
+<link rel="stylesheet" href="{r}assets/css/base.css?v=20261130">
 <link rel="stylesheet" href="{r}assets/css/extras.css">
 <script src="{r}assets/js/site.js" defer></script>{extra}
 {chr(10).join(ld(d) for d in datos)}
@@ -171,13 +174,21 @@ def pastillas(i):
     return p
 
 
-def tarjeta_inmueble(i, depth):
+def dimensiones(ruta):
+    with Image.open(RAIZ / ruta) as imagen:
+        return imagen.size
+
+
+def tarjeta_inmueble(i, depth, nivel=2, diferida=True):
     r = rel(depth)
     foto = i['fotos'][0]
+    ruta = f"inmuebles/{i['slug']}/fotos/{foto[0]}-m.webp"
+    ancho, alto = dimensiones(ruta)
+    carga = ' loading="lazy"' if diferida else ''
     etiqueta = 'Exclusiva' if i.get('exclusiva') and i['estado'] == 'En venta' else i['estado']
     return f'''<a class="inm-card rv" href="{r}inmuebles/{i['slug']}/">
-<div class="foto"><img src="{r}inmuebles/{i['slug']}/fotos/{foto[0]}-m.webp" alt="{E(foto[1])}" width="800" height="533" loading="lazy"><span class="tag">{E(etiqueta)}</span></div>
-<div class="cuerpo"><span class="precio">{eur(i['precio'])}</span><h3>{E(i['titulo'])} {E(i.get('titulo_remate', ''))}</h3><span class="zona">{E(i['zona'])} · {E(i['municipio'])}</span>
+<div class="foto"><img src="{r}{ruta}" alt="{E(foto[1])}" width="{ancho}" height="{alto}"{carga}><span class="tag">{E(etiqueta)}</span></div>
+<div class="cuerpo"><span class="precio">{eur(i['precio'])}</span><h{nivel}>{E(i['titulo'])} {E(i.get('titulo_remate', ''))}</h{nivel}><span class="zona">{E(i['zona'])} · {E(i['municipio'])}</span>
 <ul class="pastillas">{''.join(f'<li>{E(x)}</li>' for x in pastillas(i))}</ul></div>
 </a>'''
 
@@ -197,8 +208,27 @@ def ficha_inmueble(i, todos):
                    ('Orientación', i.get('orientacion')), ('IBI', f"{num(i['ibi_anual'])} €/año" if i.get('ibi_anual') else None),
                    ('Gastos de comunidad', i.get('comunidad')), ('Disponibilidad', i.get('disponibilidad')), ('Referencia', i['ref'])]
     tabla = ''.join(f'<tr><th scope="row">{E(k)}</th><td>{E(v)}</td></tr>' for k, v in datos_tabla if v)
-    gal = ''.join(f'<button type="button" data-foto="{n}" aria-label="Ver foto: {E(f[1])}"><img src="{base}{f[0]}{"" if n == 0 else "-m"}.webp" alt="{E(f[1])}" width="{1600 if n == 0 else 800}" height="{1067 if n == 0 else 533}"{" fetchpriority=\"high\"" if n == 0 else " loading=\"lazy\""}>{f"<span class=\"mas\">Ver las {len(fotos)} fotos</span>" if n == 4 else ""}</button>' for n, f in enumerate(fotos[:5]))
-    listado_fotos = json.dumps([[f'{base}{f[0]}.webp', f[1]] for f in fotos], ensure_ascii=False)
+    carpeta = url.lstrip("/")
+    fotos_grandes = [(f'{base}{codigo}.webp', alt) for codigo, alt in fotos]
+    listado_fotos = json.dumps([[ruta, alt, *dimensiones(f'{carpeta}{ruta}')]
+                                for ruta, alt in fotos_grandes], ensure_ascii=False)
+    botones = []
+    for n, (codigo, alt) in enumerate(fotos[:5]):
+        miniatura = f'{base}{codigo}-m.webp'
+        ruta = fotos_grandes[n][0] if n == 0 else miniatura
+        ancho, alto = dimensiones(f'{carpeta}{ruta}')
+        carga = ' fetchpriority="high"' if n == 0 else ' loading="lazy"'
+        srcset = ''
+        if n == 0:
+            ancho_miniatura, _ = dimensiones(f'{carpeta}{miniatura}')
+            if ancho_miniatura < ancho:
+                srcset = (f' srcset="{miniatura} {ancho_miniatura}w, {ruta} {ancho}w"'
+                          ' sizes="(max-width: 760px) 100vw, 650px"')
+        mas = f'<span class="mas">Ver las {len(fotos)} fotos</span>' if n == 4 else ''
+        nombre = f'Ver las {len(fotos)} fotos: {alt}' if mas else f'Ver foto: {alt}'
+        botones.append(f'<button type="button" data-foto="{n}" aria-label="{E(nombre)}">'
+                       f'<img src="{ruta}"{srcset} alt="{E(alt)}" width="{ancho}" height="{alto}"{carga}>{mas}</button>')
+    gal = ''.join(botones)
     otras = [o for o in todos if o['slug'] != i['slug'] and o['estado'] != 'Vendido']
     schema = {
         '@context': 'https://schema.org', '@type': 'RealEstateListing', '@id': WEB + url + '#anuncio', 'url': WEB + url,
@@ -261,20 +291,20 @@ def ficha_inmueble(i, todos):
 <a class="btn btn-wa btn-bloque" href="{E(wa)}" target="_blank" rel="noopener noreferrer">{SVG_WA.replace('width="26" height="26"', 'width="20" height="20"')}Pedir visita por WhatsApp</a>
 <a class="btn btn-negro btn-bloque" href="tel:+{WA}">{svg('tel')}Llamar: 665 288 919</a>
 {f'<a class="btn btn-borde btn-bloque" href="{E(i["dossier"])}" target="_blank" rel="noopener">{svg("pdf")}Descargar el dosier</a>' if i.get('dossier') else ''}
-<div class="asesores"><img src="{rel(d)}assets/img/wilson.webp" alt="" width="48" height="48"><img src="{rel(d)}assets/img/alexandra.webp" alt="" width="48" height="48"><span><b>Wilson y Alexandra</b><br>Te la enseñamos cuando mejor te venga.</span></div>
+<div class="asesores"><img src="{rel(d)}assets/img/wilson.webp" alt="" width="48" height="48" loading="lazy"><img src="{rel(d)}assets/img/alexandra.webp" alt="" width="48" height="48" loading="lazy"><span><b>Wilson y Alexandra</b><br>Te la enseñamos cuando mejor te venga.</span></div>
 </div>
 <div class="caja-financiar"><b>¿Necesitas financiación?</b>Estudio gratuito de tu capacidad de compra y comparación de ofertas de varios bancos. <a href="{rel(d)}#financiar">Cómo te ayudamos</a></div>
 </aside>
 </div>
 </div>
-{f"""<section class="wrap otras"><h2 style="font-size:clamp(26px,2.6vw,34px);letter-spacing:-.02em;margin:0 0 24px">Otros inmuebles</h2><div class="inm-lista">{''.join(tarjeta_inmueble(o, d) for o in otras[:3])}</div></section>""" if otras else ''}
+{f"""<section class="wrap otras"><h2 style="font-size:clamp(26px,2.6vw,34px);letter-spacing:-.02em;margin:0 0 24px">Otros inmuebles</h2><div class="inm-lista">{''.join(tarjeta_inmueble(o, d, nivel=3) for o in otras[:3])}</div></section>""" if otras else ''}
 <div class="visor" hidden role="dialog" aria-modal="true" aria-label="Fotos del inmueble">
 <div class="barra"><span data-cuenta></span><button type="button" data-cerrar aria-label="Cerrar">✕</button></div>
-<div class="escena"><button type="button" class="flecha ant" data-ant aria-label="Foto anterior">‹</button><figure><img alt=""><figcaption></figcaption></figure><button type="button" class="flecha sig" data-sig aria-label="Foto siguiente">›</button></div>
+<div class="escena"><button type="button" class="flecha ant" data-ant aria-label="Foto anterior">‹</button><figure><figcaption></figcaption></figure><button type="button" class="flecha sig" data-sig aria-label="Foto siguiente">›</button></div>
 </div>
 </main>
 '''
-    h += pie(d, ['assets/js/inmueble.js'])
+    h += pie(d, ['assets/js/inmueble.js?v=20261130'])
     escribir(f"inmuebles/{i['slug']}/index.html", h)
 
 
@@ -303,7 +333,7 @@ def catalogo():
 </div>
 </section>
 <section class="wrap seccion">
-{f'<div class="inm-lista">{"".join(tarjeta_inmueble(i, d) for i in visibles)}</div>' if visibles else '<div class="inm-vacio">Estamos preparando las próximas viviendas. Si buscas algo concreto, escríbenos y lo buscamos por ti.</div>'}
+{f'<div class="inm-lista">{"".join(tarjeta_inmueble(i, d, diferida=n > 0) for n, i in enumerate(visibles))}</div>' if visibles else '<div class="inm-vacio">Estamos preparando las próximas viviendas. Si buscas algo concreto, escríbenos y lo buscamos por ti.</div>'}
 </section>
 <section class="wrap" style="padding-bottom:var(--p-seccion)">
 <div class="cta-bloque" style="margin-top:0"><strong>¿No encuentras lo que buscas?</strong><span>Con el Personal Shopper inmobiliario buscamos, visitamos y negociamos por ti. Y si vendes, valoramos tu casa gratis y sin compromiso.</span>
@@ -364,7 +394,7 @@ def articulo(a, todos):
     if a.get('faq'):
         datos.append({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
             {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': r}} for q, r in a['faq']]})
-    h = cabeza(d, f"{a.get('titulo_seo', a['titulo'])} | Propitae", a['descripcion'], url, a.get('imagen', '/assets/img/og-huspy.jpg'), datos=datos, tipo='article',
+    h = cabeza(d, f"{a.get('titulo_seo', a['titulo'])} | Propitae", a['descripcion'], url, a.get('imagen', '/assets/img/og-huspy.jpg'), datos=datos, tipo='article', serif='class="serif"' in a.get('titulo_html', ''),
                extra=f'\n<meta property="article:published_time" content="{a["fecha"]}">\n<meta property="article:modified_time" content="{a["modificado"]}">\n<meta name="author" content="{E(au["nombre"])}">')
     h += cabecera(d, 'blog')
     h += f'''<main id="contenido">
@@ -382,21 +412,21 @@ def articulo(a, todos):
 {cuerpo}
 {faq}
 <aside class="cta-bloque"><strong>{E(cta[0])}</strong><span>{E(cta[1])}</span><a class="btn btn-azul" href="{rel(d)}#contacto">{E(cta[2])}</a></aside>
-<aside class="autor"><img src="{rel(d)}{au['foto'].lstrip('/')}" alt="" width="72" height="72"><div><strong>{E(au['nombre'])}</strong><br><span>{E(au['cargo'])} <a href="{rel(d)}{au['url'].lstrip('/')}">Ver perfil</a></span></div></aside>
+<aside class="autor"><img src="{rel(d)}{au['foto'].lstrip('/')}" alt="" width="72" height="72" loading="lazy"><div><strong>{E(au['nombre'])}</strong><br><span>{E(au['cargo'])} <a href="{rel(d)}{au['url'].lstrip('/')}">Ver perfil</a></span></div></aside>
 {fuentes}
 </div>
 </article>
-{f"""<section class="wrap" style="padding-bottom:var(--p-seccion)"><h2 style="font-size:clamp(26px,2.6vw,34px);letter-spacing:-.02em;margin:0 0 24px">Sigue leyendo</h2><div class="cards">{''.join(tarjeta_articulo(x, d) for x in rel_arts)}</div></section>""" if rel_arts else ''}
+{f"""<section class="wrap" style="padding-bottom:var(--p-seccion)"><h2 style="font-size:clamp(26px,2.6vw,34px);letter-spacing:-.02em;margin:0 0 24px">Sigue leyendo</h2><div class="cards">{''.join(tarjeta_articulo(x, d, nivel=3) for x in rel_arts)}</div></section>""" if rel_arts else ''}
 </main>
 '''
     h += pie(d)
     escribir(f"blog/{a['slug']}/index.html", h)
 
 
-def tarjeta_articulo(a, depth):
+def tarjeta_articulo(a, depth, nivel=2):
     return f'''<a class="card rv" href="{rel(depth)}blog/{a['slug']}/" data-cat="{slug(a['categoria'])}">
 <span class="tag tag--azul">{E(a['categoria'])}</span>
-<h3>{E(a['titulo'])}</h3>
+<h{nivel}>{E(a['titulo'])}</h{nivel}>
 <p>{E(a['descripcion'])}</p>
 <p class="fecha">{fecha_larga(a['fecha'])} · {a['minutos']} min</p>
 </a>'''

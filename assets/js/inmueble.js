@@ -5,11 +5,16 @@
   if (!gal || !visor) return;
   var fotos = [];
   try { fotos = JSON.parse(gal.getAttribute('data-galeria')); } catch (e) { return; }
-  var img = visor.querySelector('img'), pie = visor.querySelector('figcaption'), cuenta = visor.querySelector('[data-cuenta]');
+  var img = document.createElement('img'), pie = visor.querySelector('figcaption'), cuenta = visor.querySelector('[data-cuenta]');
+  pie.before(img);
   var n = 0, antes = null;
 
   function pinta() {
-    img.src = fotos[n][0]; img.alt = fotos[n][1]; pie.textContent = fotos[n][1];
+    img.width = fotos[n][2];
+    img.height = fotos[n][3];
+    img.alt = fotos[n][1];
+    img.src = fotos[n][0];
+    pie.textContent = fotos[n][1];
     cuenta.textContent = (n + 1) + ' / ' + fotos.length;
     var sig = new Image(); sig.src = fotos[(n + 1) % fotos.length][0];
   }
