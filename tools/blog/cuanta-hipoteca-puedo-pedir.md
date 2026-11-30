@@ -6,6 +6,7 @@
   "entradilla": "Antes de enamorarte de una casa, conviene saber cuánto te prestaría el banco. Con dos reglas sencillas puedes hacer la cuenta en cinco minutos.",
   "categoria": "Hipotecas",
   "autor": "alexandra",
+  "autor_schema": "wilson",
   "fecha": "2026-11-14",
   "claves": ["cuánta hipoteca puedo pedir", "hipoteca según sueldo", "cuota hipoteca ingresos", "euríbor 2026", "financiación 80%"],
   "respuesta": "Como regla general, el banco te prestará hasta el <strong>80 % del precio o de la tasación</strong> (el menor) y la cuota no debería superar el <strong>30-35 % de tus ingresos netos</strong>. Para una hipoteca de 200.000 € a 30 años con un tipo del 3 %, la cuota ronda los 843 € al mes, lo que pide unos ingresos netos de al menos 2.400 € mensuales.",
@@ -17,7 +18,7 @@
   ],
   "fuentes": [
     ["Banco de España · Euríbor a un año de octubre de 2026 (nota de prensa del 3/11/2026)", "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-104.pdf"],
-    ["iAhorro · Qué casa me puedo permitir (financiación del 80 % y esfuerzo del 30-35 %)", "https://www.iahorro.com/hipotecas/consejos/que-casa-me-puedo-permitir"],
+    ["iAhorro · Qué casa me puedo permitir (financiación del 80 % y esfuerzo del 30-35 %)", "https://www.iahorro.com/blog/educacion-financiera/que-casa-puedo-permitir"],
     ["Acierto · Requisitos para conseguir una hipoteca", "https://www.acierto.com/hipotecas/requisitos/"]
   ]
 }
