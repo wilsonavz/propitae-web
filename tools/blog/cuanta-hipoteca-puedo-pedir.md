@@ -17,7 +17,7 @@
   ],
   "fuentes": [
     ["Banco de España · Euríbor a un año de octubre de 2026 (nota de prensa del 3/11/2026)", "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-104.pdf"],
-    ["iAhorro · Qué casa me puedo permitir (financiación del 80 % y esfuerzo del 30-35 %)", "https://www.iahorro.com/hipotecas/consejos/que-casa-me-puedo-permitir"],
+    ["iAhorro · Qué casa me puedo permitir (financiación del 80 % y esfuerzo del 30-35 %)", "https://www.iahorro.com/blog/educacion-financiera/que-casa-puedo-permitir"],
     ["Acierto · Requisitos para conseguir una hipoteca", "https://www.acierto.com/hipotecas/requisitos/"]
   ]
 }

@@ -352,11 +352,12 @@ def articulo(a, todos):
     cta = a.get('cta', ['¿Quieres saber cuánto vale tu casa?', 'Valoración gratuita y sin compromiso, con datos de ventas de tu zona.', 'Pedir valoración'])
     rel_arts = [x for x in todos if x['slug'] != a['slug'] and x['categoria'] == a['categoria']][:2] or [x for x in todos if x['slug'] != a['slug']][:2]
     mig = [('Inicio', '/'), ('Blog', '/blog/'), (a['titulo_corto'] if a.get('titulo_corto') else a['titulo'], None)]
-    post = {'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': a['titulo'][:110], 'description': a['descripcion'],
+    post = {'@context': 'https://schema.org', '@type': 'Article', 'headline': a['titulo'], 'description': a['descripcion'],
             'image': WEB + a.get('imagen', '/assets/img/og-huspy.jpg'), 'datePublished': a['fecha'], 'dateModified': a['modificado'],
             'inLanguage': 'es-ES', 'mainEntityOfPage': WEB + url, 'wordCount': a['palabras'], 'articleSection': a['categoria'],
             'keywords': ', '.join(a.get('claves', [])),
-            'author': {'@id': WEB + au['url'] + '#persona', '@type': 'Person', 'name': au['nombre'], 'url': WEB + au['url']},
+            'author': {'@id': WEB + au['url'] + '#persona', '@type': 'Person',
+                       'name': au['nombre'], 'url': WEB + au['url']},
             'publisher': {'@id': WEB + '/#organizacion'}, 'isPartOf': {'@id': WEB + '/blog/#blog'},
             **({'about': [{'@type': 'Place', 'name': p} for p in a['lugares']]} if a.get('lugares') else {}),
             **({'citation': [u for _, u in a['fuentes']]} if a.get('fuentes') else {})}
