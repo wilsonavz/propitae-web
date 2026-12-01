@@ -8,6 +8,7 @@
 .wa-float:hover{color:#0B0B0C;transform:translateY(-3px);box-shadow:0 20px 36px -12px rgba(0,0,0,.5);}
 .wa-float:focus-visible{outline:3px solid #0B0B0C;outline-offset:3px;}
 @media (max-width:600px){.wa-float{padding:15px;}.wa-float span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);}}
+@media (max-width:600px){footer>div{padding-bottom:64px!important;}} /* movil: menos hueco bajo el pie (1/12/2026) */
 
 /* ---- Aviso de cookies (informativo, no bloquea) ---- */
 .aviso-cookies{position:fixed;left:20px;bottom:20px;z-index:59;max-width:420px;width:calc(100% - 120px);
