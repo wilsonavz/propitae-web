@@ -85,5 +85,12 @@
 .cap-plan .dato{font-size:19px;font-weight:700}
 .cap-plan.oscuro .dato b{color:var(--p-azul)}
 .cap-faq{max-width:860px}
+/* Preguntas frecuentes en dos columnas en escritorio: título fijo a la izquierda, acordeón a la derecha */
+@media (min-width:960px){
+.cap-faq-sec{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);column-gap:clamp(40px,5vw,80px);align-items:start}
+.cap-faq-sec>.cap-cab{position:sticky;top:112px;margin-bottom:0}
+.cap-faq-sec>.cap-faq{max-width:none}
+.cap-faq-sec>:not(.cap-cab):not(.cap-faq){grid-column:1/-1}
+}
 .cap-cierre{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 32px;border-top:1.5px solid var(--p-negro);padding-top:26px;margin-top:var(--p-hueco-bloque)}
 .cap-cierre p{margin:0;font-size:19px;line-height:1.45;max-width:640px}
