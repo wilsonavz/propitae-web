@@ -6,14 +6,14 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Asesoría inmobiliaria gratuita | Wilson Vásquez</title>
-<meta name="description" content="Consultas gratuitas sobre alquiler, compra, hipoteca o herencia. Escríbeme por WhatsApp con tu caso.">
+<meta name="description" content="Consultas gratuitas sobre alquiler, compra, hipoteca, herencia o divorcio.">
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://propitae.es/ayuda/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Propitae">
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="Asesoría inmobiliaria gratuita">
-<meta property="og:description" content="Consultas gratuitas sobre alquiler, compra, hipoteca o herencia. Escríbeme por WhatsApp con tu caso.">
+<meta property="og:description" content="Consultas gratuitas sobre alquiler, compra, hipoteca, herencia o divorcio.">
 <meta property="og:url" content="https://propitae.es/ayuda/">
 <meta property="og:image" content="https://propitae.es/assets/img/wilson.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -31,7 +31,15 @@
 .ay-foto{border-radius:999px 999px 28px 28px;overflow:clip;aspect-ratio:4/5;background:var(--p-azul-suave);max-width:420px;width:100%;margin:0 auto}
 .ay-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 10%;display:block}
 .ay-botones{display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:959px){.ay-foto{display:none}}
+@media (max-width:560px){.ay-botones>a{flex:1 1 100%}}
 .ay-botones .btn-sec{min-height:52px;padding:0 26px;font-size:16px}
+.ay-temas{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.ay-temas>div{border:1px solid var(--p-linea);border-radius:20px;padding:22px 24px;background:var(--p-blanco)}
+.ay-temas h3{margin:0 0 10px;font-size:20px;font-weight:800;letter-spacing:-.01em}
+.ay-temas ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:16px;line-height:1.45;color:#33363A}
+.ay-grupo{margin:32px 0 4px;font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--p-azul-texto)}
+.ay-grupo:first-child{margin-top:0}
 .ay-datos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px 48px;margin-top:20px}
 .ay-datos>div{border-top:2px solid var(--p-negro);padding-top:18px}
 .ay-num{display:block;font-weight:800;font-size:clamp(44px,6vw,72px);line-height:1;letter-spacing:-.035em}
@@ -75,10 +83,10 @@
 <div class="wrap">
 <div class="cap-texto">
 <p class="eyebrow">Asesoría inmobiliaria gratuita</p>
-<h1>¿Problemas con tu vivienda? <span class="serif">Consúltame.</span></h1>
-<p class="lead">Para personas con dudas o problemas de alquiler, compra, hipoteca o herencia. Sin coste.</p>
+<h1>¿Un problema con tu vivienda? <span class="serif">Consúltame.</span></h1>
+<p class="lead">Alquiler, compra, hipoteca, herencia o divorcio. Sin coste.</p>
 <div class="ay-botones">
-<a class="btn btn-wa" href="https://wa.me/34665288919?text=Hola%20Wilson%2C%20quiero%20hacerte%20una%20consulta.%0A%0AQu%C3%A9%20me%20pasa%3A%0ADesde%20cu%C3%A1ndo%3A%0AAlquiler%2C%20compra%2C%20hipoteca%20o%20herencia%3A%0ASi%20es%20alquiler%2C%20el%20casero%20es%20particular%20o%20empresa%3A%0AQu%C3%A9%20documentos%20tengo%3A" target="_blank" rel="noopener noreferrer">Escríbeme por WhatsApp</a>
+<a class="btn btn-wa" href="https://wa.me/34665288919?text=Hola%20Wilson%2C%20quiero%20hacerte%20una%20consulta.%0A%0ATema%20%28alquiler%2C%20hipoteca%2C%20compra%2C%20venta%2C%20herencia%2C%20divorcio%2C%20comunidad...%29%3A%0AQu%C3%A9%20me%20pasa%3A%0ADesde%20cu%C3%A1ndo%3A%0AQui%C3%A9n%20est%C3%A1%20implicado%3A%0AFechas%20importantes%3A%0AQu%C3%A9%20documentos%20tengo%3A" target="_blank" rel="noopener noreferrer">Escríbeme por WhatsApp</a>
 <a class="btn-sec" href="tel:+34665288919">Llamar</a>
 </div>
 </div>
@@ -86,12 +94,21 @@
 </div>
 </section>
 
-<section class="wrap" style="padding-top:var(--p-seccion-media,56px)">
+<section class="wrap cap-seccion">
+<div class="cap-cab">
+<p class="p-ceja">Temas</p>
+<h2>Sobre qué puedes <span class="serif">consultarme.</span></h2>
+</div>
+<div class="ay-temas"><div><h3>Alquiler</h3><ul><li>«El casero no me devuelve la fianza.»</li><li>«Se acaba el contrato y me dice que me vaya.»</li><li>«Me quiere subir el alquiler al renovar.»</li></ul></div><div><h3>Compra e hipoteca</h3><ul><li>«Vamos a comprar en pareja y yo pongo más dinero.»</li><li>«Me piden una señal para reservar el piso.»</li><li>«No llego a pagar la cuota.»</li></ul></div><div><h3>Herencia</h3><ul><li>«Somos varios hermanos y uno se ha quedado en la casa.»</li><li>«¿Cuánto tengo que pagar a Hacienda?»</li><li>«La herencia tiene deudas.»</li></ul></div><div><h3>Divorcio o separación</h3><ul><li>«¿Qué pasa con la casa y la hipoteca?»</li><li>«Quiero quedarme el piso y pagarle su parte.»</li><li>«Uno quiere vender y el otro no.»</li></ul></div></div>
+</section>
+
+<section class="wrap">
 <div class="cap-compromisos">
-<p class="p-ceja">Dos cosas que conviene saber</p>
+<p class="p-ceja">Tres plazos que conviene conocer</p>
 <div class="ay-datos">
-<div><span class="ay-num">5 años</span><p>Es lo que dura como mínimo un alquiler de vivienda firmado desde marzo de 2019 si el casero es un particular, aunque en el papel ponga un año. Si es una empresa, 7.</p></div>
-<div><span class="ay-num">10 días</span><p>Es el plazo para responder a una demanda de desahucio. Si pides abogado de oficio en los 3 primeros días, el plazo se para hasta que te lo asignen.</p></div>
+<div><span class="ay-num">1 mes</span><p>Es lo que tiene el casero para devolverte la fianza desde que le entregas las llaves.</p></div>
+<div><span class="ay-num">12 cuotas</span><p>Es lo mínimo que tienes que deber, en la primera mitad de la hipoteca, para que el banco pueda reclamarte el préstamo entero.</p></div>
+<div><span class="ay-num">6 meses</span><p>Es el plazo para presentar el impuesto de sucesiones desde el fallecimiento. Pasado ese plazo, hay recargos.</p></div>
 </div>
 </div>
 </section>
@@ -101,17 +118,7 @@
 <p class="p-ceja">Preguntas frecuentes</p>
 <h2>Lo que más me <span class="serif">preguntan.</span></h2>
 </div>
-<div class="faq cap-faq">
-<details><summary>Me ha llegado un burofax del casero. ¿Qué hago?</summary><p>Un burofax es una carta con prueba de entrega. Que te llegue no te obliga a irte ni a firmar nada. Antes de responder, compara lo que te pide con lo que dice tu contrato.</p></details>
-<details><summary>El casero dice que se acabó el contrato y me tengo que ir.</summary><p>Mira primero la fecha de firma. En los contratos de vivienda firmados desde marzo de 2019, el mínimo es de 5 años si el casero es un particular y de 7 si es una empresa. Cumplido ese plazo, si el casero no te avisó con al menos cuatro meses de antelación, el contrato se prorroga.</p></details>
-<details><summary>Han vendido el piso donde vivo. ¿Me pueden echar?</summary><p>El nuevo dueño tiene que respetar tu contrato, como mínimo, hasta que se cumplan esos 5 o 7 años. En algunos casos, además, tenías derecho a comprarlo antes que nadie. Conviene revisarlo cuanto antes, porque hay plazos.</p></details>
-<details><summary>Me ha llegado una demanda de desahucio.</summary><p>Tienes 10 días para responder. Si no puedes pagar un abogado, pide uno de oficio en los 3 primeros días: así el plazo se para hasta que te lo asignen. No lo dejes para el último día.</p></details>
-<details><summary>No llego a pagar la hipoteca.</summary><p>Habla con el banco antes de dejar de pagar. Las familias con dificultades pueden pedir, si cumplen los requisitos, más plazo o una reestructuración de la deuda. También hay oficinas públicas que median con el banco sin coste.</p></details>
-<details><summary>Voy a firmar un contrato de alquiler. ¿Qué miro?</summary><p>La duración, la fianza (en vivienda es de una mensualidad), quién paga cada gasto y cómo se actualiza la renta. Si hay inmobiliaria, sus honorarios los paga el casero, no tú.</p></details>
-<details><summary>He heredado una vivienda. ¿Por dónde empiezo?</summary><p>Lo primero es saber si hay testamento: se pide el certificado de últimas voluntades. Y ten en cuenta el plazo: el impuesto de sucesiones se presenta en los 6 meses siguientes al fallecimiento.</p></details>
-<details><summary>¿La consulta tiene algún coste?</summary><p>No. No te cobro nada ni te voy a ofrecer ningún servicio.</p></details>
-<details><summary>¿Lo que te cuente es confidencial?</summary><p>Sí. No hablo de tu caso con nadie sin tu permiso.</p></details>
-</div>
+<div class="faq cap-faq"><h3 class="ay-grupo">Alquiler</h3><details><summary>El casero no me devuelve la fianza.</summary><p>Tiene un mes desde que le entregas las llaves para devolverla. Solo puede descontar daños que demuestre. Por eso conviene hacer fotos del piso al entrar y al salir.</p></details><details><summary>Se acaba el contrato y el casero dice que me vaya.</summary><p>En los contratos de vivienda firmados desde marzo de 2019, el mínimo es de 5 años si el casero es un particular y de 7 si es una empresa, aunque en el papel ponga un año. Las normas sobre prórrogas han cambiado varias veces en los últimos meses, así que hay que revisarlo con la fecha exacta de tu contrato.</p></details><details><summary>Me ha llegado una demanda de desahucio.</summary><p>Tienes 10 días para responder. Si no puedes pagar un abogado, pide uno de oficio en los 3 primeros días: así el plazo se para hasta que te lo asignen.</p></details><h3 class="ay-grupo">Compra e hipoteca</h3><details><summary>Vamos a comprar en pareja y yo pongo más dinero.</summary><p>Que quede escrito en la escritura: cada uno es dueño del porcentaje que figure ahí. Si ponéis el 50 % cada uno y uno aportó más, en una separación es difícil demostrarlo.</p></details><details><summary>Me piden una señal para reservar el piso.</summary><p>Antes de dar dinero, pide la nota simple del Registro: ahí ves quién es el dueño y si el piso tiene cargas. Y lee qué tipo de arras firmas: en las más habituales, si te echas atrás, pierdes la señal.</p></details><details><summary>No llego a pagar la hipoteca.</summary><p>Habla con el banco antes de dejar de pagar. Las familias con dificultades pueden pedir, si cumplen los requisitos, más plazo o una reestructuración de la deuda. También hay oficinas públicas que median con el banco sin coste.</p></details><h3 class="ay-grupo">Herencia</h3><details><summary>He heredado una vivienda. ¿Por dónde empiezo?</summary><p>Lo primero es saber si hay testamento: se pide el certificado de últimas voluntades. El impuesto de sucesiones se presenta en los 6 meses siguientes al fallecimiento. Si temes que haya deudas, se puede aceptar la herencia a beneficio de inventario.</p></details><details><summary>Somos varios hermanos y uno se ha quedado en la casa.</summary><p>Nadie está obligado a seguir siendo copropietario: cualquiera puede pedir la división. Si un heredero ocupa la vivienda sin acuerdo de los demás, hay vías legales para recuperarla. Lo normal es intentar antes un acuerdo: vender o que uno compre la parte de los otros.</p></details><details><summary>¿Cuánto tengo que pagar a Hacienda por heredar?</summary><p>Depende de la comunidad autónoma y del parentesco. En la Comunidad de Madrid, hijos y cónyuges tienen una bonificación muy alta en el impuesto de sucesiones. Aparte, el ayuntamiento cobra la plusvalía municipal.</p></details><h3 class="ay-grupo">Divorcio o separación</h3><details><summary>¿Qué pasa con la casa y la hipoteca?</summary><p>La vivienda y la hipoteca son dos cosas distintas. Aunque uno de los dos se quede a vivir en la casa, la deuda con el banco sigue siendo de quienes la firmaron. Las salidas habituales son vender, que uno compre la parte del otro o mantenerla a nombre de los dos.</p></details><details><summary>Quiero quedarme el piso y pagarle su parte.</summary><p>Se hace ante notario con una extinción de condominio. Si hay hipoteca, el banco tiene que aceptar que quede solo a tu nombre, así que conviene hablar antes con él.</p></details><h3 class="ay-grupo">Otras dudas</h3><details><summary>Mi caso es de otro tema.</summary><p>Escríbeme igual: comunidad de vecinos, ocupación, vivienda protegida, venta… Si no es lo mío, te digo a quién acudir.</p></details><details><summary>¿La consulta tiene algún coste?</summary><p>No. No te cobro nada ni te voy a ofrecer ningún servicio.</p></details><details><summary>¿Lo que te cuente es confidencial?</summary><p>Sí. No hablo de tu caso con nadie sin tu permiso.</p></details></div>
 </section>
 
 <section class="seccion--fondo">
@@ -123,13 +130,14 @@
 </div>
 <ul class="ay-lista">
 <li>Qué te pasa y desde cuándo.</li>
-<li>Si es un alquiler: cuándo firmaste, cuánto pagas y si el casero es un particular o una empresa.</li>
-<li>Qué te han dicho o pedido, quién y por qué medio: carta, burofax, mensaje o en persona.</li>
-<li>Qué documentos tienes. Mándame una foto del contrato, de la carta o del burofax.</li>
+<li>Quién está implicado: el casero, el banco, otros herederos, tu expareja, la comunidad…</li>
+<li>Qué te han dicho o pedido, y por qué medio: carta, burofax, mensaje o en persona.</li>
+<li>Las fechas importantes: firma del contrato o de la hipoteca, fallecimiento, plazos que te hayan dado.</li>
+<li>Qué documentos tienes. Mándame una foto: contrato, escritura, carta del banco, burofax.</li>
 </ul>
 <p class="ay-nota">En cada respuesta te digo en qué punto está tu caso, qué puede pasar y qué puedes hacer.</p>
 <p class="ay-nota">Si me das permiso, puedo usar tu consulta para ayudar a otras personas en redes sociales, siempre sin tu nombre ni ningún dato que te identifique. Te lo pregunto antes y, si me dices que no, queda entre nosotros.</p>
-<div class="ay-botones" style="margin-top:28px"><a class="btn btn-wa" href="https://wa.me/34665288919?text=Hola%20Wilson%2C%20quiero%20hacerte%20una%20consulta.%0A%0AQu%C3%A9%20me%20pasa%3A%0ADesde%20cu%C3%A1ndo%3A%0AAlquiler%2C%20compra%2C%20hipoteca%20o%20herencia%3A%0ASi%20es%20alquiler%2C%20el%20casero%20es%20particular%20o%20empresa%3A%0AQu%C3%A9%20documentos%20tengo%3A" target="_blank" rel="noopener noreferrer">Escribir mi consulta</a></div>
+<div class="ay-botones" style="margin-top:28px"><a class="btn btn-wa" href="https://wa.me/34665288919?text=Hola%20Wilson%2C%20quiero%20hacerte%20una%20consulta.%0A%0ATema%20%28alquiler%2C%20hipoteca%2C%20compra%2C%20venta%2C%20herencia%2C%20divorcio%2C%20comunidad...%29%3A%0AQu%C3%A9%20me%20pasa%3A%0ADesde%20cu%C3%A1ndo%3A%0AQui%C3%A9n%20est%C3%A1%20implicado%3A%0AFechas%20importantes%3A%0AQu%C3%A9%20documentos%20tengo%3A" target="_blank" rel="noopener noreferrer">Escribir mi consulta</a></div>
 </div>
 </section>
 
@@ -145,7 +153,7 @@
 </div>
 <div class="cap-cierre">
 <p><strong>WhatsApp: 665 288 919.</strong> Si conoces a alguien que lo necesite, pásale esta página.</p>
-<div class="cap-acciones"><a class="btn btn-negro" href="tel:+34665288919">Llamar</a><a class="btn btn-wa" href="https://wa.me/34665288919?text=Hola%20Wilson%2C%20quiero%20hacerte%20una%20consulta.%0A%0AQu%C3%A9%20me%20pasa%3A%0ADesde%20cu%C3%A1ndo%3A%0AAlquiler%2C%20compra%2C%20hipoteca%20o%20herencia%3A%0ASi%20es%20alquiler%2C%20el%20casero%20es%20particular%20o%20empresa%3A%0AQu%C3%A9%20documentos%20tengo%3A" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
+<div class="cap-acciones"><a class="btn btn-negro" href="tel:+34665288919">Llamar</a><a class="btn btn-wa" href="https://wa.me/34665288919?text=Hola%20Wilson%2C%20quiero%20hacerte%20una%20consulta.%0A%0ATema%20%28alquiler%2C%20hipoteca%2C%20compra%2C%20venta%2C%20herencia%2C%20divorcio%2C%20comunidad...%29%3A%0AQu%C3%A9%20me%20pasa%3A%0ADesde%20cu%C3%A1ndo%3A%0AQui%C3%A9n%20est%C3%A1%20implicado%3A%0AFechas%20importantes%3A%0AQu%C3%A9%20documentos%20tengo%3A" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
 </div>
 <div class="ay-qr">
 <img src="qr.svg" alt="Código QR de esta página" width="120" height="120">
@@ -171,7 +179,7 @@
 <div class="sello-clickia" style="font-size:12.5px;margin-top:-20px"><a href="https://clickia.io/?ref=propitae.es" style="color:#8A8F94;text-decoration:none">Diseñada por <b style="font-weight:600">Clickia</b></a></div>
 </div>
 </footer>
-<a class="wa-float" href="https://wa.me/34665288919?text=Hola%20Wilson%2C%20quiero%20hacerte%20una%20consulta.%0A%0AQu%C3%A9%20me%20pasa%3A%0ADesde%20cu%C3%A1ndo%3A%0AAlquiler%2C%20compra%2C%20hipoteca%20o%20herencia%3A%0ASi%20es%20alquiler%2C%20el%20casero%20es%20particular%20o%20empresa%3A%0AQu%C3%A9%20documentos%20tengo%3A" target="_blank" rel="noopener noreferrer" aria-label="Escríbeme por WhatsApp">
+<a class="wa-float" href="https://wa.me/34665288919?text=Hola%20Wilson%2C%20quiero%20hacerte%20una%20consulta.%0A%0ATema%20%28alquiler%2C%20hipoteca%2C%20compra%2C%20venta%2C%20herencia%2C%20divorcio%2C%20comunidad...%29%3A%0AQu%C3%A9%20me%20pasa%3A%0ADesde%20cu%C3%A1ndo%3A%0AQui%C3%A9n%20est%C3%A1%20implicado%3A%0AFechas%20importantes%3A%0AQu%C3%A9%20documentos%20tengo%3A" target="_blank" rel="noopener noreferrer" aria-label="Escríbeme por WhatsApp">
 <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.4L3.5 20.5l1.5-4.5a8.4 8.4 0 1 1 15.5-4.4Z"/><path d="M9 8.6c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.7l-.5.6c.6 1.2 1.6 2.2 2.8 2.8l.6-.5c.2-.2.5-.2.7-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.2.6-.5.8-.6.4-1.4.5-2.1.3-2.5-.8-4.5-2.8-5.3-5.3-.2-.7-.1-1.4.3-2Z"/></svg>
 <span>WhatsApp</span>
 </a>
