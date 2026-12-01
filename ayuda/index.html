@@ -31,6 +31,8 @@
 .ay-foto{border-radius:999px 999px 28px 28px;overflow:clip;aspect-ratio:4/5;background:var(--p-azul-suave);max-width:420px;width:100%;margin:0 auto}
 .ay-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 10%;display:block}
 .ay-botones{display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:959px){.ay-foto{display:none}}
+@media (max-width:560px){.ay-botones>a{flex:1 1 100%}}
 .ay-botones .btn-sec{min-height:52px;padding:0 26px;font-size:16px}
 .ay-temas{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .ay-temas>div{border:1px solid var(--p-linea);border-radius:20px;padding:22px 24px;background:var(--p-blanco)}
