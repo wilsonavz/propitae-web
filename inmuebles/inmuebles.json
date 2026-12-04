@@ -2,6 +2,191 @@
   "_ayuda": "Catálogo de propitae.es. Cada bloque es un inmueble. Tras cambiar este archivo, se ejecuta tools/generar.py (lo hace solo la acción de GitHub). 'indexar': false lo publica sin que Google lo muestre todavía. 'estado': 'En venta', 'Reservado' o 'Vendido'. Nunca datos del propietario ni la dirección exacta.",
   "inmuebles": [
     {
+      "slug": "chalet-en-venta-san-fernando-de-henares-parque-henares",
+      "indexar": true,
+      "estado": "En venta",
+      "exclusiva": false,
+      "ref": "HWX023RF",
+      "tipo": "Chalet adosado",
+      "tipo_schema": "SingleFamilyResidence",
+      "operacion": "venta",
+      "titulo": "Chalet en venta en San Fernando de Henares",
+      "titulo_remate": "con piscina y bodega",
+      "titulo_seo": "Chalet adosado en venta en San Fernando de Henares con piscina y bodega",
+      "descripcion_seo": "Chalet adosado de 323 m² en Parque Henares, San Fernando de Henares: 4 habitaciones, 3 baños, piscina privada, bodega con barra, porche y terraza orientada al sur. 699.900 €.",
+      "zona": "Parque Henares",
+      "municipio": "San Fernando de Henares",
+      "provincia": "Madrid",
+      "precio": 699900,
+      "superficie": 323,
+      "parcela": 180,
+      "habitaciones": 4,
+      "banos": 3,
+      "ano": 2000,
+      "certificado": "E",
+      "ibi_anual": 600,
+      "comunidad": "Sin gastos",
+      "conservacion": "Buen estado",
+      "orientacion": "Sur",
+      "dossier": "/dossier/Chalet-en-venta-en-San-Fernando-de-Henares-PROPITAE.pdf",
+      "fecha": "2026-12-04",
+      "entrada": "Piscina, bodega y terraza: cuatro plantas para vivir, reunirse y disfrutar en familia.",
+      "descripcion": [
+        "Cuatro plantas en las que cada espacio tiene su propio carácter: jardín y piscina para el buen tiempo, un salón amplio y luminoso, cocina con office y cuatro dormitorios.",
+        "La bodega es el rincón de las celebraciones: barra de bar, botelleros y una pared de piedra natural con cortina de agua. En la última planta, sala de juegos con billar y una terraza orientada al sur.",
+        "Está junto al polideportivo municipal, a pocos minutos del centro y con comercios y servicios alrededor. Metro, autobús y Cercanías cerca, y la Avenida de América a unos 20 minutos."
+      ],
+      "rasgos": [
+        [
+          "Piscina privada",
+          "Tu propio baño en casa, sin salir del jardín."
+        ],
+        [
+          "Bodega con barra",
+          "Barra de bar, botelleros y pared de piedra natural con cortina de agua."
+        ],
+        [
+          "Porche con zona de estar",
+          "Un salón más junto al jardín, para las tardes al aire libre."
+        ],
+        [
+          "Sala de juegos",
+          "Billar y espacio de ocio en la última planta."
+        ],
+        [
+          "Terraza orientada al sur",
+          "Sol y vistas abiertas para desayunar o hacer deporte."
+        ],
+        [
+          "Almacenaje de sobra",
+          "Armarios de ocho metros, dos trasteros y lavadero equipado."
+        ]
+      ],
+      "comodidades": [
+        "Piscina",
+        "Jardín",
+        "Terraza",
+        "Plaza de garaje",
+        "Bodega con barra",
+        "Aire acondicionado",
+        "Armarios empotrados",
+        "Trasteros",
+        "Lavadero"
+      ],
+      "potencial": [
+        [
+          "Para una familia",
+          "Cuatro dormitorios, tres baños y espacio de sobra en cuatro plantas."
+        ],
+        [
+          "Para recibir",
+          "Bodega con barra, porche y piscina: la casa de las reuniones."
+        ],
+        [
+          "Para trabajar desde casa",
+          "Rincones con luz natural donde montar tu despacho."
+        ],
+        [
+          "Para moverte fácil",
+          "Metro, autobús y Cercanías cerca; Avenida de América a unos 20 minutos."
+        ]
+      ],
+      "fotos": [
+        [
+          "01",
+          "Jardín con piscina privada"
+        ],
+        [
+          "02",
+          "Salón amplio con mueble a medida"
+        ],
+        [
+          "03",
+          "Bodega con barra de bar y pared de piedra"
+        ],
+        [
+          "04",
+          "Jardín con fuente y comedor exterior"
+        ],
+        [
+          "05",
+          "Porche con zona de estar junto al jardín"
+        ],
+        [
+          "06",
+          "Porche con sofás y ventilador de techo"
+        ],
+        [
+          "07",
+          "Salón luminoso"
+        ],
+        [
+          "08",
+          "Comedor integrado en el salón"
+        ],
+        [
+          "09",
+          "Salón con zona de televisión"
+        ],
+        [
+          "10",
+          "Salón con salida al exterior"
+        ],
+        [
+          "11",
+          "Cocina con office para comer en familia"
+        ],
+        [
+          "12",
+          "Cocina equipada"
+        ],
+        [
+          "13",
+          "Recibidor con escalera a las demás plantas"
+        ],
+        [
+          "14",
+          "Dormitorio doble"
+        ],
+        [
+          "15",
+          "Dormitorio con mueble y armario"
+        ],
+        [
+          "16",
+          "Dormitorio con zona de estudio"
+        ],
+        [
+          "17",
+          "Dormitorio con armario empotrado"
+        ],
+        [
+          "18",
+          "Dormitorio amplio y luminoso"
+        ],
+        [
+          "19",
+          "Baño con bañera"
+        ],
+        [
+          "20",
+          "Baño con ducha"
+        ],
+        [
+          "21",
+          "Sala de juegos con billar"
+        ],
+        [
+          "22",
+          "Terraza soleada con vistas abiertas"
+        ],
+        [
+          "23",
+          "Garaje con sitio para coche y moto"
+        ]
+      ]
+    },
+    {
       "slug": "casa-en-venta-pioz-los-charquillos",
       "indexar": true,
       "estado": "En venta",
@@ -38,40 +223,137 @@
         "Fuera, la piscina cubierta se disfruta todo el año, el porche invita a sobremesas largas y la parcela suma jardín, zona de juegos, huerto con frutales y placas solares."
       ],
       "rasgos": [
-        ["Piscina cubierta", "Para bañarse en todas las estaciones, no solo en verano."],
-        ["Apartamento independiente", "Para invitados, personal de servicio o tu propio despacho."],
-        ["Placas solares", "Más eficiencia energética y más autosuficiencia en casa."],
-        ["Tres terrazas", "Distintas orientaciones para buscar el sol o la sombra."],
-        ["Jardín y zona de juegos", "Espacio para que los niños jueguen y tú desconectes."],
-        ["Huerto con frutales", "Fruta de tus propios árboles, sin salir de casa."]
+        [
+          "Piscina cubierta",
+          "Para bañarse en todas las estaciones, no solo en verano."
+        ],
+        [
+          "Apartamento independiente",
+          "Para invitados, personal de servicio o tu propio despacho."
+        ],
+        [
+          "Placas solares",
+          "Más eficiencia energética y más autosuficiencia en casa."
+        ],
+        [
+          "Tres terrazas",
+          "Distintas orientaciones para buscar el sol o la sombra."
+        ],
+        [
+          "Jardín y zona de juegos",
+          "Espacio para que los niños jueguen y tú desconectes."
+        ],
+        [
+          "Huerto con frutales",
+          "Fruta de tus propios árboles, sin salir de casa."
+        ]
       ],
-      "comodidades": ["Piscina", "Jardín", "Terraza", "Plaza de garaje", "Cocina equipada", "Armarios empotrados", "Aire acondicionado", "Bomba de calor y frío", "Sala de billar"],
+      "comodidades": [
+        "Piscina",
+        "Jardín",
+        "Terraza",
+        "Plaza de garaje",
+        "Cocina equipada",
+        "Armarios empotrados",
+        "Aire acondicionado",
+        "Bomba de calor y frío",
+        "Sala de billar"
+      ],
       "potencial": [
-        ["Para una familia grande", "Seis dormitorios en la vivienda principal y espacio para crecer."],
-        ["Para trabajar desde casa", "El apartamento independiente puede ser tu despacho o tu consulta."],
-        ["Para recibir", "Invitados con su propio espacio, comidas en el porche y tardes de piscina."],
-        ["Para desconectar", "3.000 m² de jardín, huerto y frutales rodeados de arbolado."]
+        [
+          "Para una familia grande",
+          "Seis dormitorios en la vivienda principal y espacio para crecer."
+        ],
+        [
+          "Para trabajar desde casa",
+          "El apartamento independiente puede ser tu despacho o tu consulta."
+        ],
+        [
+          "Para recibir",
+          "Invitados con su propio espacio, comidas en el porche y tardes de piscina."
+        ],
+        [
+          "Para desconectar",
+          "3.000 m² de jardín, huerto y frutales rodeados de arbolado."
+        ]
       ],
       "fotos": [
-        ["01", "Vista aérea de la casa, la piscina y el jardín"],
-        ["02", "Piscina cubierta para usarla todo el año"],
-        ["03", "Salón amplio con zona de comedor"],
-        ["04", "Jardín con arbolado"],
-        ["05", "La parcela, rodeada de verde"],
-        ["06", "Placas solares en la propia parcela"],
-        ["07", "Terraza con vistas abiertas"],
-        ["08", "Porche junto a la piscina"],
-        ["09", "Sala de estar con rincón de trabajo"],
-        ["10", "Sala de estar con zona de sofás"],
-        ["11", "Cocina equipada con office"],
-        ["12", "Recibidor con escalera a la planta superior"],
-        ["13", "Dormitorio en suite con armarios empotrados"],
-        ["14", "Baño completo con ducha"],
-        ["15", "Dormitorio doble"],
-        ["16", "Dormitorio con armario empotrado"],
-        ["17", "Dormitorio con armario empotrado"],
-        ["18", "Sala de billar con salida al exterior"],
-        ["19", "Garaje con puerta automática y almacenaje"]
+        [
+          "01",
+          "Vista aérea de la casa, la piscina y el jardín"
+        ],
+        [
+          "02",
+          "Piscina cubierta para usarla todo el año"
+        ],
+        [
+          "03",
+          "Salón amplio con zona de comedor"
+        ],
+        [
+          "04",
+          "Jardín con arbolado"
+        ],
+        [
+          "05",
+          "La parcela, rodeada de verde"
+        ],
+        [
+          "06",
+          "Placas solares en la propia parcela"
+        ],
+        [
+          "07",
+          "Terraza con vistas abiertas"
+        ],
+        [
+          "08",
+          "Porche junto a la piscina"
+        ],
+        [
+          "09",
+          "Sala de estar con rincón de trabajo"
+        ],
+        [
+          "10",
+          "Sala de estar con zona de sofás"
+        ],
+        [
+          "11",
+          "Cocina equipada con office"
+        ],
+        [
+          "12",
+          "Recibidor con escalera a la planta superior"
+        ],
+        [
+          "13",
+          "Dormitorio en suite con armarios empotrados"
+        ],
+        [
+          "14",
+          "Baño completo con ducha"
+        ],
+        [
+          "15",
+          "Dormitorio doble"
+        ],
+        [
+          "16",
+          "Dormitorio con armario empotrado"
+        ],
+        [
+          "17",
+          "Dormitorio con armario empotrado"
+        ],
+        [
+          "18",
+          "Sala de billar con salida al exterior"
+        ],
+        [
+          "19",
+          "Garaje con puerta automática y almacenaje"
+        ]
       ]
     }
   ]
