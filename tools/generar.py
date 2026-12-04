@@ -108,7 +108,7 @@ def cabeza(depth, titulo, desc, url, imagen='/assets/img/og-huspy.jpg', robots='
 def cabecera(depth, actual=''):
     r = rel(depth)
     enl = [('Vender', '#vender', ''), ('Personal Shopper', '#personal-shopper', ''), ('Financiación', '#financiar', ''),
-           ('Ayuda', 'ayuda/', 'ayuda'), ('Blog', 'blog/', 'blog')]
+           ('Gestiones', 'gestiones/', 'gestiones'), ('Blog', 'blog/', 'blog')]
     nav = ''.join(f'<a href="{r}{h}"{" aria-current=\"page\"" if k and k == actual else ""}>{n}</a>' for n, h, k in enl)
     return f'''<header class="site-header">
 <div class="wrap">
@@ -441,7 +441,7 @@ def blog():
 
 
 # ---------------------------------------------------------------- mapas para buscadores e IA
-ESTATICAS = [('/', None), ('/inmuebles/', 'cat'), ('/blog/', None), ('/equipo/', None), ('/equipo/wilson-vasquez/', None), ('/equipo/alexandra-pilapanta/', None), ('/vender/', None), ('/ayuda/', None),
+ESTATICAS = [('/', None), ('/inmuebles/', 'cat'), ('/blog/', None), ('/equipo/', None), ('/equipo/wilson-vasquez/', None), ('/equipo/alexandra-pilapanta/', None), ('/vender/', None), ('/gestiones/', None),
              ('/aviso-legal/', None), ('/privacidad/', None), ('/cookies/', None)]
 
 
