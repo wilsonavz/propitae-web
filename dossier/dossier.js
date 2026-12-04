@@ -35,7 +35,7 @@
       card.appendChild(a);
     }
     card.appendChild(el('span', { 'class': 'tag' }, d.estado || 'En venta'));
-    card.appendChild(el('h3', {}, d.titulo));
+    card.appendChild(el('h2', {}, d.titulo));
     var p = el('p', {}, (d.zona || '') + (d.precio ? ' · ' + d.precio : ''));
     card.appendChild(p);
 

@@ -97,6 +97,7 @@ a{color:var(--negro);}a:hover{color:var(--azul-texto);}
 .indice{background:var(--gris-fondo);border-radius:16px;padding:20px 24px;margin:0 0 2em;font-size:16px;}
 .indice strong{display:block;margin-bottom:6px;}
 .indice ol{margin:0;}
+.prose .indice a{color:var(--p-texto-2);}
 .fuentes{margin-top:2.4em;padding-top:1.2em;border-top:1px solid var(--gris-linea);font-size:14.5px;color:var(--gris-texto);}
 .fuentes h2{font-size:17px !important;margin:0 0 .6em !important;letter-spacing:0 !important;}
 .fuentes li,.fuentes p{color:var(--gris-texto);}
@@ -119,11 +120,11 @@ a{color:var(--negro);}a:hover{color:var(--azul-texto);}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;}
 .card{border:1px solid var(--gris-linea);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px;background:#FFF;text-decoration:none;color:var(--negro);transition:translate .4s,box-shadow .35s,border-color .35s;}
 a.card:hover{translate:0 -6px;box-shadow:0 22px 44px -22px rgba(0,0,0,.3);border-color:var(--azul);color:var(--negro);}
-.card h3{margin:0;font-size:23px;line-height:1.15;letter-spacing:-.01em;font-weight:700;}
+.card :is(h2,h3){margin:0;font-size:23px;line-height:1.15;letter-spacing:-.01em;font-weight:700;}
 .card p{margin:0;font-size:16px;color:#33363A;}
 .card .fecha{font-size:14px;color:var(--gris-texto);margin-top:auto;}
 .tag{align-self:flex-start;display:inline-flex;align-items:center;font-size:12.5px;font-weight:700;letter-spacing:.04em;padding:5px 12px;border-radius:999px;background:var(--gris-fondo);color:var(--negro);}
-.tag--azul{background:var(--p-azul-suave,#E6F5FB);color:var(--azul-texto);}
+.tag--azul{background:var(--p-azul-suave);color:var(--p-texto-2);}
 .tag--negra{background:var(--negro);color:#FFF;}
 .chips{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px;}
 .chips a,.chips span{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1px solid var(--gris-linea);border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:var(--negro);background:#FFF;}
@@ -140,7 +141,7 @@ a.card:hover{translate:0 -6px;box-shadow:0 22px 44px -22px rgba(0,0,0,.3);border
 .inm-card .foto .tag{position:absolute;left:14px;top:14px;background:#FFF;}
 .inm-card .cuerpo{padding:18px 20px 22px;display:flex;flex-direction:column;gap:6px;}
 .inm-card .precio{font-size:28px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1;}
-.inm-card h3{margin:0;font-size:17px;font-weight:600;line-height:1.3;}
+.inm-card :is(h2,h3){margin:0;font-size:17px;font-weight:600;line-height:1.3;}
 .inm-card .zona{font-size:14.5px;color:var(--gris-texto);}
 .pastillas{margin:8px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px;}
 .pastillas li{font-size:13.5px;font-weight:600;background:var(--gris-fondo);border-radius:999px;padding:5px 12px;white-space:nowrap;}
@@ -192,7 +193,7 @@ a.card:hover{translate:0 -6px;box-shadow:0 22px 44px -22px rgba(0,0,0,.3);border
 .caja-contacto .asesores b{color:var(--negro);}
 .caja-financiar{background:var(--p-azul-suave,#E6F5FB);border-radius:20px;padding:20px 22px;font-size:15.5px;}
 .caja-financiar b{display:block;font-size:17px;margin-bottom:4px;}
-.caja-financiar a{color:var(--azul-texto);font-weight:700;}
+.caja-financiar a{color:var(--p-texto-2);font-weight:700;}
 .otras{padding-bottom:var(--p-seccion,96px);}
 /* Visor de fotos */
 .visor{position:fixed;inset:0;z-index:90;background:rgba(11,11,12,.96);display:flex;flex-direction:column;}
@@ -202,7 +203,7 @@ a.card:hover{translate:0 -6px;box-shadow:0 22px 44px -22px rgba(0,0,0,.3);border
 .visor .barra button:hover,.visor .flecha:hover{background:rgba(255,255,255,.24);}
 .visor .escena{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;gap:12px;padding:0 12px 20px;}
 .visor figure{margin:0;flex:1;min-width:0;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;}
-.visor img{max-width:100%;max-height:calc(100% - 40px);object-fit:contain;border-radius:12px;}
+.visor img{width:auto;height:auto;max-width:100%;max-height:calc(100% - 40px);object-fit:contain;border-radius:12px;}
 .visor figcaption{color:#D9DCDF;font-size:15px;text-align:center;}
 @media (max-width:760px){.visor .flecha{position:absolute;bottom:24px}.visor .flecha.ant{left:20px}.visor .flecha.sig{right:20px}}
 

@@ -25,9 +25,9 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/img/equipo-huspy.jpg" as="image">
+<link rel="preload" href="assets/fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/equipo-huspy.webp" as="image">
 <link rel="stylesheet" href="assets/css/marca.css">
-<link rel="stylesheet" href="assets/css/fonts.css">
 <link rel="stylesheet" href="assets/css/extras.css">
 <script type="application/ld+json">
 {
@@ -122,7 +122,7 @@
 <style>
 body{margin:0;background:#FFFFFF;}
 html{scroll-behavior:smooth;scroll-padding-top:84px;scroll-snap-type:y proximity;}
-a{color:#0B0B0C;}a:hover{color:#007DB0;}
+a{color:#0B0B0C;}a:hover{color:var(--p-azul-texto);}
 input,select,textarea,button{font:inherit;}
 @keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 @keyframes zoomin{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
@@ -137,7 +137,7 @@ input,select,textarea,button{font:inherit;}
 @keyframes kbIn{from{transform:scale(1.2)}to{transform:scale(1)}}
 @keyframes para{from{transform:translateY(-2.5%)}to{transform:translateY(2.5%)}}
 @keyframes stepIn{from{opacity:.15}to{opacity:1}}
-@keyframes numBlue{from{color:#B3BAC0}to{color:#007DB0}}
+@keyframes numBlue{from{color:var(--p-texto-2)}to{color:var(--p-azul-texto)}}
 @keyframes k30{from{--num:0}to{--num:30}}
 @keyframes k100{from{--num:0}to{--num:100}}
 @keyframes k500{from{--num:0}to{--num:500}}
@@ -187,7 +187,7 @@ input,select,textarea,button{font:inherit;}
 <header style="position: sticky; top: 0; z-index: 50; background: rgba(11,11,12,0.92); backdrop-filter: blur(12px); color: #FFFFFF; border-bottom: 1px solid rgba(255,255,255,0.08)">
 <div style="max-width: 1280px; margin: 0 auto; padding: 14px clamp(20px, 4vw, 56px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px">
 <a href="#inicio" aria-label="Propitae, inicio" style="display: flex; align-items: center; gap: 14px; text-decoration: none; padding: 6px 0">
-<img src="assets/img/huspy-blanco.svg" alt="Huspy" style="height: 22px; width: auto; display: block">
+<img src="assets/img/huspy-blanco.svg" alt="Huspy" width="85" height="22" style="height: 22px; width: auto; display: block">
 <span class="byhuspy" style="display: flex; align-items: center; gap: 8px; border-left: 1px solid rgba(255,255,255,0.3); padding-left: 14px; color: #FFFFFF; font-size: 12px; font-weight: 500">Wilson y Alexandra</span>
 </a>
 <nav aria-label="Principal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 26px; font-size: 15px; font-weight: 500">
@@ -226,7 +226,7 @@ Wilson y Alexandra · Asesores de Huspy en Madrid
 <div style="flex: 1 1 400px; min-width: 0; max-width: 500px; margin: 0 auto 18px; position: relative; animation: zoomin 1.1s .2s ease both">
 <div aria-hidden="true" style="position: absolute; top: 18px; left: 18px; right: -18px; bottom: -18px; border: 1.5px solid #00A0DC; border-radius: 999px 999px 32px 32px"></div>
 <div style="position: relative; border-radius: 999px 999px 32px 32px; overflow: clip; aspect-ratio: 4 / 5; background: #E9E4DF">
-<img class="para" src="assets/img/equipo-huspy.jpg" alt="Wilson Vásquez y Alexandra Pilapanta, asesores de Huspy" style="position: absolute; left: 0; top: -3%; width: 100%; height: 106%; object-fit: cover; object-position: 50% 50%; display: block; will-change: transform">
+<img width="1254" height="1567" fetchpriority="high" class="para" src="assets/img/equipo-huspy.webp" alt="Wilson Vásquez y Alexandra Pilapanta, asesores de Huspy" style="position: absolute; left: 0; top: -3%; width: 100%; height: 106%; object-fit: cover; object-position: 50% 50%; display: block; will-change: transform">
 </div>
 </div>
 </div>
@@ -235,11 +235,11 @@ Wilson y Alexandra · Asesores de Huspy en Madrid
 <!-- HUSPY: LA RED QUE VENDE -->
 <section id="huspy" style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen)">
 <div style="background: #0B0B0C; color: #FFFFFF; border-radius: 32px; position: relative; overflow: clip">
-<img src="assets/img/madrid.jpg" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.22; display: block">
+<img src="assets/img/madrid.webp" alt="" width="612" height="405" loading="lazy" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.22; display: block">
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,11,12,0.96) 30%, rgba(11,11,12,0.6))"></div>
 <div style="position: relative; padding: clamp(56px, 8vw, 104px) clamp(24px, 6vw, 88px); display: flex; flex-direction: column; gap: 56px">
 <div class="rv" style="display: flex; flex-direction: column; gap: 22px; max-width: 880px">
-<img src="assets/img/huspy-blanco.svg" alt="Huspy" style="height: 30px; width: auto; display: block; align-self: flex-start">
+<img src="assets/img/huspy-blanco.svg" alt="Huspy" width="116" height="30" loading="lazy" style="height: 30px; width: auto; display: block; align-self: flex-start">
 <h2 style="margin: 0; font-size: clamp(34px, 4.8vw, 66px); line-height: 1; letter-spacing: -0.035em; font-weight: 700">La misma casa.<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none; color: #00A0DC">Otra forma de venderla.</span></h2>
 <p style="margin: 0; max-width: 660px; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.55; color: #D9DCDF">Huspy reúne lo que muy pocas inmobiliarias pueden ofrecer: tecnología propia, abogados, su propia firma de hipotecas y una red que enseña tu casa a compradores de toda España y de fuera. Nosotros lo ponemos a tu servicio en Madrid.</p>
 </div>
@@ -297,13 +297,13 @@ Wilson y Alexandra · Asesores de Huspy en Madrid
 <span style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 14px; font-weight: 800; letter-spacing: 0.12em">01</span><span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 50%; background: #0B0B0C; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 20px">↗</span></span>
 <span style="font-size: 34px; font-weight: 700; letter-spacing: -0.025em; line-height: 1.05">Vender <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">tu casa</span></span>
 <span style="font-size: 17px; line-height: 1.5; color: #33363A; flex-grow: 1">Precio con ventas reales de tu zona y tu casa en más de 30 portales.</span>
-<span style="font-size: 15px; font-weight: 700; color: #007DB0">Para propietarios →</span>
+<span style="font-size: 15px; font-weight: 700; color: var(--p-azul-texto)">Para propietarios →</span>
 </a>
 <a class="lift rv d1" href="#personal-shopper" style="text-decoration: none; color: #0B0B0C; border: 1px solid #D5D9DD; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 18px; min-height: 300px; background: #FFFFFF">
 <span style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 14px; font-weight: 800; letter-spacing: 0.12em">02</span><span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 50%; background: #0B0B0C; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 20px">↗</span></span>
 <span style="font-size: 34px; font-weight: 700; letter-spacing: -0.025em; line-height: 1.05">Comprar <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">tu casa</span></span>
 <span style="font-size: 17px; line-height: 1.5; color: #33363A; flex-grow: 1">Solo ves casas que encajan contigo, y antes de firmar la revisamos por dentro.</span>
-<span style="font-size: 15px; font-weight: 700; color: #007DB0">Para compradores →</span>
+<span style="font-size: 15px; font-weight: 700; color: var(--p-azul-texto)">Para compradores →</span>
 </a>
 <a class="lift rv d2" href="#financiar" style="text-decoration: none; color: #0B0B0C; border: 1px solid #D5D9DD; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 18px; min-height: 300px; background: #00A0DC">
 <span style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 14px; font-weight: 800; letter-spacing: 0.12em">03</span><span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 50%; background: #0B0B0C; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 20px">↗</span></span>
@@ -322,7 +322,7 @@ Wilson y Alexandra · Asesores de Huspy en Madrid
 <section id="vender" style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen); display: flex; flex-direction: column; gap: var(--p-hueco-bloque)">
 <div class="rv" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
 <div style="display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #007DB0">Vender tu casa</p>
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--p-azul-texto)">Vender tu casa</p>
 <h2 style="margin: 0; font-size: clamp(38px, 5vw, 70px); line-height: 1.04; letter-spacing: -0.035em; font-weight: 700">Lo que hace que tu casa<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">se venda antes.</span></h2>
 </div>
 <a class="btn" href="vender/" style="background: #0B0B0C; color: #FFFFFF; text-decoration: none; padding: 17px 28px; border-radius: 999px; font-size: 16px; font-weight: 700">Quiero vender mi casa</a>
@@ -378,7 +378,7 @@ Wilson y Alexandra · Asesores de Huspy en Madrid
 <div style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion) var(--p-margen) var(--p-seccion-media); display: flex; flex-direction: column; gap: var(--p-hueco-bloque)">
 <h2 style="margin: 0; font-size: clamp(36px, 4.8vw, 66px); line-height: 1; letter-spacing: -0.04em; font-weight: 700">Elige cómo<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">vender tu casa.</span></h2>
 <div style="background: #FFFFFF; border: 1.5px solid #D5D9DD; border-radius: 24px; padding: 26px 30px; display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-size: 15px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #007DB0">Los dos planes incluyen</p>
+<p style="margin: 0; font-size: 15px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--p-azul-texto)">Los dos planes incluyen</p>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 12px 32px"><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Valoración de tu vivienda</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Nota simple</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Portales nacionales e internacionales</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Fotografía profesional y vídeo</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Apoyo legal y administrativo</span></li></ul>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 24px; align-items: start">
@@ -407,14 +407,14 @@ Wilson y Alexandra · Asesores de Huspy en Madrid
 <div style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen) var(--p-seccion); display: flex; flex-direction: column; gap: var(--p-hueco-bloque)">
 <div class="rv" style="display: flex; flex-wrap: wrap; gap: 24px 72px; align-items: flex-end">
 <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #007DB0">Comprar</p>
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--p-texto-2)">Comprar</p>
 <h2 style="margin: 0; font-size: clamp(40px, 5.4vw, 76px); line-height: 1.04; letter-spacing: -0.04em; font-weight: 700">Personal Shopper<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">inmobiliario.</span></h2>
 </div>
 <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 19px; line-height: 1.5; color: #33363A">Buscamos, visitamos y negociamos por ti.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px">
 <div class="lift rv d1" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1.5px solid #0B0B0C; border-radius: 28px; padding: clamp(28px, 3.5vw, 40px); display: flex; flex-direction: column; gap: 20px">
-<span style="font-size: 13px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #007DB0">Para inversores</span>
+<span style="font-size: 13px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--p-azul-texto)">Para inversores</span>
 <h3 style="margin: 0; font-size: clamp(26px, 2.6vw, 34px); line-height: 1.05; letter-spacing: -0.02em; font-weight: 800">Invierte <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">con los números claros.</span></h3>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
 <li style="display: flex; gap: 14px; align-items: flex-start; font-size: 17px; line-height: 1.45"><span aria-hidden="true" style="flex: 0 0 26px; height: 26px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; margin-top: 1px">✓</span><span>Estudio de rentabilidad: precio, alquiler estimado y gastos</span></li>
@@ -423,7 +423,7 @@ Wilson y Alexandra · Asesores de Huspy en Madrid
 </ul>
 </div>
 <div class="lift rv" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1.5px solid #0B0B0C; border-radius: 28px; padding: clamp(28px, 3.5vw, 40px); display: flex; flex-direction: column; gap: 20px">
-<span style="font-size: 13px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #007DB0">Para compradores</span>
+<span style="font-size: 13px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--p-azul-texto)">Para compradores</span>
 <h3 style="margin: 0; font-size: clamp(26px, 2.6vw, 34px); line-height: 1.05; letter-spacing: -0.02em; font-weight: 800">Sin tiempo o sin experiencia <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">para buscar por tu cuenta.</span></h3>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
 <li style="display: flex; gap: 14px; align-items: flex-start; font-size: 17px; line-height: 1.45"><span aria-hidden="true" style="flex: 0 0 26px; height: 26px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; margin-top: 1px">✓</span><span>Hacemos la primera visita por ti y te contamos lo que las fotos no enseñan</span></li>
@@ -468,7 +468,7 @@ Wilson y Alexandra · Asesores de Huspy en Madrid
 <section id="nosotros" style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen)">
 <div style="display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: center">
 <div class="rv" style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 26px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #007DB0">Quiénes somos</p>
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--p-azul-texto)">Quiénes somos</p>
 <h2 style="margin: 0; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.04; letter-spacing: -0.035em; font-weight: 700">Conoce <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">a tu equipo</span></h2>
 <p style="margin: 0; font-size: clamp(19px, 1.8vw, 23px); line-height: 1.42">Somos Wilson y Alexandra, asesores de Huspy. Antes de asesorar, compramos e invertimos, y sabemos lo que es firmar sin entender. Por eso cada operación la llevamos nosotros, de la primera visita a la notaría.</p>
 <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #44474C">Somos el equipo PROPITAE y trabajamos en toda la Comunidad de Madrid.</p>
@@ -476,11 +476,11 @@ Wilson y Alexandra · Asesores de Huspy en Madrid
 </div>
 <div style="flex: 1 1 460px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: start">
 <figure class="lift zoom rv d1" style="margin: 0; display: flex; flex-direction: column; border: 1px solid #D5D9DD; border-radius: 20px; overflow: clip; background: #FFFFFF">
-<div style="aspect-ratio: 4 / 5; overflow: clip; background: #E6F5FB"><img src="assets/img/wilson.webp" alt="Wilson Vásquez, asesor inmobiliario" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 10%; display: block"></div>
+<div style="aspect-ratio: 4 / 5; overflow: clip; background: #E6F5FB"><img src="assets/img/wilson.webp" alt="Wilson Vásquez, asesor inmobiliario" width="900" height="1125" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 10%; display: block"></div>
 <figcaption style="padding: 16px 18px; display: flex; flex-direction: column; gap: 2px; background: #FFFFFF; border-top: 1.5px solid #0B0B0C"><strong style="font-size: 19px; font-weight: 800"><a href="equipo/wilson-vasquez/" style="color: inherit; text-decoration: none">Wilson Vásquez</a></strong><span style="font-size: 15px; color: #44474C">Asesor inmobiliario</span></figcaption>
 </figure>
 <figure class="lift zoom tocolor rv d2" style="margin: 48px 0 0; display: flex; flex-direction: column; border: 1px solid #D5D9DD; border-radius: 20px; overflow: clip; background: #FFFFFF">
-<div style="aspect-ratio: 4 / 5; overflow: clip; background: #E6F5FB"><img src="assets/img/alexandra.webp" alt="Alexandra Pilapanta, asesora inmobiliaria" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 10%; display: block"></div>
+<div style="aspect-ratio: 4 / 5; overflow: clip; background: #E6F5FB"><img src="assets/img/alexandra.webp" alt="Alexandra Pilapanta, asesora inmobiliaria" width="900" height="1125" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 10%; display: block"></div>
 <figcaption style="padding: 16px 18px; display: flex; flex-direction: column; gap: 2px; background: #FFFFFF; border-top: 1.5px solid #0B0B0C"><strong style="font-size: 19px; font-weight: 800"><a href="equipo/alexandra-pilapanta/" style="color: inherit; text-decoration: none">Alexandra Pilapanta</a></strong><span style="font-size: 15px; color: #44474C">Asesora inmobiliaria</span></figcaption>
 </figure>
 </div>
@@ -493,14 +493,14 @@ Wilson y Alexandra · Asesores de Huspy en Madrid
 <h2 style="margin: 0; font-size: clamp(38px, 4.8vw, 66px); line-height: 1.04; letter-spacing: -0.04em; font-weight: 700">Hablemos<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">de tu casa.</span></h2>
 <p style="margin: 0; font-size: 19px; line-height: 1.5; color: #33363A">Cuéntanos qué necesitas y te llamamos en menos de 24 horas. La primera valoración es gratis.</p>
 <div style="display: flex; align-items: center; gap: 0">
-<img src="assets/img/wilson.webp" alt="" style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; object-position: 50% 10%; border: 3px solid #FFFFFF; background: #E6F5FB; display: block">
-<img src="assets/img/alexandra.webp" alt="" style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; object-position: 50% 10%; border: 3px solid #FFFFFF; background: #E6F5FB; margin-left: -16px; display: block">
+<img src="assets/img/wilson.webp" alt="" width="60" height="60" loading="lazy" style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; object-position: 50% 10%; border: 3px solid #FFFFFF; background: #E6F5FB; display: block">
+<img src="assets/img/alexandra.webp" alt="" width="60" height="60" loading="lazy" style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; object-position: 50% 10%; border: 3px solid #FFFFFF; background: #E6F5FB; margin-left: -16px; display: block">
 <span style="margin-left: 14px; font-size: 16px; font-weight: 600">Wilson y Alexandra te atienden personalmente</span>
 </div>
 <div style="display: flex; flex-direction: column; gap: 0; font-size: 18px">
 <a href="tel:+34665288919" style="text-decoration: none; display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid #D5D9DD; padding: 16px 0"><span style="color: #44474C">Teléfono</span><strong>665 288 919</strong></a>
 <a href="mailto:hola@propitae.es" style="text-decoration: none; display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid #D5D9DD; padding: 16px 0"><span style="color: #44474C">Email</span><strong>hola@propitae.es</strong></a>
-<a href="https://wa.me/34665288919?text=Hola%2C%20os%20escribo%20desde%20la%20web%20propitae.es%20y%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" style="text-decoration: none; display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid #D5D9DD; border-bottom: 1px solid #D5D9DD; padding: 16px 0"><span style="color: #44474C">WhatsApp</span><strong style="color: #007DB0">Escríbenos →</strong></a>
+<a href="https://wa.me/34665288919?text=Hola%2C%20os%20escribo%20desde%20la%20web%20propitae.es%20y%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" style="text-decoration: none; display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid #D5D9DD; border-bottom: 1px solid #D5D9DD; padding: 16px 0"><span style="color: #44474C">WhatsApp</span><strong style="color: var(--p-azul-texto)">Escríbenos →</strong></a>
 </div>
 </div>
 <!-- FORMULARIO: envía a hola@propitae.es mediante FormSubmit (formsubmit.co).
@@ -539,7 +539,7 @@ Wilson y Alexandra · Asesores de Huspy en Madrid
 <footer style="background: #0B0B0C; color: #FFFFFF">
 <div style="max-width: 1280px; margin: 0 auto; padding: 56px clamp(20px, 4vw, 56px) 112px; display: flex; flex-direction: column; gap: 36px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 14px"><img src="assets/img/huspy-blanco.svg" alt="Huspy" style="height: 40px; width: auto; display: block; align-self: flex-start"><span style="font-size: 16px; color: #D9DCDF">Wilson y Alexandra, asesores inmobiliarios en Madrid</span></div>
+<div style="display: flex; flex-direction: column; gap: 14px"><img src="assets/img/huspy-blanco.svg" alt="Huspy" width="155" height="40" loading="lazy" style="height: 40px; width: auto; display: block; align-self: flex-start"><span style="font-size: 16px; color: #D9DCDF">Wilson y Alexandra, asesores inmobiliarios en Madrid</span></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px; border-top: 1px solid rgba(255,255,255,0.15); padding-top: 20px; font-size: 14px">
 <span style="color: #BFC3C7">© 2026 Equipo Propitae</span>

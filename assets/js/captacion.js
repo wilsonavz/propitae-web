@@ -36,6 +36,30 @@
   }
   function idEvento() { return 'web-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8); }
   function aviso(el, texto, tipo) { el.textContent = texto; el.className = 'cap-estado ' + (tipo || 'error'); el.hidden = false; }
+  function validar(form, estado) {
+    estado.textContent = '';
+    var telefono = form.elements.tel;
+    telefono.removeAttribute('aria-invalid');
+    telefono.removeAttribute('aria-describedby');
+    if (!form.reportValidity()) return false;
+    if (telValido(valor(form, 'tel'))) return true;
+    telefono.setAttribute('aria-invalid', 'true');
+    telefono.setAttribute('aria-describedby', estado.id);
+    aviso(estado, 'Revisa el teléfono: tiene que ser un número español de 9 cifras.');
+    telefono.focus();
+    return false;
+  }
+
+  function limpiarErrorTelefono(form, estado) {
+    var telefono = form.elements.tel;
+    telefono.addEventListener('input', function () {
+      if (!telefono.hasAttribute('aria-invalid')) return;
+      telefono.removeAttribute('aria-invalid');
+      telefono.removeAttribute('aria-describedby');
+      estado.textContent = '';
+    });
+  }
+
   var FECHA = new Intl.DateTimeFormat('es-ES', { timeZone: 'Europe/Madrid', weekday: 'long', day: 'numeric', month: 'long' });
   var DIA_CORTO = new Intl.DateTimeFormat('es-ES', { timeZone: 'Europe/Madrid', weekday: 'short', day: 'numeric' });
   function fechaLarga(ms) { return FECHA.format(new Date(ms)).replace(',', ''); }
@@ -59,11 +83,12 @@
   // ---------- reserva de la llamada (huecos del CRM) ----------
   function reserva(caja, token, opciones) {
     opciones = opciones || {};
-    var estado = $('.cap-estado', caja) || caja.appendChild(Object.assign(document.createElement('p'), { className: 'cap-estado', hidden: true }));
+    var estado = $('.cap-estado', caja) || caja.appendChild(Object.assign(document.createElement('p'), { className: 'cap-estado' }));
     var lista = $('.cap-dias', caja);
     var boton = $('.cap-confirmar', caja);
     var elegido = null;
     estado.setAttribute('role', 'status');
+    estado.setAttribute('aria-atomic', 'true');
     function terminado(dia, ms, hora) {
       caja.innerHTML = '<h2>Hecho. <span class="serif">Te llamamos.</span></h2><p>El <strong></strong> a las <strong></strong>. Si te surge algo, escríbenos por WhatsApp y lo cambiamos.</p><div class="cap-acciones"><a class="btn btn-wa" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>';
       var s = caja.querySelectorAll('strong');
@@ -74,6 +99,7 @@
     function caducado() {
       caja.innerHTML = '<h2>Este enlace <span class="serif">ya no vale.</span></h2><p>Los enlaces para elegir hora duran unos días. Pide la llamada de nuevo o escríbenos por WhatsApp.</p><div class="cap-acciones"><a class="btn btn-negro" href="/cita/">Pedir una llamada</a><a class="btn btn-wa" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>';
       $('.btn-wa', caja).href = WA;
+      caja.focus();
     }
     function pintar(r) {
       if (r.reservada) return terminado(r.dia, r.reservada, r.hora);
@@ -95,6 +121,7 @@
           b.addEventListener('click', function () {
             $$('button', hs).forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
             b.setAttribute('aria-pressed', 'true'); elegido = h;
+            estado.textContent = '';
             boton.hidden = false; boton.disabled = false;
             boton.textContent = 'Confirmar: ' + fechaLarga(h.ms) + ', ' + h.hora;
           });
@@ -112,7 +139,6 @@
       });
     }
     function cargar() {
-      estado.hidden = true;
       lista.innerHTML = '<p class="cap-nota">Cargando horas libres…</p>';
       return fetch(ALTA + '/l/huecos?t=' + encodeURIComponent(token), { headers: { Accept: 'application/json' } })
         .then(function (r) { return r.json().then(function (j) { return { status: r.status, j: j }; }); })
@@ -167,12 +193,11 @@
   var fv = $('#form-vender');
   if (fv) {
     var ev = $('.cap-estado', fv), bv = $('button[type="submit"]', fv);
+    limpiarErrorTelefono(fv, ev);
     fv.addEventListener('submit', function (e) {
       e.preventDefault();
-      ev.hidden = true;
-      if (!fv.reportValidity()) return;
+      if (!validar(fv, ev)) return;
       var tel = valor(fv, 'tel');
-      if (!telValido(tel)) { aviso(ev, 'Revisa el teléfono: tiene que ser un número español de 9 cifras.'); fv.elements.tel.focus(); return; }
       var cuando = valor(fv, 'cuando');
       var d = {
         nombre: valor(fv, 'nombre'), tel: normTel(tel), email: valor(fv, 'email'),
@@ -218,21 +243,20 @@
   if (fc) {
     var ec = $('.cap-estado', fc), bc = $('button[type="submit"]', fc), cpCampo = $('#cita-cp-campo'), cp = fc.elements.cp;
     function motivo() { return valor(fc, 'motivo'); }
-    function ajustar() { var v = motivo() === 'vender'; cpCampo.hidden = !v; cp.required = v; }
+    function ajustar() { var v = motivo() === 'vender'; cpCampo.hidden = !v; cp.required = v; cp.disabled = !v; }
     $$('input[name="motivo"]', fc).forEach(function (r) { r.addEventListener('change', ajustar); });
     ajustar();
+    limpiarErrorTelefono(fc, ec);
     fc.addEventListener('submit', function (e) {
       e.preventDefault();
-      ec.hidden = true;
-      if (!fc.reportValidity()) return;
+      if (!validar(fc, ec)) return;
       var tel = valor(fc, 'tel');
-      if (!telValido(tel)) { aviso(ec, 'Revisa el teléfono: tiene que ser un número español de 9 cifras.'); fc.elements.tel.focus(); return; }
       var nombre = valor(fc, 'nombre'), m = motivo();
       var textos = { vender: 'Vender mi casa', comprar: 'Comprar', financiar: 'Financiar', otro: 'Otra consulta' };
       function reponer() { bc.disabled = false; bc.textContent = 'Pedir la llamada'; }
       function email() {
         return porEmail('Petición de llamada desde propitae.es/cita', {
-          nombre: nombre, telefono: normTel(tel), motivo: textos[m] || m, 'código postal': valor(fc, 'cp'),
+          nombre: nombre, telefono: normTel(tel), motivo: textos[m] || m, 'código postal': m === 'vender' ? valor(fc, 'cp') : '',
           'mejor momento': valor(fc, 'momento'), mensaje: valor(fc, 'mensaje'), whatsapp: valor(fc, 'whatsapp') ? 'Acepta' : 'No', origen: marcas().utm_source || 'web'
         }).then(function (ok) {
           if (ok) return respuesta(fc, nombre, { respaldo: true });

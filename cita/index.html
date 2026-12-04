@@ -22,12 +22,13 @@
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="manifest" href="../site.webmanifest">
 <link rel="preload" href="../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/marca.css">
-<link rel="stylesheet" href="../assets/css/base.css?v=20261121">
+<link rel="stylesheet" href="../assets/css/base.css?v=20261130">
 <link rel="stylesheet" href="../assets/css/extras.css">
-<link rel="stylesheet" href="../assets/css/captacion.css?v=20261201">
+<link rel="stylesheet" href="../assets/css/captacion.css?v=20261204">
 <script src="../assets/js/site.js" defer></script>
-<script src="../assets/js/captacion.js?v=20261125" defer></script>
+<script src="../assets/js/captacion.js?v=20261130" defer></script>
 </head>
 <body>
 <a class="sr-only" href="#contenido">Saltar al contenido</a>
@@ -62,7 +63,7 @@
 <p class="cap-saludo" style="font-weight:700">Hola.</p>
 <h2>Elige cuándo <span class="serif">te llamamos.</span></h2>
 <p>Una llamada corta para conocer tu casa y lo que necesitas.</p>
-<p class="cap-estado" role="status" aria-live="polite" hidden></p>
+<p class="cap-estado" role="status" aria-atomic="true"></p>
 <div class="cap-dias"></div>
 <p style="margin:0"><button type="button" class="cap-enviar cap-confirmar" hidden>Confirmar</button></p>
 </div>
@@ -85,15 +86,15 @@
 <label class="cap-campo">Nombre<input type="text" name="nombre" required maxlength="120" autocomplete="name" placeholder="Tu nombre"></label>
 <label class="cap-campo">Teléfono<input type="tel" name="tel" required maxlength="20" autocomplete="tel" inputmode="tel" placeholder="600 000 000"></label>
 </div>
-<label class="cap-campo">¿Cuándo te viene mejor?<select name="momento">
+<label class="cap-campo">¿Cuándo te viene mejor?<select name="momento" autocomplete="off">
 <option value="">Me da igual</option>
 <option>Por la mañana</option>
 <option>Por la tarde</option>
 </select></label>
-<label class="cap-campo">Mensaje <small>(opcional)</small><textarea name="mensaje" rows="3" maxlength="1000" placeholder="Si es por una casa en concreto, dinos cuál"></textarea></label>
+<label class="cap-campo">Mensaje <small>(opcional)</small><textarea name="mensaje" autocomplete="off" rows="3" maxlength="1000" placeholder="Si es por una casa en concreto, dinos cuál"></textarea></label>
 <label class="cap-check"><input type="checkbox" name="privacidad" required> <span>Acepto la <a href="../privacidad/">política de privacidad</a> y que me llaméis para responder a mi consulta.</span></label>
 <label class="cap-check"><input type="checkbox" name="whatsapp"> <span>Podéis escribirme por WhatsApp para confirmar la llamada.</span></label>
-<p class="cap-estado" role="status" aria-live="polite" hidden></p>
+<p id="cap-error-envio" class="cap-estado" role="status" aria-atomic="true"></p>
 <button type="submit" class="cap-enviar">Pedir la llamada</button>
 </form>
 
@@ -101,7 +102,7 @@
 <h2>Gracias.</h2>
 <p class="cap-hecho-texto"></p>
 <div id="cap-reserva" tabindex="-1" hidden>
-<p class="cap-estado" role="status" aria-live="polite" hidden></p>
+<p class="cap-estado" role="status" aria-atomic="true"></p>
 <div class="cap-dias"></div>
 <p style="margin:16px 0 0"><button type="button" class="cap-enviar cap-confirmar" hidden>Confirmar</button></p>
 </div>
@@ -120,7 +121,7 @@
 <footer style="background: #0B0B0C; color: #FFFFFF">
 <div style="max-width: 1280px; margin: 0 auto; padding: 56px clamp(20px, 4vw, 56px) 112px; display: flex; flex-direction: column; gap: 36px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 14px"><img src="/assets/img/huspy-blanco.svg" alt="Huspy" style="height: 40px; width: auto; display: block; align-self: flex-start"><span style="font-size: 16px; color: #D9DCDF">Wilson y Alexandra, asesores inmobiliarios en Madrid</span></div>
+<div style="display: flex; flex-direction: column; gap: 14px"><img src="/assets/img/huspy-blanco.svg" alt="Huspy" width="155" height="40" loading="lazy" style="height: 40px; width: auto; display: block; align-self: flex-start"><span style="font-size: 16px; color: #D9DCDF">Wilson y Alexandra, asesores inmobiliarios en Madrid</span></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px; border-top: 1px solid rgba(255,255,255,0.15); padding-top: 20px; font-size: 14px">
 <span style="color: #BFC3C7">© 2026 Equipo Propitae</span>
