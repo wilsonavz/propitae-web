@@ -25,6 +25,8 @@
   --p-azul:#00A0DC;           /* acento: botón principal, cifras, la A */
   --p-azul-texto:#007DB0;     /* texto y enlaces azules sobre blanco */
   --p-azul-suave:#E6F5FB;     /* resaltado suave, retratos */
+  --p-crema:#F7F5F1;          /* fondo cálido de secciones de la web (05/12/2026) */
+  --p-piedra:#EEEBE5;         /* píldoras y fondos de foto sobre crema */
   --p-blanco:#FFFFFF;
   --p-fondo:#F2F4F5;          /* secciones alternas, fondo de herramientas */
   --p-linea:#D5D9DD;          /* bordes y divisores */
