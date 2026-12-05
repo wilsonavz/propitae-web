@@ -20,7 +20,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0B0B0C">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
@@ -170,8 +170,6 @@ input,select,textarea,button{font:inherit;}
 .tocolor:hover img{filter:grayscale(0);}
 .navlink{position:relative;}
 .navlink:hover{color:var(--p-azul-texto) !important;}
-@media (max-width: 760px){.toplink{display:none !important;}}
-@media (max-width: 440px){.byhuspy{gap:6px !important;padding-left:10px !important;font-size:11px !important;}.byhuspy img{height:11px !important;}a[href="#inicio"]{gap:10px !important;}a[href="#inicio"]>img{height:19px !important;}header>div{flex-wrap:nowrap !important;gap:10px !important;}header a[href="#contacto"]{padding:10px 16px !important;font-size:14px !important;white-space:nowrap;}}
 @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important;}html{scroll-behavior:auto;}.ticker-track{animation:ticker 32s linear infinite !important;}}
 .motivo{background:#FFFFFF;color:#0B0B0C;}.motivo.on{background:#0B0B0C;color:#FFFFFF;}
 .pp{font-family:var(--p-sans);color:var(--p-negro);background:#FFFFFF;font-size:17px;line-height:1.55;overflow-x:clip}
@@ -191,14 +189,6 @@ input,select,textarea,button{font:inherit;}
 .pp-crema{background:var(--p-crema)}
 .pp-cab-sec{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px 40px;margin-bottom:44px}
 
-/* cabecera */
-.pp-cab{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid #E4E1DA}
-.pp-cab-in{display:flex;align-items:center;justify-content:space-between;gap:12px 32px;min-height:76px}
-.pp-marca{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--p-negro)}
-.pp-marca img{height:22px;width:auto;display:block}
-.pp-marca span{border-left:1px solid var(--p-linea);padding-left:14px;color:#55585D;font-size:14px;font-weight:500}
-.pp-nav{display:flex;align-items:center;gap:4px 28px;font-size:15px;font-weight:500}
-.pp-nav a.navlink{color:var(--p-negro);text-decoration:none;padding:12px 0}
 
 /* portada */
 .pp-hero{background:var(--p-crema);padding:clamp(44px,5vw,72px) 0 clamp(56px,6vw,88px)}
@@ -302,16 +292,6 @@ input,select,textarea,button{font:inherit;}
 .pp-cierre-ph{min-height:300px}
 .pp-cierre-ph img{width:100%;height:100%;object-fit:cover;display:block}
 
-/* pie */
-.pp-pie{border-top:1px solid #DDD8CF;padding:40px 0 104px;font-size:14px;color:#55585D}
-.pp-pie-in{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
-.pp-pie-in img{height:30px;width:auto;display:block}
-.pp-pie a{color:#55585D;text-decoration:none}
-.pp-pie a:hover{color:var(--p-azul-texto)}
-.pp-legal{display:flex;flex-wrap:wrap;gap:4px 18px}
-.pp-pie-d{margin-left:auto}
-.pp .sello-clickia{font-size:12.5px;margin-top:18px}
-.pp .sello-clickia a{color:#8A8F94}
 
 @media (max-width: 960px){
 .pp-hero-in,.pp-nos{grid-template-columns:1fr}
@@ -323,32 +303,32 @@ input,select,textarea,button{font:inherit;}
 .pp-cifras div:nth-child(n+3){border-top:1px solid #DDD8CF}
 .pp-cierre{grid-template-columns:1fr}
 .pp-nos{gap:48px}
-.pp-pie-d{margin-left:0}
 }
-@media (max-width: 760px){.toplink{display:none !important}}
 @media (max-width: 560px){
 .pp-cifras div{padding:28px 18px}
 .pp-cred,.pp-ps-g{grid-template-columns:1fr}
-.pp-marca span{font-size:12px;padding-left:10px}
-.pp-marca{gap:10px}
 }
 </style>
+<link rel="stylesheet" href="/assets/css/marco.css?v=20261205">
 </head>
 <body>
 <div class="pp">
 
-<!-- CABECERA -->
-<header class="pp-cab">
-<div class="pp-w pp-cab-in">
-<a href="#inicio" class="pp-marca" aria-label="Propitae, inicio"><img src="assets/img/huspy-negro.svg" alt="Huspy" width="85" height="22"><span class="byhuspy">Wilson y Alexandra</span></a>
-<nav aria-label="Principal" class="pp-nav">
-<a class="navlink toplink" href="vender/">Vender</a>
-<a class="navlink toplink" href="#personal-shopper">Comprar</a>
-<a class="navlink toplink" href="#financiar">Financiación</a>
-<a class="navlink toplink" href="gestiones/">Gestiones</a>
-<a class="navlink toplink" href="#nosotros">Nosotros</a>
-<a class="navlink toplink" href="blog/">Blog</a>
-<a class="btn pp-b pp-b2 pp-b-peq" href="cita/">Contactar</a>
+<!-- CABECERA: tools/cabecera.html -->
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="/" aria-label="Propitae, inicio">
+<img src="/assets/img/huspy-negro.svg" alt="Huspy" width="85" height="22">
+<span class="by">Wilson y Alexandra</span>
+</a>
+<nav class="site-nav" aria-label="Principal">
+<a href="/vender/">Vender</a>
+<a href="/personal-shopper/">Comprar</a>
+<a href="/financiacion/">Financiación</a>
+<a href="/gestiones/">Gestiones</a>
+<a href="/#nosotros">Nosotros</a>
+<a href="/blog/">Blog</a>
+<a class="cta" href="/cita/">Contactar</a>
 </nav>
 </div>
 </header>
@@ -384,8 +364,8 @@ input,select,textarea,button{font:inherit;}
 <div class="pp-cab-sec rv"><h2 class="pp-h2">¿En qué te <em>podemos ayudar?</em></h2><p class="pp-lead">Vender, comprar o financiar. Siempre con las mismas dos personas.</p></div>
 <div class="pp-serv">
 <a id="vender" class="pp-card lift zoom rv" href="vender/"><span class="pp-ph"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/04-m.webp" alt="Jardín de una casa en venta" width="800" height="533" loading="lazy"></span><span class="pp-tx"><span class="pp-num">01</span><b>Vender tu casa</b><span>Precio con ventas reales de tu zona y tu casa en más de 30 portales.</span><span class="pp-enl">Para propietarios →</span></span></a>
-<a id="comprar" class="pp-card lift zoom rv d1" href="#personal-shopper"><span class="pp-ph"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/02-m.webp" alt="Piscina cubierta de una casa en venta" width="800" height="533" loading="lazy"></span><span class="pp-tx"><span class="pp-num">02</span><b>Comprar tu casa</b><span>Solo ves casas que encajan contigo, y antes de firmar la revisamos por dentro.</span><span class="pp-enl">Para compradores →</span></span></a>
-<a id="financiar" class="pp-card lift zoom rv d2" href="cita/?motivo=financiar"><span class="pp-ph"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/03-m.webp" alt="Salón luminoso con comedor" width="800" height="533" loading="lazy"></span><span class="pp-tx"><span class="pp-num">03</span><b>Financiar tu hipoteca</b><span>Hemos conseguido hipoteca a clientes a los que su banco se la había negado.</span><span class="pp-enl">Financiación hipotecaria →</span></span></a>
+<a id="comprar" class="pp-card lift zoom rv d1" href="personal-shopper/"><span class="pp-ph"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/02-m.webp" alt="Piscina cubierta de una casa en venta" width="800" height="533" loading="lazy"></span><span class="pp-tx"><span class="pp-num">02</span><b>Comprar tu casa</b><span>Solo ves casas que encajan contigo, y antes de firmar la revisamos por dentro.</span><span class="pp-enl">Para compradores →</span></span></a>
+<a id="financiar" class="pp-card lift zoom rv d2" href="financiacion/"><span class="pp-ph"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/03-m.webp" alt="Salón luminoso con comedor" width="800" height="533" loading="lazy"></span><span class="pp-tx"><span class="pp-num">03</span><b>Financiar tu hipoteca</b><span>Hemos conseguido hipoteca a clientes a los que su banco se la había negado.</span><span class="pp-enl">Financiación hipotecaria →</span></span></a>
 </div>
 </div>
 </section>
@@ -409,7 +389,7 @@ input,select,textarea,button{font:inherit;}
 <p class="pp-ceja">Personal Shopper inmobiliario</p>
 <h2 class="pp-h2">Te buscamos la casa, <em>o la inversión.</em></h2>
 <p>Buscamos, visitamos y negociamos por ti. Solo te enseñamos lo que encaja contigo, y antes de firmar entramos a revisarla por dentro.</p>
-<a class="btn pp-b pp-b2" href="cita/?motivo=shopper">Quiero mi Personal Shopper</a>
+<div class="pp-acc"><a class="btn pp-b pp-b2" href="cita/?motivo=shopper">Quiero mi Personal Shopper</a><a class="btn pp-b pp-b3" href="personal-shopper/">Cómo trabajamos</a></div>
 </div>
 <div class="pp-ps-g">
 <div class="rv d1"><p class="pp-ceja">Para inversores</p><b>Invierte con los números claros.</b><ul><li>Rentabilidad: precio, alquiler estimado y gastos</li><li>Oportunidades por debajo de mercado</li><li>Coste de la reforma antes de comprar</li></ul></div>
@@ -432,7 +412,7 @@ input,select,textarea,button{font:inherit;}
 <a href="equipo/wilson-vasquez/"><b>Wilson Vásquez</b>Técnico Superior en Proyectos de Edificación</a>
 <a href="equipo/alexandra-pilapanta/"><b>Alexandra Pilapanta</b>Más de 20 años en administración y atención al cliente</a>
 </div>
-<div class="pp-firma"><em>Wilson y Alexandra</em><img src="assets/img/propitae-color.svg" alt="propitae" width="140" height="37" loading="lazy"></div>
+<div class="pp-firma"><em>Wilson y Alexandra</em><img src="assets/img/propitae-color-mark.svg" alt="propitae" width="127" height="30" loading="lazy"></div>
 </div>
 </div>
 </section>
@@ -481,15 +461,33 @@ input,select,textarea,button{font:inherit;}
 </div>
 </section>
 
-<!-- PIE -->
-<footer class="pp-pie">
-<div class="pp-w pp-pie-in">
-<img src="assets/img/propitae-color.svg" alt="propitae" width="140" height="37" loading="lazy">
-<span>Equipo PROPITAE · Asesores de Huspy en Madrid</span>
-<nav aria-label="Legal" class="pp-legal"><a href="equipo/">Equipo</a><a href="aviso-legal/">Aviso legal</a><a href="privacidad/">Privacidad</a><a href="cookies/">Cookies</a></nav>
-<span class="pp-pie-d"><a href="mailto:hola@propitae.es">hola@propitae.es</a> · <a href="tel:+34665288919">665 288 919</a></span>
+<!-- PIE: tools/pie.html -->
+<footer class="site-footer">
+<div class="wrap">
+<div class="pie-arriba">
+<a class="pie-marca" href="/" aria-label="Propitae, inicio"><img src="/assets/img/propitae-color-mark.svg" alt="propitae" width="144" height="34" loading="lazy"></a>
+<p class="pie-lema">Equipo PROPITAE · Asesores de Huspy en Madrid</p>
+<p class="pie-contacto"><a href="mailto:hola@propitae.es">hola@propitae.es</a><a href="tel:+34665288919">665 288 919</a></p>
 </div>
-<div class="pp-w sello-clickia"><a href="https://clickia.io/?ref=propitae.es">Diseñada por <b>Clickia</b></a></div>
+<div class="pie-abajo">
+<nav class="pie-menu" aria-label="Secciones">
+<a href="/vender/">Vender</a>
+<a href="/personal-shopper/">Personal Shopper</a>
+<a href="/financiacion/">Financiación</a>
+<a href="/gestiones/">Gestiones</a>
+<a href="/inmuebles/">Inmuebles</a>
+<a href="/blog/">Blog</a>
+<a href="/equipo/">Equipo</a>
+</nav>
+<nav class="pie-legal" aria-label="Legal">
+<span>© 2026 Equipo Propitae</span>
+<a href="/aviso-legal/">Aviso legal</a>
+<a href="/privacidad/">Privacidad</a>
+<a href="/cookies/">Cookies</a>
+</nav>
+</div>
+<p class="sello-clickia"><a href="https://clickia.io/?ref=propitae.es">Diseñada por <b>Clickia</b></a></p>
+</div>
 </footer>
 
 <a class="wa-float" href="https://wa.me/34665288919?text=Hola%2C%20os%20escribo%20desde%20la%20web%20propitae.es%20y%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp">
