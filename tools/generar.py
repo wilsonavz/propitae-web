@@ -91,14 +91,14 @@ def cabeza(depth, titulo, desc, url, imagen='/assets/img/og-huspy.jpg', robots='
 <meta property="og:url" content="{WEB}{url}">
 <meta property="og:image" content="{WEB}{imagen}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0B0B0C">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/png" sizes="32x32" href="{r}assets/img/favicon-32.png">
 <link rel="apple-touch-icon" href="{r}assets/img/apple-touch-icon.png">
 <link rel="manifest" href="{r}site.webmanifest">
 <link rel="alternate" type="text/plain" title="Resumen para asistentes de IA" href="/llms.txt">
 <link rel="preload" href="{r}assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>{preload_serif}
 <link rel="stylesheet" href="{r}assets/css/marca.css">
-<link rel="stylesheet" href="{r}assets/css/base.css?v=20261130">
+<link rel="stylesheet" href="{r}assets/css/base.css?v=20261205">
 <link rel="stylesheet" href="{r}assets/css/extras.css">
 <script src="{r}assets/js/site.js" defer></script>{extra}
 {chr(10).join(ld(d) for d in datos)}
@@ -109,22 +109,9 @@ def cabeza(depth, titulo, desc, url, imagen='/assets/img/og-huspy.jpg', robots='
 
 
 def cabecera(depth, actual=''):
-    r = rel(depth)
-    enl = [('Vender', '#vender', ''), ('Personal Shopper', '#personal-shopper', ''), ('Financiación', '#financiar', ''),
-           ('Gestiones', 'gestiones/', 'gestiones'), ('Blog', 'blog/', 'blog')]
-    nav = ''.join(f'<a href="{r}{h}"{" aria-current=\"page\"" if k and k == actual else ""}>{n}</a>' for n, h, k in enl)
-    return f'''<header class="site-header">
-<div class="wrap">
-<a class="brand" href="{r or './'}" aria-label="Propitae, inicio">
-<img src="{r}assets/img/huspy-blanco.svg" alt="Huspy" width="85" height="22">
-<span class="by">Wilson y Alexandra</span>
-</a>
-<nav class="site-nav" aria-label="Principal">
-{nav}<a class="cta" href="{r}#contacto">Contactar</a>
-</nav>
-</div>
-</header>
-'''
+    # La cabecera es la misma en toda la web: sale de tools/cabecera.html (ver tools/marco.py)
+    import marco
+    return marco.cabecera(f'{actual}/x') + '\n'
 
 
 def pie(depth, scripts=()):
@@ -293,7 +280,7 @@ def ficha_inmueble(i, todos):
 {f'<a class="btn btn-borde btn-bloque" href="{E(i["dossier"])}" target="_blank" rel="noopener">{svg("pdf")}Descargar el dosier</a>' if i.get('dossier') else ''}
 <div class="asesores"><img src="{rel(d)}assets/img/wilson.webp" alt="" width="48" height="48" loading="lazy"><img src="{rel(d)}assets/img/alexandra.webp" alt="" width="48" height="48" loading="lazy"><span><b>Wilson y Alexandra</b><br>Te la enseñamos cuando mejor te venga.</span></div>
 </div>
-<div class="caja-financiar"><b>¿Necesitas financiación?</b>Estudio gratuito de tu capacidad de compra y comparación de ofertas de varios bancos. <a href="{rel(d)}#financiar">Cómo te ayudamos</a></div>
+<div class="caja-financiar"><b>¿Necesitas financiación?</b>Estudio gratuito de tu capacidad de compra y comparación de ofertas de varios bancos. <a href="{rel(d)}financiacion/">Cómo te ayudamos</a></div>
 </aside>
 </div>
 </div>
@@ -337,7 +324,7 @@ def catalogo():
 </section>
 <section class="wrap" style="padding-bottom:var(--p-seccion)">
 <div class="cta-bloque" style="margin-top:0"><strong>¿No encuentras lo que buscas?</strong><span>Con el Personal Shopper inmobiliario buscamos, visitamos y negociamos por ti. Y si vendes, valoramos tu casa gratis y sin compromiso.</span>
-<div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn-azul" href="../#personal-shopper">Busco casa</a><a class="btn btn-borde" style="color:#FFF;border-color:rgba(255,255,255,.45)" href="../#contacto">Quiero vender</a></div></div>
+<div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn-azul" href="../personal-shopper/">Busco casa</a><a class="btn btn-borde" style="border-color:#0B0B0C" href="../vender/">Quiero vender</a></div></div>
 </section>
 </main>
 '''
@@ -412,7 +399,7 @@ def articulo(a, todos):
 {indice}
 {cuerpo}
 {faq}
-<aside class="cta-bloque"><strong>{E(cta[0])}</strong><span>{E(cta[1])}</span><a class="btn btn-azul" href="{rel(d)}#contacto">{E(cta[2])}</a></aside>
+<aside class="cta-bloque"><strong>{E(cta[0])}</strong><span>{E(cta[1])}</span><a class="btn btn-azul" href="{rel(d)}cita/">{E(cta[2])}</a></aside>
 <aside class="autor"><img src="{rel(d)}{au['foto'].lstrip('/')}" alt="" width="72" height="72" loading="lazy"><div><strong>{E(au['nombre'])}</strong><br><span>{E(au['cargo'])} <a href="{rel(d)}{au['url'].lstrip('/')}">Ver perfil</a></span></div></aside>
 {fuentes}
 </div>
@@ -471,7 +458,7 @@ def blog():
 
 
 # ---------------------------------------------------------------- mapas para buscadores e IA
-ESTATICAS = [('/', None), ('/inmuebles/', 'cat'), ('/blog/', None), ('/equipo/', None), ('/equipo/wilson-vasquez/', None), ('/equipo/alexandra-pilapanta/', None), ('/vender/', None), ('/gestiones/', None),
+ESTATICAS = [('/', None), ('/inmuebles/', 'cat'), ('/blog/', None), ('/equipo/', None), ('/equipo/wilson-vasquez/', None), ('/equipo/alexandra-pilapanta/', None), ('/vender/', None), ('/personal-shopper/', None), ('/financiacion/', None), ('/gestiones/', None),
              ('/aviso-legal/', None), ('/privacidad/', None), ('/cookies/', None)]
 
 
@@ -503,4 +490,7 @@ if __name__ == '__main__':
     inms = catalogo()
     arts = blog()
     mapas(inms, arts)
+    import marco  # cabecera, pie y estilos comunes en todas las páginas
+    for p in marco.paginas():
+        marco.aplicar(p)
     print(f'Generado: {len(inms)} inmuebles, {len(arts)} artículos, sitemap.xml, llms.txt y llms-full.txt')

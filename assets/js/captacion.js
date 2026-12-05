@@ -245,6 +245,9 @@
     function motivo() { return valor(fc, 'motivo'); }
     function ajustar() { var v = motivo() === 'vender'; cpCampo.hidden = !v; cp.required = v; cp.disabled = !v; }
     $$('input[name="motivo"]', fc).forEach(function (r) { r.addEventListener('change', ajustar); });
+    var pedido = new URLSearchParams(location.search).get('motivo');
+    var elegido = pedido && fc.querySelector('input[name="motivo"][value="' + pedido.replace(/[^a-z]/g, '') + '"]');
+    if (elegido) elegido.checked = true;
     ajustar();
     limpiarErrorTelefono(fc, ec);
     fc.addEventListener('submit', function (e) {
@@ -252,7 +255,7 @@
       if (!validar(fc, ec)) return;
       var tel = valor(fc, 'tel');
       var nombre = valor(fc, 'nombre'), m = motivo();
-      var textos = { vender: 'Vender mi casa', comprar: 'Comprar', financiar: 'Financiar', otro: 'Otra consulta' };
+      var textos = { vender: 'Vender mi casa', comprar: 'Comprar', shopper: 'Personal Shopper', financiar: 'Financiar', otro: 'Otra consulta' };
       function reponer() { bc.disabled = false; bc.textContent = 'Pedir la llamada'; }
       function email() {
         return porEmail('Petición de llamada desde propitae.es/cita', {

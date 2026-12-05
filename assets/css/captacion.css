@@ -1,22 +1,22 @@
 /* Propitae · páginas /vender y /cita (formularios conectados al CRM). Valores de marca.css. */
 
 /* ---- Cabecera con formulario: en el móvil, texto y formulario uno debajo del otro ---- */
-.cap-hero{background:var(--p-negro);color:var(--p-blanco)}
+.cap-hero{background:var(--p-crema);color:var(--p-negro)}
 .cap-hero .wrap{display:grid;grid-template-columns:1fr;gap:32px;padding-top:clamp(40px,7vw,96px);padding-bottom:clamp(48px,7vw,96px)}
 @media (min-width:960px){.cap-hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:64px;align-items:start}}
 .cap-hero h1{margin:0;font-size:clamp(38px,5.6vw,76px);line-height:.98;letter-spacing:var(--p-tracking-titular);font-weight:800;text-transform:uppercase}
-.cap-hero h1 .serif{color:var(--p-azul)}
-.cap-hero .lead{margin:0;max-width:600px;font-size:var(--p-t-entrada);line-height:1.5;color:#D9DCDF}
+.cap-hero h1 .serif{color:var(--p-azul-texto)}
+.cap-hero .lead{margin:0;max-width:600px;font-size:var(--p-t-entrada);line-height:1.5;color:#44474C}
 .cap-texto{display:flex;flex-direction:column;gap:20px}
-.cap-firma{display:flex;align-items:center;gap:14px;font-size:15px;font-weight:600;color:#D9DCDF}
-.cap-firma img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 10%;border:3px solid var(--p-negro);background:var(--p-azul-suave);display:block}
+.cap-firma{display:flex;align-items:center;gap:14px;font-size:15px;font-weight:600;color:#33363A}
+.cap-firma img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 10%;border:3px solid var(--p-crema);background:var(--p-azul-suave);display:block}
 .cap-firma img+img{margin-left:-22px}
 .cap-puntos{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
 .cap-puntos li{display:flex;gap:12px;align-items:flex-start;font-size:17px;line-height:1.45}
 .cap-puntos li::before{content:"";flex:0 0 8px;height:8px;margin-top:9px;border-radius:50%;background:var(--p-azul)}
 
 /* ---- Formulario ---- */
-.cap-form{background:var(--p-blanco);color:var(--p-negro);border-radius:var(--p-r-tarjeta);padding:clamp(22px,3.5vw,36px);display:flex;flex-direction:column;gap:18px;box-shadow:10px 10px 0 var(--p-azul)}
+.cap-form{background:var(--p-blanco);color:var(--p-negro);border-radius:var(--p-r-tarjeta);padding:clamp(22px,3.5vw,36px);display:flex;flex-direction:column;gap:18px;box-shadow:0 24px 60px -28px rgba(11,11,12,.28)}
 .cap-form h2{margin:0;font-size:24px;line-height:1.15;font-weight:800;letter-spacing:-.01em}
 .cap-form .sub{margin:-8px 0 0;font-size:15px;color:var(--p-texto-2)}
 .cap-form fieldset{border:0;margin:0;padding:0;min-width:0;display:flex;flex-direction:column;gap:10px}
@@ -67,25 +67,29 @@
 .cap-seccion h2{margin:0;font-size:clamp(32px,4.4vw,58px);line-height:1.04;letter-spacing:-.035em;font-weight:700}
 .cap-cab{display:flex;flex-direction:column;gap:14px;margin-bottom:var(--p-hueco-bloque);max-width:860px}
 .cap-cab p{margin:0;font-size:18px;line-height:1.5;color:#33363A}
-.cap-compromisos{background:var(--p-azul);color:var(--p-negro);border-radius:var(--p-r-bloque);padding:clamp(36px,6vw,80px) clamp(22px,6vw,80px)}
-.cap-compromisos .p-ceja{color:var(--p-negro)}
+.cap-compromisos{background:var(--p-negro);color:var(--p-blanco);border-radius:var(--p-r-bloque);padding:clamp(36px,6vw,80px) clamp(22px,6vw,80px)}
+.cap-compromisos .p-ceja{color:var(--p-azul)}
+.cap-compromisos h2 .serif,.cap-compromisos .num{color:var(--p-azul)}
+.cap-compromisos .cap-tres>div{border-top:1px solid #3A3B3F}
+.cap-compromisos .cap-tres p{color:#BFC3C7}
+.cap-compromisos .cap-tres h3{font-weight:600}
 .cap-tres{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px 40px}
 .cap-tres>div{display:flex;flex-direction:column;gap:10px;border-top:2px solid var(--p-negro);padding-top:20px}
 .cap-tres .num{font-family:var(--p-serif);font-style:italic;font-size:38px;line-height:1}
 .cap-tres h3{margin:0;font-size:clamp(21px,2vw,25px);line-height:1.15;font-weight:800;letter-spacing:-.01em}
 .cap-tres p{margin:0;font-size:17px;line-height:1.5}
 .cap-pasos{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.cap-pasos li{border:1px solid var(--p-linea);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;background:var(--p-blanco)}
+.cap-pasos li{border:1px solid #DDD8CF;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;background:var(--p-blanco)}
 .cap-pasos .num{font-family:var(--p-serif);font-style:italic;font-size:34px;line-height:1;color:var(--p-azul-texto)}
 .cap-pasos strong{font-size:19px;font-weight:800;letter-spacing:-.01em}
 .cap-pasos span{font-size:16px;line-height:1.5;color:#33363A}
 .cap-planes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
-.cap-plan{border:1.5px solid var(--p-negro);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:10px}
-.cap-plan.oscuro{background:var(--p-negro);color:var(--p-blanco)}
+.cap-plan{border:1px solid #DDD8CF;background:var(--p-blanco);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.cap-plan.oscuro{background:var(--p-blanco);color:var(--p-negro);border:2px solid var(--p-azul)}
 .cap-plan h3{margin:0;font-size:24px;font-weight:800}
 .cap-plan p{margin:0;font-size:17px;line-height:1.5}
 .cap-plan .dato{font-size:19px;font-weight:700}
-.cap-plan.oscuro .dato b{color:var(--p-azul)}
+.cap-plan.oscuro .dato b{color:var(--p-azul-texto)}
 .cap-faq{max-width:860px}
 /* Preguntas frecuentes en dos columnas en escritorio: título fijo a la izquierda, acordeón a la derecha */
 @media (min-width:960px){
@@ -94,5 +98,11 @@
 .cap-faq-sec>.cap-faq{max-width:none}
 .cap-faq-sec>:not(.cap-cab):not(.cap-faq){grid-column:1/-1}
 }
-.cap-cierre{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 32px;border-top:1.5px solid var(--p-negro);padding-top:26px;margin-top:var(--p-hueco-bloque)}
+.cap-cierre{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 32px;border-top:1px solid #DDD8CF;padding-top:26px;margin-top:var(--p-hueco-bloque)}
 .cap-cierre p{margin:0;font-size:19px;line-height:1.45;max-width:640px}
+
+/* ---- Franja de cifras (clara): plazos, datos. El bloque negro de la página es otro ---- */
+.cap-cifras{background:var(--p-crema);border-radius:var(--p-r-bloque);padding:clamp(32px,5vw,64px) clamp(22px,5vw,64px)}
+.cap-cifras .ay-datos>div{border-top:1px solid #DDD8CF}
+.cap-cifras .ay-num{color:var(--p-azul-texto);font-weight:700}
+.cap-cifras .ay-datos p{color:#44474C}
