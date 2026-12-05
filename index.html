@@ -247,6 +247,17 @@ input,select,textarea,button{font:inherit;}
 .casa-pills{display:flex;flex-wrap:wrap;gap:8px}
 .casa-pills span{background:var(--p-piedra);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500}
 
+/* personal shopper */
+.pp-ps{background:var(--p-azul-suave);border-radius:28px;padding:clamp(36px,5vw,64px);display:grid;grid-template-columns:1fr 1.15fr;gap:40px 56px;align-items:center}
+.pp-ps-tx .pp-h2{margin:14px 0 18px}
+.pp-ps-tx p:not(.pp-ceja){color:#33363A;font-size:18px;margin:0 0 28px}
+.pp-ps-g{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pp-ps-g>div{background:#FFFFFF;border-radius:20px;padding:24px 24px 26px}
+.pp-ps-g b{display:block;font-size:19px;font-weight:700;letter-spacing:-.01em;line-height:1.25;margin:8px 0 14px}
+.pp-ps-g ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.pp-ps-g li{position:relative;padding-left:20px;font-size:15px;line-height:1.45;color:#44474C}
+.pp-ps-g li::before{content:"";position:absolute;left:2px;top:.55em;width:8px;height:8px;border-radius:50%;background:var(--p-azul)}
+
 /* nosotros */
 .pp-nos{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
 .pp-retratos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -306,7 +317,7 @@ input,select,textarea,button{font:inherit;}
 .pp-hero-in,.pp-nos{grid-template-columns:1fr}
 .pp-foto-hero{height:auto;aspect-ratio:4/5;max-width:520px;width:100%;margin:0 auto}
 .pp-tarjeta-eq{left:12px;bottom:16px}
-.pp-serv,.casas-lista,.casas-lista.tres,.pp-comp-g{grid-template-columns:1fr}
+.pp-serv,.casas-lista,.casas-lista.tres,.pp-comp-g,.pp-ps{grid-template-columns:1fr}
 .pp-cifras{grid-template-columns:1fr 1fr}
 .pp-cifras div:nth-child(3){border-left:none}
 .pp-cifras div:nth-child(n+3){border-top:1px solid #DDD8CF}
@@ -317,7 +328,7 @@ input,select,textarea,button{font:inherit;}
 @media (max-width: 760px){.toplink{display:none !important}}
 @media (max-width: 560px){
 .pp-cifras div{padding:28px 18px}
-.pp-cred{grid-template-columns:1fr}
+.pp-cred,.pp-ps-g{grid-template-columns:1fr}
 .pp-marca span{font-size:12px;padding-left:10px}
 .pp-marca{gap:10px}
 }
@@ -349,7 +360,7 @@ input,select,textarea,button{font:inherit;}
 <p class="pp-ceja" style="animation: rise .8s ease both">Asesores de Huspy en Madrid</p>
 <h1 class="pp-h1"><span style="animation: rise .9s .1s ease both">Vende, compra y financia tu casa </span><em style="animation: rise .9s .25s ease both">con Huspy.</em></h1>
 <p class="pp-entrada" style="animation: rise .9s .35s ease both">Llevamos tu operación en persona, de la primera visita a la notaría, con la red que vendió más de 2.300 casas el último año.</p>
-<div class="pp-acc" style="animation: rise .9s .45s ease both"><a class="btn pp-b pp-b1" href="vender/">Valora tu vivienda gratis</a><a class="btn pp-b pp-b3" href="cita/">Busco casa</a></div>
+<div class="pp-acc" style="animation: rise .9s .45s ease both"><a class="btn pp-b pp-b1" href="vender/">Valora tu vivienda gratis</a><a class="btn pp-b pp-b3" href="#personal-shopper">Busco casa</a></div>
 <div class="pp-confianza" style="animation: rise .9s .55s ease both">
 <div><b>60 días</b>tiempo medio de venta<br>con el plan Premium*</div>
 <div><b>+30</b>portales nacionales<br>e internacionales</div>
@@ -373,8 +384,8 @@ input,select,textarea,button{font:inherit;}
 <div class="pp-cab-sec rv"><h2 class="pp-h2">¿En qué te <em>podemos ayudar?</em></h2><p class="pp-lead">Vender, comprar o financiar. Siempre con las mismas dos personas.</p></div>
 <div class="pp-serv">
 <a id="vender" class="pp-card lift zoom rv" href="vender/"><span class="pp-ph"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/04-m.webp" alt="Jardín de una casa en venta" width="800" height="533" loading="lazy"></span><span class="pp-tx"><span class="pp-num">01</span><b>Vender tu casa</b><span>Precio con ventas reales de tu zona y tu casa en más de 30 portales.</span><span class="pp-enl">Para propietarios →</span></span></a>
-<a id="personal-shopper" class="pp-card lift zoom rv d1" href="cita/"><span class="pp-ph"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/02-m.webp" alt="Piscina cubierta de una casa en venta" width="800" height="533" loading="lazy"></span><span class="pp-tx"><span class="pp-num">02</span><b>Comprar tu casa</b><span>Solo ves casas que encajan contigo, y antes de firmar la revisamos por dentro.</span><span class="pp-enl">Para compradores →</span></span></a>
-<a id="financiar" class="pp-card lift zoom rv d2" href="cita/"><span class="pp-ph"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/03-m.webp" alt="Salón luminoso con comedor" width="800" height="533" loading="lazy"></span><span class="pp-tx"><span class="pp-num">03</span><b>Financiar tu hipoteca</b><span>Hemos conseguido hipoteca a clientes a los que su banco se la había negado.</span><span class="pp-enl">Financiación hipotecaria →</span></span></a>
+<a id="comprar" class="pp-card lift zoom rv d1" href="#personal-shopper"><span class="pp-ph"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/02-m.webp" alt="Piscina cubierta de una casa en venta" width="800" height="533" loading="lazy"></span><span class="pp-tx"><span class="pp-num">02</span><b>Comprar tu casa</b><span>Solo ves casas que encajan contigo, y antes de firmar la revisamos por dentro.</span><span class="pp-enl">Para compradores →</span></span></a>
+<a id="financiar" class="pp-card lift zoom rv d2" href="cita/?motivo=financiar"><span class="pp-ph"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/03-m.webp" alt="Salón luminoso con comedor" width="800" height="533" loading="lazy"></span><span class="pp-tx"><span class="pp-num">03</span><b>Financiar tu hipoteca</b><span>Hemos conseguido hipoteca a clientes a los que su banco se la había negado.</span><span class="pp-enl">Financiación hipotecaria →</span></span></a>
 </div>
 </div>
 </section>
@@ -390,8 +401,26 @@ input,select,textarea,button{font:inherit;}
 </div>
 </section>
 
+<!-- PERSONAL SHOPPER -->
+<section id="personal-shopper" class="pp-sec">
+<div class="pp-w">
+<div class="pp-ps">
+<div class="pp-ps-tx rv">
+<p class="pp-ceja">Personal Shopper inmobiliario</p>
+<h2 class="pp-h2">Te buscamos la casa, <em>o la inversión.</em></h2>
+<p>Buscamos, visitamos y negociamos por ti. Solo te enseñamos lo que encaja contigo, y antes de firmar entramos a revisarla por dentro.</p>
+<a class="btn pp-b pp-b2" href="cita/?motivo=shopper">Quiero mi Personal Shopper</a>
+</div>
+<div class="pp-ps-g">
+<div class="rv d1"><p class="pp-ceja">Para inversores</p><b>Invierte con los números claros.</b><ul><li>Rentabilidad: precio, alquiler estimado y gastos</li><li>Oportunidades por debajo de mercado</li><li>Coste de la reforma antes de comprar</li></ul></div>
+<div class="rv d2"><p class="pp-ceja">Para compradores</p><b>Sin tiempo o sin experiencia para buscar.</b><ul><li>Hacemos la primera visita por ti</li><li>Revisamos la casa por dentro: instalación, estado y calidades</li><li>Negociamos precio y condiciones en tu nombre</li></ul></div>
+</div>
+</div>
+</div>
+</section>
+
 <!-- QUIÉNES SOMOS -->
-<section id="nosotros" class="pp-sec">
+<section id="nosotros" class="pp-sec" style="padding-top: 0">
 <div class="pp-w pp-nos">
 <div class="pp-retratos rv"><a href="equipo/wilson-vasquez/" aria-label="Wilson Vásquez"><img src="assets/img/wilson.webp" alt="Wilson Vásquez, asesor inmobiliario" width="900" height="1125" loading="lazy"></a><a href="equipo/alexandra-pilapanta/" aria-label="Alexandra Pilapanta"><img src="assets/img/alexandra.webp" alt="Alexandra Pilapanta, asesora inmobiliaria" width="900" height="1125" loading="lazy"></a></div>
 <div class="rv d1">
