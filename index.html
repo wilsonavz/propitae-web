@@ -174,426 +174,295 @@ input,select,textarea,button{font:inherit;}
 @media (max-width: 440px){.byhuspy{gap:6px !important;padding-left:10px !important;font-size:11px !important;}.byhuspy img{height:11px !important;}a[href="#inicio"]{gap:10px !important;}a[href="#inicio"]>img{height:19px !important;}header>div{flex-wrap:nowrap !important;gap:10px !important;}header a[href="#contacto"]{padding:10px 16px !important;font-size:14px !important;white-space:nowrap;}}
 @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important;}html{scroll-behavior:auto;}.ticker-track{animation:ticker 32s linear infinite !important;}}
 .motivo{background:#FFFFFF;color:#0B0B0C;}.motivo.on{background:#0B0B0C;color:#FFFFFF;}
+.pp{font-family:var(--p-sans);color:var(--p-negro);background:#FFFFFF;font-size:17px;line-height:1.55;overflow-x:clip}
+.pp em{font-family:var(--p-serif);font-style:italic;font-weight:400;letter-spacing:0;text-transform:none}
+.pp-w{max-width:var(--p-ancho);margin:0 auto;padding:0 var(--p-margen)}
+.pp-b{display:inline-flex;align-items:center;gap:8px;padding:15px 26px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;white-space:nowrap}
+.pp-b1{background:var(--p-azul);color:var(--p-negro)}
+.pp-b2{background:var(--p-negro);color:#FFFFFF}
+.pp-b3{border:1.5px solid var(--p-negro);color:var(--p-negro);padding:13.5px 24px}
+.pp-b-peq{padding:11px 22px;font-size:15px}
+.pp a.pp-b1:hover{color:var(--p-negro)}.pp a.pp-b2:hover{color:#FFFFFF}
+.pp-ceja{margin:0;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--p-azul-texto)}
+.pp-h2{margin:0;font-size:clamp(32px,3.4vw,46px);line-height:1.08;font-weight:700;letter-spacing:-.025em}
+.pp-h2 em{font-size:1.1em}
+.pp-lead{margin:0;color:#55585D;font-size:18px;max-width:380px}
+.pp-sec{padding:var(--p-seccion) 0}
+.pp-crema{background:var(--p-crema)}
+.pp-cab-sec{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px 40px;margin-bottom:44px}
+
+/* cabecera */
+.pp-cab{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid #E4E1DA}
+.pp-cab-in{display:flex;align-items:center;justify-content:space-between;gap:12px 32px;min-height:76px}
+.pp-marca{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--p-negro)}
+.pp-marca img{height:22px;width:auto;display:block}
+.pp-marca span{border-left:1px solid var(--p-linea);padding-left:14px;color:#55585D;font-size:14px;font-weight:500}
+.pp-nav{display:flex;align-items:center;gap:4px 28px;font-size:15px;font-weight:500}
+.pp-nav a.navlink{color:var(--p-negro);text-decoration:none;padding:12px 0}
+
+/* portada */
+.pp-hero{background:var(--p-crema);padding:clamp(44px,5vw,72px) 0 clamp(56px,6vw,88px)}
+.pp-hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:56px 64px;align-items:center}
+.pp-h1{margin:20px 0 26px;font-size:clamp(42px,5.3vw,76px);line-height:.98;font-weight:800;letter-spacing:-.035em;text-transform:uppercase}
+.pp-h1 span,.pp-h1 em{display:inline}
+.pp-h1 em{color:var(--p-azul-texto);font-size:1.12em;letter-spacing:-.01em;display:inline-block}
+.pp-entrada{margin:0 0 34px;font-size:19px;color:#55585D;max-width:520px}
+.pp-acc{display:flex;flex-wrap:wrap;gap:12px}
+.pp-confianza{display:flex;flex-wrap:wrap;gap:20px 28px;margin-top:44px;padding-top:28px;border-top:1px solid #DDD8CF}
+.pp-confianza div{font-size:14px;color:#55585D;line-height:1.35}
+.pp-confianza b{display:block;font-size:26px;color:var(--p-negro);font-weight:700;letter-spacing:-.02em}
+.pp-foto-hero{position:relative;height:clamp(420px,44vw,620px)}
+.pp-arco{position:absolute;inset:0;border-radius:999px 999px 24px 24px;overflow:hidden;display:block;background:#E9E4DF}
+.pp-arco img{position:absolute;left:0;top:-3%;width:100%;height:106%;object-fit:cover;object-position:40% 50%;display:block}
+.pp-etq{position:absolute;right:20px;top:24px;background:rgba(255,255,255,.94);border-radius:999px;padding:8px 16px;font-size:13px;font-weight:600}
+.pp-tarjeta-eq{position:absolute;left:-44px;bottom:44px;background:#FFFFFF;border-radius:20px;padding:14px 22px 14px 14px;display:flex;align-items:center;gap:14px;box-shadow:0 18px 40px rgba(11,11,12,.12)}
+.pp-tarjeta-eq b{display:block;font-size:15px}
+.pp-tarjeta-eq small{font-size:13px;color:#55585D}
+.pp-caras{display:flex}
+.pp-caras span{width:52px;height:52px;border-radius:50%;background:var(--p-azul-suave);overflow:hidden;border:3px solid #FFFFFF;display:block}
+.pp-caras span+span{margin-left:-14px}
+.pp-caras img{width:100%;height:auto;margin-top:2px;display:block}
+
+/* servicios */
+.pp-serv{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pp-card{border:1px solid #DDD8CF;border-radius:20px;overflow:hidden;background:#FFFFFF;text-decoration:none;color:var(--p-negro);display:flex;flex-direction:column}
+.pp-ph{display:block;height:220px;overflow:hidden;background:var(--p-piedra)}
+.pp-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.pp-tx{display:flex;flex-direction:column;padding:26px 28px 30px;flex-grow:1}
+.pp-tx b{font-size:26px;font-weight:700;letter-spacing:-.02em;margin-bottom:8px}
+.pp-tx>span:not(.pp-num):not(.pp-enl){color:#55585D;font-size:16px;margin-bottom:18px;flex-grow:1}
+.pp-enl{font-weight:600;font-size:15px;color:var(--p-azul-texto)}
+.pp-num{font-family:var(--p-serif);font-style:italic;color:var(--p-azul-texto);font-size:24px;margin-bottom:6px;display:block;line-height:1.2}
+
+/* casas */
 .casas-lista{display:grid;grid-template-columns:1.4fr 1fr;gap:20px}
 .casas-lista.tres{grid-template-columns:repeat(3,1fr)}
-.casa{display:flex;flex-direction:column;background:#FFFFFF;border-radius:20px;overflow:clip;text-decoration:none;color:#0B0B0C;border:1px solid transparent}
-.casa-foto{position:relative;display:block;aspect-ratio:16/11;overflow:clip;background:#EEEBE5}
+.casa{display:flex;flex-direction:column;background:#FFFFFF;border-radius:20px;overflow:hidden;text-decoration:none;color:var(--p-negro)}
+.casa-foto{position:relative;display:block;height:clamp(240px,30vw,420px);overflow:hidden;background:var(--p-piedra)}
 .casa-foto img{width:100%;height:100%;object-fit:cover;display:block}
-.casa-etq{position:absolute;left:16px;top:16px;background:#FFFFFF;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600}
-.casa-tx{display:flex;flex-direction:column;gap:6px;padding:22px 24px 26px}
-.casa-precio{font-size:30px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
-.casa-tit{font-size:17px;color:#44474C}
-.casa-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.casa-pills span{background:#EEEBE5;border-radius:999px;padding:6px 13px;font-size:14px;font-weight:500}
-@media (max-width: 860px){.casas-lista,.casas-lista.tres{grid-template-columns:1fr}}
-@media (max-width: 560px){.hero-equipo{left:12px !important;bottom:16px !important}}
-.lift:hover{box-shadow:0 26px 50px -24px rgba(11,11,12,.28);}
+.casa-etq{position:absolute;left:18px;top:18px;background:#FFFFFF;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600}
+.casa-tx{display:flex;flex-direction:column;padding:24px 26px 28px}
+.casa-precio{font-size:32px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.casa-tit{font-size:18px;font-weight:500;margin:4px 0 14px;color:#55585D}
+.casa-pills{display:flex;flex-wrap:wrap;gap:8px}
+.casa-pills span{background:var(--p-piedra);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500}
+
+/* nosotros */
+.pp-nos{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+.pp-retratos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pp-retratos a{background:var(--p-azul-suave);border-radius:999px 999px 20px 20px;height:clamp(300px,30vw,420px);overflow:hidden;display:flex;align-items:flex-end}
+.pp-retratos a:nth-child(2){margin-top:56px}
+.pp-retratos img{width:100%;height:auto;display:block}
+.pp-nos .pp-h2{margin:16px 0 24px}
+.pp-nos p:not(.pp-ceja){font-size:18px;color:#55585D;margin:0 0 16px}
+.pp-cred{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+.pp-cred a{background:var(--p-crema);border-radius:14px;padding:16px 18px;font-size:15px;color:#55585D;text-decoration:none}
+.pp-cred b{display:block;color:var(--p-negro);font-size:16px}
+.pp-firma{display:flex;align-items:center;gap:18px;margin-top:30px;padding-top:26px;border-top:1px solid #DDD8CF}
+.pp-firma em{font-size:30px}
+.pp-firma img{height:30px;width:auto;margin-left:auto}
+
+/* compromiso */
+.pp-comp{background:var(--p-negro);color:#FFFFFF;border-radius:28px;padding:clamp(48px,6vw,80px) clamp(24px,5vw,72px)}
+.pp-comp .pp-ceja{color:var(--p-azul)}
+.pp-comp .pp-h2{margin-top:14px}
+.pp-comp .pp-h2 em{color:var(--p-azul)}
+.pp-comp-g{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 48px;margin-top:52px}
+.pp-comp-g div{border-top:1px solid #3A3B3F;padding-top:24px}
+.pp-comp .pp-num{color:var(--p-azul)}
+.pp-comp h3{font-size:22px;font-weight:600;margin:0 0 10px;letter-spacing:-.01em;line-height:1.25}
+.pp-comp p:not(.pp-ceja){color:#BFC3C7;font-size:16px;margin:0}
+
+/* cifras */
+.pp-cifras{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #DDD8CF;border-bottom:1px solid #DDD8CF}
+.pp-cifras div{padding:40px 32px}
+.pp-cifras div+div{border-left:1px solid #DDD8CF}
+.pp-cifras b{display:block;font-size:clamp(40px,4vw,52px);font-weight:700;letter-spacing:-.035em;line-height:1;margin-bottom:8px}
+.pp-cifras b i{font-style:normal;color:var(--p-azul-texto)}
+.pp-cifras span{font-size:15px;color:#55585D}
+.pp-nota{font-size:13px;color:#55585D;margin:14px 0 0}
+
+/* cierre */
+#contacto{padding-bottom:var(--p-seccion)}
+.pp-cierre{background:var(--p-crema);border-radius:28px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.pp-cierre-tx{padding:clamp(40px,5vw,72px)}
+.pp-cierre-tx .pp-h2{margin:14px 0 18px}
+.pp-cierre-tx p:not(.pp-ceja){color:#55585D;font-size:18px;margin:0 0 30px}
+.pp-cierre-ph{min-height:300px}
+.pp-cierre-ph img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* pie */
+.pp-pie{border-top:1px solid #DDD8CF;padding:40px 0 104px;font-size:14px;color:#55585D}
+.pp-pie-in{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
+.pp-pie-in img{height:30px;width:auto;display:block}
+.pp-pie a{color:#55585D;text-decoration:none}
+.pp-pie a:hover{color:var(--p-azul-texto)}
+.pp-legal{display:flex;flex-wrap:wrap;gap:4px 18px}
+.pp-pie-d{margin-left:auto}
+.pp .sello-clickia{font-size:12.5px;margin-top:18px}
+.pp .sello-clickia a{color:#8A8F94}
+
+@media (max-width: 960px){
+.pp-hero-in,.pp-nos{grid-template-columns:1fr}
+.pp-foto-hero{height:auto;aspect-ratio:4/5;max-width:520px;width:100%;margin:0 auto}
+.pp-tarjeta-eq{left:12px;bottom:16px}
+.pp-serv,.casas-lista,.casas-lista.tres,.pp-comp-g{grid-template-columns:1fr}
+.pp-cifras{grid-template-columns:1fr 1fr}
+.pp-cifras div:nth-child(3){border-left:none}
+.pp-cifras div:nth-child(n+3){border-top:1px solid #DDD8CF}
+.pp-cierre{grid-template-columns:1fr}
+.pp-nos{gap:48px}
+.pp-pie-d{margin-left:0}
+}
+@media (max-width: 760px){.toplink{display:none !important}}
+@media (max-width: 560px){
+.pp-cifras div{padding:28px 18px}
+.pp-cred{grid-template-columns:1fr}
+.pp-marca span{font-size:12px;padding-left:10px}
+.pp-marca{gap:10px}
+}
 </style>
 </head>
 <body>
+<div class="pp">
 
-
-
-
-<div style="font-family: 'Inter Tight', 'Helvetica Neue', Arial, sans-serif; color: #0B0B0C; background: #FFFFFF; width: 100%; min-width: 0; overflow-x: clip">
-
-<!-- NAV -->
-<header style="position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.94); backdrop-filter: blur(12px); color: #0B0B0C; border-bottom: 1px solid #E4E1DA">
-<div style="max-width: 1280px; margin: 0 auto; padding: 14px clamp(20px, 4vw, 56px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px">
-<a href="#inicio" aria-label="Propitae, inicio" style="display: flex; align-items: center; gap: 14px; text-decoration: none; padding: 6px 0">
-<img src="assets/img/huspy-negro.svg" alt="Huspy" width="85" height="22" style="height: 22px; width: auto; display: block">
-<span class="byhuspy" style="display: flex; align-items: center; gap: 8px; border-left: 1px solid #D5D9DD; padding-left: 14px; color: #44474C; font-size: 13px; font-weight: 500">Wilson y Alexandra</span>
-</a>
-<nav aria-label="Principal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 26px; font-size: 15px; font-weight: 500">
-<a class="navlink toplink" href="#vender" style="color: #0B0B0C; text-decoration: none; padding: 12px 0">Vender</a>
-<a class="navlink toplink" href="#personal-shopper" style="color: #0B0B0C; text-decoration: none; padding: 12px 0">Comprar</a>
-<a class="navlink toplink" href="#financiar" style="color: #0B0B0C; text-decoration: none; padding: 12px 0">Financiación</a>
-<a class="navlink toplink" href="gestiones/" style="color: #0B0B0C; text-decoration: none; padding: 12px 0">Gestiones</a>
-<a class="navlink toplink" href="#nosotros" style="color: #0B0B0C; text-decoration: none; padding: 12px 0">Nosotros</a>
-<a class="navlink toplink" href="blog/" style="color: #0B0B0C; text-decoration: none; padding: 12px 0">Blog</a>
-<a class="btn" href="#contacto" style="background: #0B0B0C; color: #FFFFFF; text-decoration: none; padding: 12px 22px; border-radius: 999px; font-weight: 700">Contactar</a>
+<!-- CABECERA -->
+<header class="pp-cab">
+<div class="pp-w pp-cab-in">
+<a href="#inicio" class="pp-marca" aria-label="Propitae, inicio"><img src="assets/img/huspy-negro.svg" alt="Huspy" width="85" height="22"><span class="byhuspy">Wilson y Alexandra</span></a>
+<nav aria-label="Principal" class="pp-nav">
+<a class="navlink toplink" href="vender/">Vender</a>
+<a class="navlink toplink" href="#personal-shopper">Comprar</a>
+<a class="navlink toplink" href="#financiar">Financiación</a>
+<a class="navlink toplink" href="gestiones/">Gestiones</a>
+<a class="navlink toplink" href="#nosotros">Nosotros</a>
+<a class="navlink toplink" href="blog/">Blog</a>
+<a class="btn pp-b pp-b2 pp-b-peq" href="cita/">Contactar</a>
 </nav>
 </div>
 </header>
 
-<!-- HERO -->
-<section id="inicio" style="background: var(--p-crema); color: #0B0B0C; position: relative; overflow: clip">
-<div style="position: relative; max-width: 1280px; margin: 0 auto; padding: clamp(44px, 6vw, 88px) clamp(20px, 4vw, 56px) clamp(56px, 7vw, 100px); display: flex; flex-wrap: wrap; align-items: center; gap: 56px 64px">
-<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
-<p style="margin: 0; display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--p-azul-texto); animation: rise .8s ease both">
-<span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: #00A0DC; animation: pulse 2.2s infinite"></span>
-Wilson y Alexandra · Asesores de Huspy en Madrid
-</p>
-<h1 style="margin: 0; font-weight: 800; font-size: clamp(42px, 5.6vw, 80px); line-height: 1; letter-spacing: -0.035em; text-transform: uppercase; display: flex; flex-direction: column; gap: 0.03em">
-<span style="display: block; animation: rise .9s .1s ease both">Vende, compra</span>
-<span style="display: block; animation: rise .9s .2s ease both">y financia tu casa</span>
-<span style="display: block; font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none; letter-spacing: -0.01em; font-size: 1.1em; color: var(--p-azul-texto); animation: rise .9s .3s ease both">con Huspy.</span>
-</h1>
-<p style="margin: 0; max-width: 540px; font-size: clamp(18px, 1.5vw, 20px); line-height: 1.55; color: #44474C; animation: rise .9s .4s ease both">Llevamos tu operación en persona, de la primera visita a la notaría, con la red que vendió más de 2.300 casas el último año.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px; animation: rise .9s .5s ease both">
-<a class="btn" href="#contacto" style="background: #00A0DC; color: #0B0B0C; text-decoration: none; padding: 17px 28px; border-radius: 999px; font-size: 16px; font-weight: 700">Valora tu vivienda gratis</a>
-<a class="btn" href="#contacto" data-pick="comprar" style="border: 1.5px solid #0B0B0C; color: #0B0B0C; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-size: 16px; font-weight: 600">Busco casa</a>
-</div>
-<div class="hero-datos" style="display: flex; flex-wrap: wrap; gap: 20px 36px; margin-top: 8px; padding-top: 26px; border-top: 1px solid #DDD8CF; animation: rise .9s .6s ease both">
-<span style="display: flex; flex-direction: column; font-size: 14px; line-height: 1.35; color: #44474C"><strong style="font-size: 26px; font-weight: 700; letter-spacing: -0.02em; color: #0B0B0C">60 días</strong>tiempo medio de venta<br>con el plan Premium*</span>
-<span style="display: flex; flex-direction: column; font-size: 14px; line-height: 1.35; color: #44474C"><strong style="font-size: 26px; font-weight: 700; letter-spacing: -0.02em; color: #0B0B0C">+30</strong>portales nacionales<br>e internacionales</span>
-<span style="display: flex; flex-direction: column; font-size: 14px; line-height: 1.35; color: #44474C"><strong style="font-size: 26px; font-weight: 700; letter-spacing: -0.02em; color: #0B0B0C">Misma mesa</strong>conoces a quien<br>compra tu casa</span>
+<!-- PORTADA -->
+<section id="inicio" class="pp-hero">
+<div class="pp-w pp-hero-in">
+<div>
+<p class="pp-ceja" style="animation: rise .8s ease both">Asesores de Huspy en Madrid</p>
+<h1 class="pp-h1"><span style="animation: rise .9s .1s ease both">Vende, compra y financia tu casa </span><em style="animation: rise .9s .25s ease both">con Huspy.</em></h1>
+<p class="pp-entrada" style="animation: rise .9s .35s ease both">Llevamos tu operación en persona, de la primera visita a la notaría, con la red que vendió más de 2.300 casas el último año.</p>
+<div class="pp-acc" style="animation: rise .9s .45s ease both"><a class="btn pp-b pp-b1" href="vender/">Valora tu vivienda gratis</a><a class="btn pp-b pp-b3" href="cita/">Busco casa</a></div>
+<div class="pp-confianza" style="animation: rise .9s .55s ease both">
+<div><b>60 días</b>tiempo medio de venta<br>con el plan Premium*</div>
+<div><b>+30</b>portales nacionales<br>e internacionales</div>
+<div><b>Misma mesa</b>conoces a quien<br>compra tu casa</div>
 </div>
 </div>
-<div style="flex: 1 1 400px; min-width: 0; max-width: 520px; margin: 0 auto; position: relative; animation: zoomin 1.1s .2s ease both">
-<a href="inmuebles/casa-en-venta-pioz-los-charquillos/" aria-label="Ver la casa en venta en Pioz" style="position: relative; display: block; border-radius: 999px 999px 28px 28px; overflow: clip; aspect-ratio: 4 / 5; background: #E9E4DF">
-<img width="1600" height="1067" fetchpriority="high" class="para" src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/01.webp" alt="Casa con piscina y jardín en venta en Pioz" style="position: absolute; left: 0; top: -3%; width: 100%; height: 106%; object-fit: cover; object-position: 40% 50%; display: block; will-change: transform">
-<span style="position: absolute; right: 18px; top: 22%; background: rgba(255,255,255,0.94); color: #0B0B0C; border-radius: 999px; padding: 8px 15px; font-size: 13px; font-weight: 600">En venta · Pioz</span>
-</a>
-<div class="hero-equipo" style="position: absolute; left: -32px; bottom: 36px; background: #FFFFFF; border-radius: 20px; padding: 14px 20px 14px 14px; display: flex; align-items: center; gap: 14px; box-shadow: 0 18px 40px -12px rgba(11,11,12,0.22)">
-<span style="display: flex"><img src="assets/img/wilson.webp" alt="" width="52" height="52" style="width: 52px; height: 52px; border-radius: 50%; object-fit: cover; object-position: 50% 8%; background: #E6F5FB; border: 3px solid #FFFFFF; display: block"><img src="assets/img/alexandra.webp" alt="" width="52" height="52" style="width: 52px; height: 52px; border-radius: 50%; object-fit: cover; object-position: 50% 8%; background: #E6F5FB; border: 3px solid #FFFFFF; margin-left: -14px; display: block"></span>
-<span style="display: flex; flex-direction: column; line-height: 1.3"><strong style="font-size: 15px">Wilson y Alexandra</strong><span style="font-size: 13px; color: #44474C">Te atendemos siempre los mismos</span></span>
-</div>
-</div>
-</div>
-</section>
-
-<!-- HUSPY: LA RED QUE VENDE -->
-<section id="huspy" style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen)">
-<div style="background: var(--p-crema); color: #0B0B0C; border-radius: 32px; position: relative; overflow: clip">
-<div style="position: relative; padding: clamp(56px, 8vw, 104px) clamp(24px, 6vw, 88px); display: flex; flex-direction: column; gap: 56px">
-<div class="rv" style="display: flex; flex-direction: column; gap: 22px; max-width: 880px">
-<img src="assets/img/huspy-negro.svg" alt="Huspy" width="116" height="30" loading="lazy" style="height: 30px; width: auto; display: block; align-self: flex-start">
-<h2 style="margin: 0; font-size: clamp(34px, 4.8vw, 66px); line-height: 1; letter-spacing: -0.035em; font-weight: 700">La misma casa.<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none; color: var(--p-azul-texto)">Otra forma de venderla.</span></h2>
-<p style="margin: 0; max-width: 660px; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.55; color: #44474C">Huspy reúne lo que muy pocas inmobiliarias pueden ofrecer: tecnología propia, abogados, su propia firma de hipotecas y una red que enseña tu casa a compradores de toda España y de fuera. Nosotros lo ponemos a tu servicio en Madrid.</p>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0">
-<div class="rv sl" style="padding: 26px 24px 0 0; border-top: 2px solid #00A0DC; display: flex; flex-direction: column; gap: 6px"><span style="font-size: clamp(44px, 4.8vw, 64px); font-weight: 700; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums">+2.300</span><span style="font-size: 15px; font-weight: 600; text-transform: uppercase">Casas vendidas <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none; font-size: 1.2em">el último año</span></span></div>
-<div class="rv sl" style="padding: 26px 24px 0 0; border-top: 2px solid #0B0B0C; display: flex; flex-direction: column; gap: 6px"><span style="font-size: clamp(44px, 4.8vw, 64px); font-weight: 700; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums">+700</span><span style="font-size: 15px; font-weight: 600; text-transform: uppercase">Asesores <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none; font-size: 1.2em">en la red</span></span></div>
-<div class="rv sl" style="padding: 26px 24px 0 0; border-top: 2px solid #0B0B0C; display: flex; flex-direction: column; gap: 6px"><span style="font-size: clamp(44px, 4.8vw, 64px); font-weight: 700; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums">+180</span><span style="font-size: 15px; font-weight: 600; text-transform: uppercase">Agencias <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none; font-size: 1.2em">colaboradoras</span></span></div>
-</div>
-<ul class="rv" style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px">
-<li style="border: none; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px; background: #FFFFFF"><strong style="font-size: 19px; font-weight: 700">Compradores filtrados</strong><span style="font-size: 16px; line-height: 1.5; color: #44474C">Antes de la visita sabemos si el comprador quiere tu casa y si puede pagarla. Entran menos curiosos y llegan mejores ofertas.</span></li>
-<li style="border: none; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px; background: #FFFFFF"><strong style="font-size: 19px; font-weight: 700">Comprador financiado</strong><span style="font-size: 16px; line-height: 1.5; color: #44474C">Bayteca, la firma hipotecaria del grupo Huspy, estudia la financiación del comprador antes de que haga una oferta.</span></li>
-<li style="border: none; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px; background: #FFFFFF"><strong style="font-size: 19px; font-weight: 700">Tu casa, en todas partes</strong><span style="font-size: 16px; line-height: 1.5; color: #44474C">Más de 30 portales, campañas en Meta y Google y fotografía profesional. Cada semana sabes cuánta gente la ha visto.</span></li>
-<li style="border: none; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px; background: #FFFFFF"><strong style="font-size: 19px; font-weight: 700">Equipo legal</strong><span style="font-size: 16px; line-height: 1.5; color: #44474C">Ofertas, arras y escritura pasan por los abogados de Huspy. Y las arras van siempre a tu cuenta.</span></li>
-</ul>
-<p style="margin: 0; font-size: 13px; color: #44474C">Cifras de la red Huspy en España.</p>
-</div>
-</div>
-</section>
-
-<!-- NUESTRO COMPROMISO -->
-<section id="compromiso" style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen)">
-<div style="background: #0B0B0C; color: #FFFFFF; border-radius: 32px; padding: clamp(48px, 7vw, 88px) clamp(24px, 6vw, 88px); display: flex; flex-direction: column; gap: 44px">
-<div style="display: flex; flex-direction: column; gap: 18px; max-width: 900px">
-<p style="margin: 0; font-size: 13px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #00A0DC">Nuestro compromiso</p>
-<h2 style="margin: 0; font-size: clamp(34px, 4.6vw, 62px); line-height: 1.04; letter-spacing: -0.035em; font-weight: 700">Agencias hay muchas.<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none; color: #00A0DC">Pocas trabajan así.</span></h2>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px 40px">
-<div style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #3A3B3F; padding-top: 22px">
-<span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 40px; line-height: 1; color: #00A0DC">01</span>
-<h3 style="margin: 0; font-size: clamp(22px, 2vw, 26px); line-height: 1.15; font-weight: 600; letter-spacing: -0.01em">Conoces a quien compra tu casa.</h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.5; color: #BFC3C7">Cuando hay una oferta seria, os reunimos. Sabes quién compra, para qué y con qué dinero, y el acuerdo llega antes y sin malentendidos.</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #3A3B3F; padding-top: 22px">
-<span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 40px; line-height: 1; color: #00A0DC">02</span>
-<h3 style="margin: 0; font-size: clamp(22px, 2vw, 26px); line-height: 1.15; font-weight: 600; letter-spacing: -0.01em">Sabes cada semana cómo va tu venta.</h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.5; color: #BFC3C7">Te mandamos un informe con las visitas al anuncio, las llamadas, las visitas a la casa y lo que opinan los compradores. Decidimos juntos con datos.</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #3A3B3F; padding-top: 22px">
-<span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 40px; line-height: 1; color: #00A0DC">03</span>
-<h3 style="margin: 0; font-size: clamp(22px, 2vw, 26px); line-height: 1.15; font-weight: 600; letter-spacing: -0.01em">Un precio que aguanta la negociación.</h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.5; color: #BFC3C7">Valoramos con lo que se ha vendido de verdad en tu calle, no con anuncios. Sales a un precio que puedes defender y te ahorras las rebajas.</p>
+<div class="pp-foto-hero" style="animation: zoomin 1.1s .2s ease both">
+<a class="pp-arco" href="inmuebles/casa-en-venta-pioz-los-charquillos/" aria-label="Ver la casa en venta en Pioz"><img class="para" src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/01.webp" alt="Casa con piscina y jardín en venta en Pioz" width="1600" height="1067" fetchpriority="high"></a>
+<span class="pp-etq">En venta · Pioz</span>
+<div class="pp-tarjeta-eq">
+<span class="pp-caras"><span><img src="assets/img/wilson.webp" alt="" width="52" height="52"></span><span><img src="assets/img/alexandra.webp" alt="" width="52" height="52"></span></span>
+<span><b>Wilson y Alexandra</b><small>Te atendemos siempre los mismos</small></span>
 </div>
 </div>
 </div>
 </section>
 
 <!-- SERVICIOS -->
-<section id="servicios" style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen); display: flex; flex-direction: column; gap: var(--p-hueco-bloque)">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
-<h2 style="margin: 0; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.06; letter-spacing: -0.035em; font-weight: 700">¿En qué te <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">podemos ayudar?</span></h2>
-<p style="margin: 0; max-width: 380px; font-size: 18px; line-height: 1.5; color: #44474C">Vender, comprar o financiar. Siempre con las mismas dos personas.</p>
+<section id="servicios" class="pp-sec">
+<div class="pp-w">
+<div class="pp-cab-sec rv"><h2 class="pp-h2">¿En qué te <em>podemos ayudar?</em></h2><p class="pp-lead">Vender, comprar o financiar. Siempre con las mismas dos personas.</p></div>
+<div class="pp-serv">
+<a id="vender" class="pp-card lift zoom rv" href="vender/"><span class="pp-ph"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/04-m.webp" alt="Jardín de una casa en venta" width="800" height="533" loading="lazy"></span><span class="pp-tx"><span class="pp-num">01</span><b>Vender tu casa</b><span>Precio con ventas reales de tu zona y tu casa en más de 30 portales.</span><span class="pp-enl">Para propietarios →</span></span></a>
+<a id="personal-shopper" class="pp-card lift zoom rv d1" href="cita/"><span class="pp-ph"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/02-m.webp" alt="Piscina cubierta de una casa en venta" width="800" height="533" loading="lazy"></span><span class="pp-tx"><span class="pp-num">02</span><b>Comprar tu casa</b><span>Solo ves casas que encajan contigo, y antes de firmar la revisamos por dentro.</span><span class="pp-enl">Para compradores →</span></span></a>
+<a id="financiar" class="pp-card lift zoom rv d2" href="cita/"><span class="pp-ph"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/03-m.webp" alt="Salón luminoso con comedor" width="800" height="533" loading="lazy"></span><span class="pp-tx"><span class="pp-num">03</span><b>Financiar tu hipoteca</b><span>Hemos conseguido hipoteca a clientes a los que su banco se la había negado.</span><span class="pp-enl">Financiación hipotecaria →</span></span></a>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
-<a class="lift rv" href="#vender" style="text-decoration: none; color: #0B0B0C; border: 1px solid #DDD8CF; border-radius: 20px; overflow: clip; display: flex; flex-direction: column; background: #FFFFFF">
-<span class="zoom" style="display: block; aspect-ratio: 16 / 10; overflow: clip; background: #EEEBE5"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/04-m.webp" alt="Jardín de una casa en venta" width="800" height="533" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block"></span>
-<span style="padding: 26px 28px 30px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
-<span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 24px; line-height: 1; color: var(--p-azul-texto)">01</span>
-<span style="font-size: 28px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1">Vender <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">tu casa</span></span>
-<span style="font-size: 17px; line-height: 1.5; color: #33363A; flex-grow: 1">Precio con ventas reales de tu zona y tu casa en más de 30 portales.</span>
-<span style="font-size: 15px; font-weight: 700; color: var(--p-azul-texto)">Para propietarios →</span>
-</span>
-</a>
-<a class="lift rv d1" href="#personal-shopper" style="text-decoration: none; color: #0B0B0C; border: 1px solid #DDD8CF; border-radius: 20px; overflow: clip; display: flex; flex-direction: column; background: #FFFFFF">
-<span class="zoom" style="display: block; aspect-ratio: 16 / 10; overflow: clip; background: #EEEBE5"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/02-m.webp" alt="Piscina cubierta de una casa en venta" width="800" height="533" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block"></span>
-<span style="padding: 26px 28px 30px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
-<span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 24px; line-height: 1; color: var(--p-azul-texto)">02</span>
-<span style="font-size: 28px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1">Comprar <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">tu casa</span></span>
-<span style="font-size: 17px; line-height: 1.5; color: #33363A; flex-grow: 1">Solo ves casas que encajan contigo, y antes de firmar la revisamos por dentro.</span>
-<span style="font-size: 15px; font-weight: 700; color: var(--p-azul-texto)">Para compradores →</span>
-</span>
-</a>
-<a class="lift rv d2" href="#financiar" style="text-decoration: none; color: #0B0B0C; border: 1px solid #DDD8CF; border-radius: 20px; overflow: clip; display: flex; flex-direction: column; background: #FFFFFF">
-<span class="zoom" style="display: block; aspect-ratio: 16 / 10; overflow: clip; background: #EEEBE5"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/03-m.webp" alt="Salón luminoso con comedor" width="800" height="533" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block"></span>
-<span style="padding: 26px 28px 30px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
-<span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 24px; line-height: 1; color: var(--p-azul-texto)">03</span>
-<span style="font-size: 28px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1">Financiar <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">tu hipoteca</span></span>
-<span style="font-size: 17px; line-height: 1.5; color: #33363A; flex-grow: 1">Hemos conseguido hipoteca a clientes a los que su banco se la había negado.</span>
-<span style="font-size: 15px; font-weight: 700; color: var(--p-azul-texto)">Financiación hipotecaria →</span>
-</span>
-</a>
 </div>
-<a class="lift" href="gestiones/" style="text-decoration: none; color: #0B0B0C; background: var(--p-crema); border-radius: 20px; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
-<span style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: clamp(24px, 3vw, 32px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1">¿Tu casa tiene <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400">un problema?</span></span><span style="font-size: 17px; line-height: 1.5; color: #44474C">Herencias, deudas, divorcios o papeles sin resolver. Nos encargamos de las gestiones, con presupuesto cerrado.</span></span>
-<span style="font-size: 15px; font-weight: 700; color: var(--p-azul-texto); white-space: nowrap">Cuéntanos tu caso →</span>
-</a>
 </section>
 
 <!-- CASAS EN VENTA: se rellena sola desde inmuebles/inmuebles.json (assets/js/portada.js); esto es lo que se ve si falla -->
-<section id="casas" style="background: var(--p-crema)">
-<div style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion) var(--p-margen); display: flex; flex-direction: column; gap: var(--p-hueco-bloque)">
-<div class="rv" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
-<h2 style="margin: 0; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.06; letter-spacing: -0.035em; font-weight: 700">Casas <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">en venta</span></h2>
-<a class="btn" href="inmuebles/" style="border: 1.5px solid #0B0B0C; color: #0B0B0C; text-decoration: none; padding: 13px 24px; border-radius: 999px; font-size: 15px; font-weight: 600">Ver todas</a>
-</div>
+<section id="casas" class="pp-sec pp-crema">
+<div class="pp-w">
+<div class="pp-cab-sec rv"><h2 class="pp-h2">Casas en venta</h2><a class="btn pp-b pp-b3 pp-b-peq" href="inmuebles/">Ver todas</a></div>
 <div id="casas-lista" class="casas-lista">
-<a class="casa lift zoom" href="inmuebles/casa-en-venta-pioz-los-charquillos/"><span class="casa-foto"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/01-m.webp" alt="Casa en venta en Pioz" width="800" height="533" loading="lazy"><span class="casa-etq">Con piscina cubierta</span></span><span class="casa-tx"><strong class="casa-precio">688.000 €</strong><span class="casa-tit">Casa en venta en Pioz</span><span class="casa-pills"><span>8 hab.</span><span>7 baños</span><span>647 m²</span></span></span></a>
-<a class="casa lift zoom" href="inmuebles/chalet-en-venta-san-fernando-de-henares-parque-henares/"><span class="casa-foto"><img src="inmuebles/chalet-en-venta-san-fernando-de-henares-parque-henares/fotos/01-m.webp" alt="Chalet en venta en San Fernando de Henares" width="800" height="533" loading="lazy"><span class="casa-etq">Con piscina y bodega</span></span><span class="casa-tx"><strong class="casa-precio">699.900 €</strong><span class="casa-tit">Chalet en venta en San Fernando de Henares</span><span class="casa-pills"><span>4 hab.</span><span>3 baños</span><span>323 m²</span></span></span></a>
+<a class="casa lift zoom" href="inmuebles/casa-en-venta-pioz-los-charquillos/"><span class="casa-foto"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/01-m.webp" alt="Casa en venta en Pioz" width="800" height="533" loading="lazy"><span class="casa-etq">Piscina cubierta</span></span><span class="casa-tx"><strong class="casa-precio">688.000 €</strong><span class="casa-tit">Casa en venta en Pioz</span><span class="casa-pills"><span>8 hab.</span><span>7 baños</span><span>647 m²</span></span></span></a>
+<a class="casa lift zoom" href="inmuebles/chalet-en-venta-san-fernando-de-henares-parque-henares/"><span class="casa-foto"><img src="inmuebles/chalet-en-venta-san-fernando-de-henares-parque-henares/fotos/01-m.webp" alt="Chalet en venta en San Fernando de Henares" width="800" height="533" loading="lazy"><span class="casa-etq">Piscina y bodega</span></span><span class="casa-tx"><strong class="casa-precio">699.900 €</strong><span class="casa-tit">Chalet en San Fernando de Henares</span><span class="casa-pills"><span>4 hab.</span><span>3 baños</span><span>323 m²</span></span></span></a>
 </div>
 </div>
 </section>
 
-<!-- HERRAMIENTAS -->
-<section id="vender" style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen); display: flex; flex-direction: column; gap: var(--p-hueco-bloque)">
-<div class="rv" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
-<div style="display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--p-azul-texto)">Vender tu casa</p>
-<h2 style="margin: 0; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.06; letter-spacing: -0.035em; font-weight: 700">Lo que hace que tu casa<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">se venda antes.</span></h2>
+<!-- QUIÉNES SOMOS -->
+<section id="nosotros" class="pp-sec">
+<div class="pp-w pp-nos">
+<div class="pp-retratos rv"><a href="equipo/wilson-vasquez/" aria-label="Wilson Vásquez"><img src="assets/img/wilson.webp" alt="Wilson Vásquez, asesor inmobiliario" width="900" height="1125" loading="lazy"></a><a href="equipo/alexandra-pilapanta/" aria-label="Alexandra Pilapanta"><img src="assets/img/alexandra.webp" alt="Alexandra Pilapanta, asesora inmobiliaria" width="900" height="1125" loading="lazy"></a></div>
+<div class="rv d1">
+<p class="pp-ceja">Quiénes somos</p>
+<h2 class="pp-h2">Una inmobiliaria <em>de personas para personas.</em></h2>
+<p>Hemos estado al otro lado de la mesa, como compradores y como inversores. Sabemos lo que se siente al firmar sin tenerlo claro.</p>
+<p>Por eso trabajamos así: con precios que se pueden defender, con el comprador y el propietario en la misma mesa y sin tocar nunca el dinero de nadie.</p>
+<div class="pp-cred">
+<a href="equipo/wilson-vasquez/"><b>Wilson Vásquez</b>Técnico Superior en Proyectos de Edificación</a>
+<a href="equipo/alexandra-pilapanta/"><b>Alexandra Pilapanta</b>Más de 20 años en administración y atención al cliente</a>
 </div>
-<a class="btn" href="vender/" style="background: #0B0B0C; color: #FFFFFF; text-decoration: none; padding: 17px 28px; border-radius: 999px; font-size: 16px; font-weight: 700">Quiero vender mi casa</a>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
-<div class="lift rv" style="flex: 1 1 480px; min-width: 0; background: var(--p-crema); color: #0B0B0C; border: 1px solid transparent; border-radius: 24px; padding: clamp(28px, 4vw, 48px); display: flex; flex-direction: column; justify-content: space-between; gap: 28px; min-height: 340px; position: relative; overflow: clip">
-<span style="position: relative; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #44474C">Tiempo medio de venta*</span>
-<div style="position: relative; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 18px">
-<span style="font-size: clamp(110px, 14vw, 190px); font-weight: 700; letter-spacing: -0.05em; line-height: 0.85; color: var(--p-azul-texto); font-variant-numeric: tabular-nums"><span class="count c60"><span class="lit">60</span></span></span>
-<span style="font-size: clamp(34px, 4vw, 54px); font-weight: 700; text-transform: uppercase; line-height: 1">días<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">de media.</span></span>
-</div>
-<p style="position: relative; margin: 0; font-size: 18px; line-height: 1.5; color: #44474C; max-width: 460px">Con el plan Premium, tu casa sale al mercado lista para venderse.</p>
-</div>
-<div class="lift rv d1" style="flex: 1 1 380px; min-width: 0; background: #FFFFFF; color: #0B0B0C; border: 1px solid #DDD8CF; border-radius: 24px; padding: clamp(28px, 4vw, 48px); display: flex; flex-direction: column; justify-content: space-between; gap: 28px; min-height: 340px">
-<span style="font-size: 13px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #44474C">Máxima visibilidad</span>
-<div style="display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 18px">
-<span style="font-size: clamp(110px, 14vw, 190px); font-weight: 700; letter-spacing: -0.05em; line-height: 0.85; color: var(--p-azul-texto); font-variant-numeric: tabular-nums"><span class="count c30"><span class="lit">+30</span></span></span>
-<span style="font-size: clamp(34px, 4vw, 54px); font-weight: 700; text-transform: uppercase; line-height: 1">portales</span>
-</div>
-<p style="margin: 0; font-size: 18px; line-height: 1.5; max-width: 420px; color: #44474C">Tu vivienda publicada a la vez en más de 30 portales nacionales e internacionales.</p>
-</div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
-<div class="lift rv" style="flex: 1 1 200px; min-width: 0; border: 1px solid #DDD8CF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF">
-<span style="width: 56px; height: 56px; border-radius: 16px; background: var(--p-azul-suave); color: var(--p-azul-texto); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 20.5 7v10L12 21.5 3.5 17V7Z"/><path d="M3.5 7 12 11.5 20.5 7M12 11.5v10"/></svg></span>
-<strong style="font-size: 20px; font-weight: 700; letter-spacing: -0.01em">Tour 3D Matterport</strong>
-<span style="font-size: 16px; line-height: 1.5; color: #33363A">Recorren tu casa desde el móvil, y a la visita solo vienen los que ya la quieren.</span>
-</div>
-<div class="lift rv d1" style="flex: 1 1 200px; min-width: 0; border: 1px solid #DDD8CF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF">
-<span style="width: 56px; height: 56px; border-radius: 16px; background: var(--p-azul-suave); color: var(--p-azul-texto); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5h3l1.6-2.5h6.8L17 7.5h3a1 1 0 0 1 1 1V18a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8.5a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.6"/></svg></span>
-<strong style="font-size: 20px; font-weight: 700; letter-spacing: -0.01em">Foto, vídeo y planos</strong>
-<span style="font-size: 16px; line-height: 1.5; color: #33363A">Fotografía profesional, vídeo y planos de tu vivienda.</span>
-</div>
-<div class="lift rv d2" style="flex: 1 1 200px; min-width: 0; border: 1px solid #DDD8CF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF">
-<span style="width: 56px; height: 56px; border-radius: 16px; background: var(--p-azul-suave); color: var(--p-azul-texto); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3M16.5 6.5l2.5 2.5M14 9l2 2"/></svg></span>
-<strong style="font-size: 20px; font-weight: 700; letter-spacing: -0.01em">Compradores preaprobados</strong>
-<span style="font-size: 16px; line-height: 1.5; color: #33363A">Compradores con la hipoteca estudiada, para que la venta no se caiga en el banco.</span>
-</div>
-<div class="lift rv d3" style="flex: 1 1 200px; min-width: 0; border: 1px solid #DDD8CF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF">
-<span style="width: 56px; height: 56px; border-radius: 16px; background: var(--p-azul-suave); color: var(--p-azul-texto); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3Z"/></svg></span>
-<strong style="font-size: 20px; font-weight: 700; letter-spacing: -0.01em">Red internacional</strong>
-<span style="font-size: 16px; line-height: 1.5; color: #33363A">Tres de cada diez clientes de Huspy vienen de fuera de España.</span>
-</div>
-</div>
-<p style="margin: 0; font-size: 13px; color: #5A5F66">* Tiempo medio de venta con el plan Premium, según datos de la red Huspy.</p>
-</section>
-
-
-
-<!-- OPCIONES DE VENTA -->
-<section style="background: var(--p-crema)">
-<div style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion) var(--p-margen) var(--p-seccion-media); display: flex; flex-direction: column; gap: var(--p-hueco-bloque)">
-<h2 style="margin: 0; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.04; letter-spacing: -0.035em; font-weight: 700">Elige cómo<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">vender tu casa.</span></h2>
-<div style="background: #FFFFFF; border: none; border-radius: 24px; padding: 26px 30px; display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-size: 15px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--p-azul-texto)">Los dos planes incluyen</p>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 12px 32px"><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Valoración de tu vivienda</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Nota simple</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Portales nacionales e internacionales</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Fotografía profesional y vídeo</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Apoyo legal y administrativo</span></li></ul>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 24px; align-items: start">
-<div style="background: #FFFFFF; color: #0B0B0C; border: 2px solid #00A0DC; border-radius: 28px; padding: clamp(28px, 3.5vw, 44px); display: flex; flex-direction: column; gap: 20px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px"><h3 style="margin: 0; font-size: 30px; font-weight: 800; letter-spacing: -0.01em">PREMIUM</h3><span style="background: #00A0DC; color: #0B0B0C; font-size: 13px; font-weight: 800; padding: 7px 14px; border-radius: 999px">Recomendado</span></div>
-<p style="margin: 0; font-size: 20px; font-weight: 700">Tiempo medio de venta: <span style="color: var(--p-azul-texto)">60 días</span></p>
-<p style="margin: 0; font-size: 16px; font-weight: 700; color: #44474C">Además incluye:</p>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px"><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Tour 3D Matterport</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Planos de la vivienda</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Certificado energético</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Publicidad en redes sociales</span></li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 24px; height: 24px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px">✓</span><span>Difusión entre inversores</span></li></ul>
-<p style="margin: 6px 0 0; padding: 16px 18px; border-radius: 16px; background: var(--p-azul-suave); border: none; font-size: 17px; line-height: 1.45"><strong style="color: var(--p-azul-texto)">Trabajamos tu casa al cien por cien,</strong> con toda la red de Huspy detrás.</p>
-</div>
-<div style="background: #FFFFFF; border: 1px solid #DDD8CF; border-radius: 28px; padding: clamp(28px, 3.5vw, 44px); display: flex; flex-direction: column; gap: 20px">
-<h3 style="margin: 0; font-size: 30px; font-weight: 800; letter-spacing: -0.01em">ESTÁNDAR</h3>
-<p style="margin: 0; font-size: 20px; font-weight: 700">Tiempo medio de venta: hasta 4 meses</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.5; color: #44474C">Todo lo necesario para que tu casa salga al mercado.</p>
-</div>
-</div>
-<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; border-top: 1px solid #DDD8CF; padding-top: 26px">
-<p style="margin: 0; font-size: 19px; line-height: 1.45; max-width: 640px"><strong>Lo vemos juntos en tu casa.</strong> Te enseñamos cada plan con números y eliges sin compromiso.</p>
-<a href="vender/" style="background: #0B0B0C; color: #FFFFFF; text-decoration: none; padding: 17px 28px; border-radius: 999px; font-size: 16px; font-weight: 700">Valora tu casa gratis</a>
+<div class="pp-firma"><em>Wilson y Alexandra</em><img src="assets/img/propitae-color.svg" alt="propitae" width="140" height="37" loading="lazy"></div>
 </div>
 </div>
 </section>
 
-<!-- PERSONAL SHOPPER -->
-<section id="personal-shopper" style="background: var(--p-crema)">
-<div style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen) var(--p-seccion); display: flex; flex-direction: column; gap: var(--p-hueco-bloque)">
-<div class="rv" style="display: flex; flex-wrap: wrap; gap: 24px 72px; align-items: flex-end">
-<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--p-texto-2)">Comprar</p>
-<h2 style="margin: 0; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.06; letter-spacing: -0.035em; font-weight: 700">Personal Shopper<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">inmobiliario.</span></h2>
+<!-- COMPROMISO: el único bloque negro -->
+<section id="compromiso">
+<div class="pp-w">
+<div class="pp-comp">
+<p class="pp-ceja">Nuestro compromiso</p>
+<h2 class="pp-h2">Agencias hay muchas. <em>Pocas trabajan así.</em></h2>
+<div class="pp-comp-g">
+<div class="rv"><span class="pp-num">01</span><h3>Conoces a quien compra tu casa.</h3><p>Cuando hay una oferta seria, os reunimos. Sabes quién compra, para qué y con qué dinero.</p></div>
+<div class="rv d1"><span class="pp-num">02</span><h3>Sabes cada semana cómo va tu venta.</h3><p>Visitas al anuncio, llamadas, visitas a la casa y lo que opinan los compradores. Decidimos juntos con datos.</p></div>
+<div class="rv d2"><span class="pp-num">03</span><h3>Un precio que aguanta la negociación.</h3><p>Valoramos con lo que se ha vendido de verdad en tu calle, no con anuncios.</p></div>
 </div>
-<p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 19px; line-height: 1.5; color: #33363A">Buscamos, visitamos y negociamos por ti.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
-<div class="lift rv d1" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: none; border-radius: 28px; padding: clamp(28px, 3.5vw, 40px); display: flex; flex-direction: column; gap: 20px">
-<span style="font-size: 13px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--p-azul-texto)">Para inversores</span>
-<h3 style="margin: 0; font-size: clamp(26px, 2.6vw, 34px); line-height: 1.05; letter-spacing: -0.02em; font-weight: 700">Invierte <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">con los números claros.</span></h3>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
-<li style="display: flex; gap: 14px; align-items: flex-start; font-size: 17px; line-height: 1.45"><span aria-hidden="true" style="flex: 0 0 26px; height: 26px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; margin-top: 1px">✓</span><span>Estudio de rentabilidad: precio, alquiler estimado y gastos</span></li>
-<li style="display: flex; gap: 14px; align-items: flex-start; font-size: 17px; line-height: 1.45"><span aria-hidden="true" style="flex: 0 0 26px; height: 26px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; margin-top: 1px">✓</span><span>Oportunidades por debajo de precio de mercado</span></li>
-<li style="display: flex; gap: 14px; align-items: flex-start; font-size: 17px; line-height: 1.45"><span aria-hidden="true" style="flex: 0 0 26px; height: 26px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; margin-top: 1px">✓</span><span>Coste de la reforma antes de comprar</span></li>
-</ul>
-</div>
-<div class="lift rv" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: none; border-radius: 28px; padding: clamp(28px, 3.5vw, 40px); display: flex; flex-direction: column; gap: 20px">
-<span style="font-size: 13px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--p-azul-texto)">Para compradores</span>
-<h3 style="margin: 0; font-size: clamp(26px, 2.6vw, 34px); line-height: 1.05; letter-spacing: -0.02em; font-weight: 700">Sin tiempo o sin experiencia <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">para buscar por tu cuenta.</span></h3>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
-<li style="display: flex; gap: 14px; align-items: flex-start; font-size: 17px; line-height: 1.45"><span aria-hidden="true" style="flex: 0 0 26px; height: 26px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; margin-top: 1px">✓</span><span>Hacemos la primera visita por ti y te contamos lo que las fotos no enseñan</span></li>
-<li style="display: flex; gap: 14px; align-items: flex-start; font-size: 17px; line-height: 1.45"><span aria-hidden="true" style="flex: 0 0 26px; height: 26px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; margin-top: 1px">✓</span><span>Negociamos el precio y las condiciones en tu nombre</span></li>
-</ul>
-</div>
-<div class="lift rv d2" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; color: #0B0B0C; border: 2px solid #00A0DC; border-radius: 28px; padding: clamp(28px, 3.5vw, 40px); display: flex; flex-direction: column; gap: 20px">
-<span style="font-size: 13px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--p-azul-texto)">Lo que nos diferencia</span>
-<h3 style="margin: 0; font-size: clamp(26px, 2.6vw, 34px); line-height: 1.05; letter-spacing: -0.02em; font-weight: 700">Revisamos la casa <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">por dentro.</span></h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.5; color: #44474C">Wilson es Técnico Superior en Proyectos de Edificación. Antes de que firmes, entra contigo y te dice qué está bien, qué falla y cuánto costaría arreglarlo.</p>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
-<li style="display: flex; gap: 14px; align-items: flex-start; font-size: 17px; line-height: 1.45"><span aria-hidden="true" style="flex: 0 0 26px; height: 26px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; margin-top: 1px">✓</span><span>Instalación eléctrica</span></li>
-<li style="display: flex; gap: 14px; align-items: flex-start; font-size: 17px; line-height: 1.45"><span aria-hidden="true" style="flex: 0 0 26px; height: 26px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; margin-top: 1px">✓</span><span>Estado de conservación y calidades</span></li>
-<li style="display: flex; gap: 14px; align-items: flex-start; font-size: 17px; line-height: 1.45"><span aria-hidden="true" style="flex: 0 0 26px; height: 26px; border-radius: 50%; background: #00A0DC; color: #0B0B0C; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; margin-top: 1px">✓</span><span>Qué habría que arreglar</span></li>
-</ul>
-</div>
-</div>
-<a href="#contacto" data-pick="shopper" class="btn" style="align-self: flex-start; background: #0B0B0C; color: #FFFFFF; text-decoration: none; padding: 17px 28px; border-radius: 999px; font-size: 16px; font-weight: 700">Quiero mi Personal Shopper</a>
-</div>
-</section>
-
-<!-- FINANCIACIÓN -->
-<section id="financiar" style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion) var(--p-margen) var(--p-seccion-media); scroll-snap-align: center">
-<div style="background: var(--p-azul-suave); color: #0B0B0C; border-radius: 32px; padding: clamp(56px, 8vw, 104px) clamp(24px, 6vw, 88px); display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: center; position: relative; overflow: clip">
-<div style="position: relative; flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--p-azul-texto)">Financiación hipotecaria</p>
-<h2 style="margin: 0; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.06; letter-spacing: -0.035em; font-weight: 700">Tu hipoteca,<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">aunque te la hayan negado.</span></h2>
-<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #33363A">Estudiamos tu caso con Bayteca, la firma hipotecaria del grupo Huspy, y con los bancos con los que trabajamos.</p>
-<a href="#contacto" data-pick="financiar" style="align-self: flex-start; background: #00A0DC; color: #0B0B0C; text-decoration: none; padding: 17px 28px; border-radius: 999px; font-size: 16px; font-weight: 700">Estudiar mi hipoteca</a>
-</div>
-<ul style="position: relative; flex: 1 1 380px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
-<li style="border: none; border-radius: 20px; padding: 20px 22px; display: flex; gap: 18px; align-items: center; background: #FFFFFF"><span aria-hidden="true" style="font-size: 32px; font-weight: 700; line-height: 1; color: var(--p-azul-texto)">+</span><span style="font-size: 18px; line-height: 1.4">Estudio de tu capacidad de compra <strong style="background: #00A0DC; color: #0B0B0C; padding: 2px 10px; border-radius: 999px; font-size: 15px; font-weight: 800; white-space: nowrap">GRATUITO</strong></span></li>
-<li style="border: none; border-radius: 20px; padding: 20px 22px; display: flex; gap: 18px; align-items: center; background: #FFFFFF"><span aria-hidden="true" style="font-size: 32px; font-weight: 700; line-height: 1; color: var(--p-azul-texto)">+</span><span style="font-size: 18px; line-height: 1.4">Comparamos ofertas de varios bancos</span></li>
-<li style="border: none; border-radius: 20px; padding: 20px 22px; display: flex; gap: 18px; align-items: center; background: #FFFFFF"><span aria-hidden="true" style="font-size: 32px; font-weight: 700; line-height: 1; color: var(--p-azul-texto)">+</span><span style="font-size: 18px; line-height: 1.4">Nos encargamos de la gestión con el banco</span></li>
-<li style="border: none; border-radius: 20px; padding: 20px 22px; display: flex; gap: 18px; align-items: center; background: #FFFFFF"><span aria-hidden="true" style="font-size: 32px; font-weight: 700; line-height: 1; color: var(--p-azul-texto)">+</span><span style="font-size: 18px; line-height: 1.4">Sabes lo que vas a firmar antes de llegar al notario</span></li>
-</ul>
-</div>
-</section>
-
-<!-- NOSOTROS -->
-<section id="nosotros" style="max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen)">
-<div style="display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: center">
-<div class="rv" style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 26px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--p-azul-texto)">Quiénes somos</p>
-<h2 style="margin: 0; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.06; letter-spacing: -0.035em; font-weight: 700">Conoce <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">a tu equipo</span></h2>
-<p style="margin: 0; font-size: clamp(19px, 1.8vw, 23px); line-height: 1.42">Somos Wilson y Alexandra, asesores de Huspy. Antes de asesorar, compramos e invertimos, y sabemos lo que es firmar sin entender. Por eso cada operación la llevamos nosotros, de la primera visita a la notaría.</p>
-<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #44474C; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px"><img src="assets/img/propitae-color.svg" alt="propitae" width="140" height="37" loading="lazy" style="height: 30px; width: auto; display: block">Somos el equipo PROPITAE y trabajamos en toda la Comunidad de Madrid.</p>
-<p style="margin: 6px 0 0; padding-left: 20px; border-left: 3px solid #00A0DC; font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.2; color: #0B0B0C"><span style="display: block; font-family: 'Inter Tight', sans-serif; font-style: normal; font-size: 16px; font-weight: 600; color: #44474C; margin-bottom: 8px">Tratamos a cada cliente como nos gustaría que nos trataran.</span>«Díganle al justo que le irá bien». <span style="font-family: 'Inter Tight', sans-serif; font-style: normal; font-size: 14px; color: #5A5F66">Isaías 3:10</span></p>
-</div>
-<div style="flex: 1 1 460px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: start">
-<figure class="lift zoom rv d1" style="margin: 0; display: flex; flex-direction: column; border: none; border-radius: 999px 999px 20px 20px; overflow: clip; background: #FFFFFF">
-<div style="aspect-ratio: 4 / 5; overflow: clip; background: #E6F5FB"><img src="assets/img/wilson.webp" alt="Wilson Vásquez, asesor inmobiliario" width="900" height="1125" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 10%; display: block"></div>
-<figcaption style="padding: 16px 18px; display: flex; flex-direction: column; gap: 2px; background: #FFFFFF; border-top: none"><strong style="font-size: 19px; font-weight: 800"><a href="equipo/wilson-vasquez/" style="color: inherit; text-decoration: none">Wilson Vásquez</a></strong><span style="font-size: 15px; color: #44474C">Asesor inmobiliario</span></figcaption>
-</figure>
-<figure class="lift zoom tocolor rv d2" style="margin: 48px 0 0; display: flex; flex-direction: column; border: none; border-radius: 999px 999px 20px 20px; overflow: clip; background: #FFFFFF">
-<div style="aspect-ratio: 4 / 5; overflow: clip; background: #E6F5FB"><img src="assets/img/alexandra.webp" alt="Alexandra Pilapanta, asesora inmobiliaria" width="900" height="1125" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 10%; display: block"></div>
-<figcaption style="padding: 16px 18px; display: flex; flex-direction: column; gap: 2px; background: #FFFFFF; border-top: none"><strong style="font-size: 19px; font-weight: 800"><a href="equipo/alexandra-pilapanta/" style="color: inherit; text-decoration: none">Alexandra Pilapanta</a></strong><span style="font-size: 15px; color: #44474C">Asesora inmobiliaria</span></figcaption>
-</figure>
 </div>
 </div>
 </section>
 
-<!-- CONTACTO -->
-<section id="contacto" style="scroll-snap-align: center; max-width: var(--p-ancho); margin: 0 auto; padding: var(--p-seccion-media) var(--p-margen) var(--p-seccion); display: flex; flex-wrap: wrap; gap: 48px 72px">
-<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<h2 style="margin: 0; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.06; letter-spacing: -0.035em; font-weight: 700">Hablemos<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; text-transform: none">de tu casa.</span></h2>
-<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #33363A">Cuéntanos qué necesitas y te llamamos en menos de 24 horas. La primera valoración es gratis.</p>
-<div style="display: flex; align-items: center; gap: 0">
-<img src="assets/img/wilson.webp" alt="" width="60" height="60" loading="lazy" style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; object-position: 50% 10%; border: 3px solid #FFFFFF; background: #E6F5FB; display: block">
-<img src="assets/img/alexandra.webp" alt="" width="60" height="60" loading="lazy" style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; object-position: 50% 10%; border: 3px solid #FFFFFF; background: #E6F5FB; margin-left: -16px; display: block">
-<span style="margin-left: 14px; font-size: 16px; font-weight: 600">Wilson y Alexandra te atienden personalmente</span>
+<!-- LA RED HUSPY -->
+<section id="huspy" class="pp-sec">
+<div class="pp-w">
+<div class="pp-cab-sec rv"><h2 class="pp-h2">La red que hay <em>detrás de tu casa.</em></h2><p class="pp-lead">Tecnología propia, abogados, su firma de hipotecas y compradores de toda España.</p></div>
+<div class="pp-cifras rv">
+<div><b><i>+</i>2.300</b><span>casas vendidas el último año</span></div>
+<div><b>60 <i>días</i></b><span>tiempo medio con el plan Premium</span></div>
+<div><b><i>+</i>700</b><span>asesores en la red</span></div>
+<div><b><i>+</i>180</b><span>agencias colaboradoras</span></div>
 </div>
-<div style="display: flex; flex-direction: column; gap: 0; font-size: 18px">
-<a href="tel:+34665288919" style="text-decoration: none; display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid #D5D9DD; padding: 16px 0"><span style="color: #44474C">Teléfono</span><strong>665 288 919</strong></a>
-<a href="mailto:hola@propitae.es" style="text-decoration: none; display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid #D5D9DD; padding: 16px 0"><span style="color: #44474C">Email</span><strong>hola@propitae.es</strong></a>
-<a href="https://wa.me/34665288919?text=Hola%2C%20os%20escribo%20desde%20la%20web%20propitae.es%20y%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" style="text-decoration: none; display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid #D5D9DD; border-bottom: 1px solid #D5D9DD; padding: 16px 0"><span style="color: #44474C">WhatsApp</span><strong style="color: var(--p-azul-texto)">Escríbenos →</strong></a>
+<p class="pp-nota">* Cifras de la red Huspy en España.</p>
 </div>
-</div>
-<!-- FORMULARIO: envía a hola@propitae.es mediante FormSubmit (formsubmit.co).
-     La primera vez, FormSubmit manda un email de activación a hola@propitae.es: hay que confirmarlo. -->
-<form id="form-contacto" action="https://formsubmit.co/hola@propitae.es" method="POST" style="flex: 1 1 460px; min-width: 0; border: 1px solid #DDD8CF; border-radius: 28px; padding: clamp(24px, 3.5vw, 44px); display: flex; flex-direction: column; gap: 20px; background: #FFFFFF; box-shadow: 0 24px 60px -30px rgba(11,11,12,0.25)">
-<input type="hidden" name="_subject" value="Nueva consulta desde propitae.es">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="_next" value="https://propitae.es/gracias/">
-<input type="hidden" name="origen" value="Formulario de la web propitae.es">
-<input type="hidden" name="motivo" value="Vender">
-<div class="campo-trampa" aria-hidden="true"><label>No rellenes este campo<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
-<fieldset style="border: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
-<legend style="font-size: 16px; font-weight: 800; padding: 0; margin-bottom: 12px">¿Qué quieres hacer?</legend>
-<div style="display: flex; flex-wrap: wrap; gap: 10px">
-<button type="button" class="motivo on" data-motivo="vender" aria-pressed="true" style="cursor: pointer; border-radius: 999px; padding: 12px 22px; font-size: 16px; font-weight: 700; border: 1.5px solid #0B0B0C">Vender</button>
-<button type="button" class="motivo" data-motivo="comprar" aria-pressed="false" style="cursor: pointer; border-radius: 999px; padding: 12px 22px; font-size: 16px; font-weight: 700; border: 1.5px solid #0B0B0C">Comprar</button>
-<button type="button" class="motivo" data-motivo="financiar" aria-pressed="false" style="cursor: pointer; border-radius: 999px; padding: 12px 22px; font-size: 16px; font-weight: 700; border: 1.5px solid #0B0B0C">Financiar</button>
-<button type="button" class="motivo" data-motivo="shopper" aria-pressed="false" style="cursor: pointer; border-radius: 999px; padding: 12px 22px; font-size: 16px; font-weight: 700; border: 1.5px solid #0B0B0C">Personal Shopper</button>
-</div>
-</fieldset>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 600">Nombre<input type="text" name="nombre" placeholder="Tu nombre" required autocomplete="name" maxlength="80" style="border: 1px solid #8A8F95; border-radius: 14px; padding: 15px 16px; font-size: 16px; font-weight: 400"></label>
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 600">Teléfono<input type="tel" name="telefono" placeholder="600 000 000" autocomplete="tel" maxlength="20" style="border: 1px solid #8A8F95; border-radius: 14px; padding: 15px 16px; font-size: 16px; font-weight: 400"></label>
-</div>
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 600">Email (opcional)<input type="email" name="email" placeholder="tu@email.com" autocomplete="email" maxlength="120" style="border: 1px solid #8A8F95; border-radius: 14px; padding: 15px 16px; font-size: 16px; font-weight: 400"></label>
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 600">Mensaje (opcional)<textarea name="mensaje" rows="4" maxlength="2000" placeholder="Dirección aproximada, tipo de vivienda, qué buscas…" style="border: 1px solid #8A8F95; border-radius: 14px; padding: 15px 16px; font-size: 16px; font-weight: 400; resize: vertical"></textarea></label>
-<label style="display: flex; align-items: flex-start; gap: 10px; font-size: 14px; line-height: 1.4; color: #44474C"><input type="checkbox" name="privacidad" value="Acepta" required style="margin-top: 3px"> Acepto la <a href="privacidad/">política de privacidad</a> y que me contactéis para responder a mi consulta.</label>
-<label style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; font-size: 15px; font-weight: 600">Para evitar spam: ¿cuánto es <span id="suma-a">3</span> + <span id="suma-b">4</span>?<input type="text" name="verificacion" inputmode="numeric" pattern="[0-9]{1,2}" required autocomplete="off" aria-describedby="form-estado" style="width: 80px; border: 1px solid #8A8F95; border-radius: 14px; padding: 12px 14px; font-size: 16px; font-weight: 400"></label>
-<p id="form-estado" class="form-estado" role="status" aria-live="polite" hidden></p>
-<button type="submit" style="background: #0B0B0C; color: #FFFFFF; border: none; border-radius: 999px; padding: 18px 28px; font-size: 17px; font-weight: 700; cursor: pointer">Enviar consulta</button>
-</form>
 </section>
 
-<!-- FOOTER -->
-<footer style="background: var(--p-crema); color: #0B0B0C; border-top: 1px solid #E4E1DA">
-<div style="max-width: 1280px; margin: 0 auto; padding: 48px clamp(20px, 4vw, 56px) 112px; display: flex; flex-direction: column; gap: 36px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 14px"><img src="assets/img/huspy-negro.svg" alt="Huspy" width="155" height="40" loading="lazy" style="height: 30px; width: auto; display: block; align-self: flex-start"><span style="font-size: 16px; color: #44474C">Wilson y Alexandra, asesores inmobiliarios en Madrid</span></div>
+<!-- CIERRE -->
+<section id="contacto">
+<div class="pp-w">
+<div class="pp-cierre">
+<div class="pp-cierre-tx">
+<p class="pp-ceja">Sin compromiso</p>
+<h2 class="pp-h2">¿Cuánto vale <em>tu casa?</em></h2>
+<p>Te damos un precio realista, con las ventas de tu zona, y te explicamos cómo venderla sin rebajas.</p>
+<a class="btn pp-b pp-b1" href="vender/">Valora tu vivienda gratis</a>
 </div>
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px; border-top: 1px solid #DDD8CF; padding-top: 20px; font-size: 14px">
-<span style="color: #44474C">© 2026 Equipo Propitae</span>
-<nav aria-label="Legal" style="display: flex; flex-wrap: wrap; gap: 4px 24px">
-<a class="navlink" href="equipo/" style="color: #0B0B0C; text-decoration: none; padding: 10px 0">Equipo</a>
-<a class="navlink" href="blog/" style="color: #0B0B0C; text-decoration: none; padding: 10px 0">Blog</a>
-<a class="navlink" href="aviso-legal/" style="color: #0B0B0C; text-decoration: none; padding: 10px 0">Aviso legal</a>
-<a class="navlink" href="privacidad/" style="color: #0B0B0C; text-decoration: none; padding: 10px 0">Privacidad</a>
-<a class="navlink" href="cookies/" style="color: #0B0B0C; text-decoration: none; padding: 10px 0">Cookies</a>
-</nav>
+<div class="pp-cierre-ph"><img src="inmuebles/chalet-en-venta-san-fernando-de-henares-parque-henares/fotos/08.webp" alt="Salón de un chalet en venta" width="1600" height="1067" loading="lazy"></div>
 </div>
-<div class="sello-clickia" style="font-size:12.5px;margin-top:-20px"><a href="https://clickia.io/?ref=propitae.es" style="color:#6B6F75;text-decoration:none">Diseñada por <b style="font-weight:600">Clickia</b></a></div>
 </div>
+</section>
+
+<!-- PIE -->
+<footer class="pp-pie">
+<div class="pp-w pp-pie-in">
+<img src="assets/img/propitae-color.svg" alt="propitae" width="140" height="37" loading="lazy">
+<span>Equipo PROPITAE · Asesores de Huspy en Madrid</span>
+<nav aria-label="Legal" class="pp-legal"><a href="equipo/">Equipo</a><a href="aviso-legal/">Aviso legal</a><a href="privacidad/">Privacidad</a><a href="cookies/">Cookies</a></nav>
+<span class="pp-pie-d"><a href="mailto:hola@propitae.es">hola@propitae.es</a> · <a href="tel:+34665288919">665 288 919</a></span>
+</div>
+<div class="pp-w sello-clickia"><a href="https://clickia.io/?ref=propitae.es">Diseñada por <b>Clickia</b></a></div>
 </footer>
+
 <a class="wa-float" href="https://wa.me/34665288919?text=Hola%2C%20os%20escribo%20desde%20la%20web%20propitae.es%20y%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp">
 <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.4L3.5 20.5l1.5-4.5a8.4 8.4 0 1 1 15.5-4.4Z"/><path d="M9 8.6c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.7l-.5.6c.6 1.2 1.6 2.2 2.8 2.8l.6-.5c.2-.2.5-.2.7-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.2.6-.5.8-.6.4-1.4.5-2.1.3-2.5-.8-4.5-2.8-5.3-5.3-.2-.7-.1-1.4.3-2Z"/></svg>
 <span>WhatsApp</span>
@@ -605,9 +474,7 @@ Wilson y Alexandra · Asesores de Huspy en Madrid
 
 </div>
 
-
 <script src="assets/js/site.js" defer></script>
-<script src="assets/js/main.js" defer></script>
 <script src="assets/js/portada.js" defer></script>
 </body>
 </html>
