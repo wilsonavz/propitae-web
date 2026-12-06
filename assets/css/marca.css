@@ -1,4 +1,66 @@
 /* ==========================================================================
+   PROPITAE · marca.css (v2.0 · 06/12/2026) · ahora es la Biblioteca
+   Lo cargan las herramientas (CRM, Folio, equipo, valorador e informes).
+   Todo sale de https://biblioteca.clickia.io/v1/biblioteca.css: letra Inter,
+   un solo azul y los grises de Apple. Los nombres antiguos (--p-…) y las clases
+   p-… se mantienen para no tocar el código de las herramientas.
+   ========================================================================== */
+@import url("https://biblioteca.clickia.io/v1/biblioteca.css");
+:root{
+  --p-negro:var(--tinta); --p-grafito:var(--tinta);
+  --p-azul:var(--azul); --p-azul-texto:var(--enlace); --p-azul-suave:var(--fondo-2);
+  --p-crema:var(--fondo-2); --p-piedra:var(--fondo); --p-blanco:var(--fondo); --p-fondo:var(--fondo-2);
+  --p-linea:var(--linea); --p-texto-2:var(--tinta-2); --p-texto-2-oscuro:#86868b;
+  --p-ok:var(--ok); --p-aviso:var(--aviso); --p-error:var(--error);
+  --p-ok-fondo:var(--fondo-2); --p-aviso-fondo:var(--fondo-2); --p-error-fondo:var(--fondo-2);
+  --p-info:var(--enlace); --p-info-fondo:var(--fondo-2);
+  --p-graf-1:var(--azul); --p-graf-2:var(--tinta); --p-graf-3:var(--tinta-3); --p-graf-4:var(--tinta-2); --p-graf-5:var(--linea);
+  --p-sans:var(--font-sans); --p-serif:var(--font-sans);
+  --p-t-portada:clamp(48px,7vw,80px); --p-t-1:clamp(32px,4.6vw,56px); --p-t-2:clamp(28px,3.4vw,40px); --p-t-3:clamp(21px,2vw,24px);
+  --p-t-entrada:clamp(19px,1.9vw,21px); --p-t-texto:17px; --p-h-1:28px; --p-h-2:21px; --p-h-3:17px; --p-h-texto:17px;
+  --p-t-pequeno:14px; --p-t-etiqueta:14px; --p-t-ceja:17px;
+  --p-tracking-titular:-.03em; --p-tracking-ceja:-.01em; --p-interlineado:1.47;
+  --p-seccion:clamp(88px,11vw,160px); --p-ancho:var(--ancho-amplio); --p-ancho-texto:var(--ancho-texto);
+  --p-r-campo:var(--radio-m); --p-r-panel:var(--radio-l); --p-r-tarjeta:var(--radio-l); --p-r-bloque:var(--radio-xl); --p-r-pildora:var(--radio-pildora);
+  --p-r-arco:999px 999px var(--radio-xl) var(--radio-xl);
+  --p-1:4px; --p-2:8px; --p-3:12px; --p-4:16px; --p-5:24px; --p-6:32px; --p-7:48px; --p-8:64px; --p-9:96px;
+  --p-seccion-media:calc(var(--p-seccion) / 2); --p-hueco-bloque:48px; --p-margen:clamp(22px,4vw,56px);
+  --p-mono:ui-monospace,Menlo,Consolas,monospace; --p-whatsapp:#25D366;
+  --p-borde:1px; --p-sombra:none; --p-foco:0 0 0 3px rgba(0,113,227,.3); --p-alto-boton:44px; --p-alto-control:44px;
+}
+body{font-family:var(--font-sans);font-optical-sizing:auto;letter-spacing:-.01em;color:var(--tinta);background:var(--fondo)}
+/* Titulares: frase normal, sin mayúsculas ni cursiva */
+.p-titular,h1,h2,h3{text-transform:none!important;font-weight:600!important;letter-spacing:-.03em}
+h3{letter-spacing:-.015em}
+.p-serif,h1 em,h2 em,h1 i,h2 i{font-family:var(--font-sans)!important;font-style:normal!important;font-weight:inherit!important;letter-spacing:inherit!important;color:inherit}
+.p-ceja{text-transform:none;font-weight:600;letter-spacing:-.01em;color:var(--tinta-2);font-size:17px}
+.p-oscuro .p-ceja{color:#86868b}
+.p-h1,.p-h2{font-weight:600}
+.p-cifra{font-weight:600}
+/* Botones: azul con texto blanco; el secundario, con borde */
+.p-btn{font-weight:400;font-size:17px;border-width:1px;min-height:44px;padding:0 21px;letter-spacing:-.01em;background:transparent;color:var(--enlace);border-color:var(--enlace)}
+.p-btn:hover{transform:none;background:var(--enlace);color:var(--fondo)}
+.p-btn--principal{background:var(--azul);border-color:var(--azul);color:var(--blanco)}
+.p-btn--principal:hover{background:var(--azul-hover);border-color:var(--azul-hover);color:var(--blanco)}
+.p-btn--borde{background:transparent;color:var(--enlace);border-color:var(--enlace)}
+.p-oscuro .p-btn--borde,.p-oscuro .p-btn:not(.p-btn--principal){color:#2997ff;border-color:#2997ff}
+.p-btn--peq{min-height:32px;font-size:14px}
+/* Tarjetas y bloques */
+.p-tarjeta{border:0;background:var(--fondo-2)}
+.p-oscuro{background:#000;color:#f5f5f7}
+.p-azul{background:var(--fondo-2);color:var(--tinta)}
+/* Cejas: título discreto en gris, como «Lo principal.» de Apple */
+.eyebrow,.pp-ceja,.p-ceja{font-size:17px!important;line-height:1.3;font-weight:600!important;letter-spacing:-.01em!important;color:var(--tinta-2)!important}
+.p-oscuro .eyebrow,.pp-comp .pp-ceja,.p-oscuro .pp-ceja{color:#86868b!important}
+/* El remate del titular sigue la frase: sin cursiva ni color */
+h1 em,h2 em,h3 em,.pp em,.serif{font-family:var(--font-sans)!important;font-style:normal!important;font-weight:inherit!important;color:inherit!important;letter-spacing:inherit!important}
+.pp-num{font-family:var(--font-sans)!important;font-style:normal!important;font-weight:600;color:var(--tinta-2)!important;font-size:17px!important}
+.pp-comp .pp-num{color:#86868b!important}
+/* Titular de las páginas interiores: tamaño de ficha de producto de Apple */
+.page-hero h1{font-size:clamp(40px,5vw,64px)!important;line-height:1.05!important;letter-spacing:-.03em!important}
+
+
+/* ==========================================================================
    PROPITAE · Estilos de marca  (v1.1 · 14/11/2026)
    Una sola fuente para la web y todas las herramientas (CRM, Folio, valorador,
    informes). Se carga desde https://propitae.es/assets/css/marca.css
@@ -7,85 +69,6 @@
    ========================================================================== */
 
 /* ---------- Tipografías (alojadas, licencia OFL) ---------- */
-@font-face{font-family:'Inter Tight';font-style:normal;font-weight:100 900;font-display:swap;
-  src:url('/assets/fonts/inter-tight-latin-wght-normal.woff2') format('woff2');
-  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:'Inter Tight';font-style:normal;font-weight:100 900;font-display:swap;
-  src:url('/assets/fonts/inter-tight-latin-ext-wght-normal.woff2') format('woff2');
-  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;
-  src:url('/assets/fonts/instrument-serif-latin-400-italic.woff2') format('woff2')}
-@font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:swap;
-  src:url('/assets/fonts/instrument-serif-latin-400-normal.woff2') format('woff2')}
-
-:root{
-  /* ---------- Color ---------- */
-  --p-negro:#0B0B0C;          /* texto principal, fondos oscuros */
-  --p-grafito:#25262A;        /* solo logotipo e icono */
-  --p-azul:#00A0DC;           /* acento: botón principal, cifras, la A */
-  --p-azul-texto:#007DB0;     /* texto y enlaces azules sobre blanco */
-  --p-azul-suave:#E6F5FB;     /* resaltado suave, retratos */
-  --p-crema:#F7F5F1;          /* fondo cálido de secciones de la web (05/12/2026) */
-  --p-piedra:#EEEBE5;         /* píldoras y fondos de foto sobre crema */
-  --p-blanco:#FFFFFF;
-  --p-fondo:#F2F4F5;          /* secciones alternas, fondo de herramientas */
-  --p-linea:#D5D9DD;          /* bordes y divisores */
-  --p-texto-2:#44474C;        /* texto secundario sobre claro */
-  --p-texto-2-oscuro:#BFC3C7; /* texto secundario sobre negro */
-  --p-whatsapp:#25D366;       /* solo botón de WhatsApp */
-  /* Estados (herramientas): texto · fondo */
-  --p-ok:#1A6B45;     --p-ok-fondo:#E5F4EC;
-  --p-aviso:#8A5300;  --p-aviso-fondo:#FFF3D6;
-  --p-error:#B42A24;  --p-error-fondo:#FBE9E8;
-  --p-info:var(--p-azul-texto); --p-info-fondo:var(--p-azul-suave);
-  /* Gráficos: el dato principal en azul; el resto en negro y grises */
-  --p-graf-1:#00A0DC; --p-graf-2:#0B0B0C; --p-graf-3:#7FCFEE; --p-graf-4:#8A8F96; --p-graf-5:#D5D9DD;
-
-  /* ---------- Tipografía ---------- */
-  --p-sans:'Inter Tight','Helvetica Neue',Arial,sans-serif;
-  --p-serif:'Instrument Serif',Georgia,serif;
-  --p-mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
-  /* Escala web (titulares en mayúsculas, peso 800) */
-  --p-t-portada:clamp(44px,6.6vw,96px);
-  --p-t-1:clamp(36px,4.8vw,64px);
-  --p-t-2:clamp(28px,3.2vw,44px);
-  --p-t-3:clamp(21px,1.8vw,26px);
-  --p-t-entrada:clamp(18px,1.6vw,21px);   /* párrafo destacado */
-  --p-t-texto:17px;                        /* texto normal en la web */
-  /* Escala herramientas (CRM, Folio, valorador) */
-  --p-h-1:28px; --p-h-2:20px; --p-h-3:17px;
-  --p-h-texto:16px;                        /* texto normal en herramientas (nunca menos de 15) */
-  /* Comunes */
-  --p-t-pequeno:15px;   /* texto secundario */
-  --p-t-etiqueta:13px;  /* etiquetas de campo, notas */
-  --p-t-ceja:12.5px;    /* «ceja» en mayúsculas sobre los títulos */
-  --p-tracking-titular:-.035em;
-  --p-tracking-ceja:.16em;
-  --p-interlineado:1.5;
-
-  /* ---------- Espacio (escala de 4) ---------- */
-  --p-1:4px; --p-2:8px; --p-3:12px; --p-4:16px; --p-5:24px; --p-6:32px; --p-7:48px; --p-8:64px; --p-9:96px;
-  --p-seccion:clamp(64px,8vw,112px);        /* espacio entre dos bloques de la web: siempre este */
-  --p-seccion-media:calc(var(--p-seccion) / 2);
-  --p-hueco-bloque:48px;                    /* entre título de sección y su contenido */
-  --p-margen:clamp(20px,4vw,56px);          /* margen lateral */
-  --p-ancho:1280px;                         /* ancho máximo de TODO bloque, también los oscuros */
-  --p-ancho-texto:720px;                    /* ancho máximo de un párrafo */
-
-  /* ---------- Formas ---------- */
-  --p-r-campo:10px;     /* campos, etiquetas cuadradas */
-  --p-r-panel:16px;     /* paneles de herramientas */
-  --p-r-tarjeta:26px;   /* tarjetas de la web */
-  --p-r-bloque:32px;    /* bloques oscuros o azules */
-  --p-r-pildora:999px;  /* botones, etiquetas */
-  --p-r-arco:999px 999px 32px 32px; /* fotos en arco de puerta */
-  --p-borde:1.5px;
-  --p-sombra:0 1px 2px rgba(11,11,12,.06),0 8px 24px rgba(11,11,12,.06);
-  --p-foco:0 0 0 3px rgba(0,160,220,.35);
-  --p-alto-boton:48px;  /* web */
-  --p-alto-control:44px;/* herramientas: botones y campos */
-}
-
 /* ==========================================================================
    Componentes (clases con prefijo p-). Úsalos en vez de estilos sueltos.
    ========================================================================== */
@@ -231,3 +214,35 @@
 /* Accesibilidad */
 .p-solo-lector{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Reglas de la Biblioteca que mandan sobre los componentes antiguos */
+body{font-family:var(--font-sans);font-optical-sizing:auto;letter-spacing:-.01em;color:var(--tinta);background:var(--fondo)}
+/* Titulares: frase normal, sin mayúsculas ni cursiva */
+.p-titular,h1,h2,h3{text-transform:none!important;font-weight:600!important;letter-spacing:-.03em}
+h3{letter-spacing:-.015em}
+.p-serif,h1 em,h2 em,h1 i,h2 i{font-family:var(--font-sans)!important;font-style:normal!important;font-weight:inherit!important;letter-spacing:inherit!important;color:inherit}
+.p-ceja{text-transform:none;font-weight:600;letter-spacing:-.01em;color:var(--tinta-2);font-size:17px}
+.p-oscuro .p-ceja{color:#86868b}
+.p-h1,.p-h2{font-weight:600}
+.p-cifra{font-weight:600}
+/* Botones: azul con texto blanco; el secundario, con borde */
+.p-btn{font-weight:400;font-size:17px;border-width:1px;min-height:44px;padding:0 21px;letter-spacing:-.01em;background:transparent;color:var(--enlace);border-color:var(--enlace)}
+.p-btn:hover{transform:none;background:var(--enlace);color:var(--fondo)}
+.p-btn--principal{background:var(--azul);border-color:var(--azul);color:var(--blanco)}
+.p-btn--principal:hover{background:var(--azul-hover);border-color:var(--azul-hover);color:var(--blanco)}
+.p-btn--borde{background:transparent;color:var(--enlace);border-color:var(--enlace)}
+.p-oscuro .p-btn--borde,.p-oscuro .p-btn:not(.p-btn--principal){color:#2997ff;border-color:#2997ff}
+.p-btn--peq{min-height:32px;font-size:14px}
+/* Tarjetas y bloques */
+.p-tarjeta{border:0;background:var(--fondo-2)}
+.p-oscuro{background:#000;color:#f5f5f7}
+.p-azul{background:var(--fondo-2);color:var(--tinta)}
+/* Cejas: título discreto en gris, como «Lo principal.» de Apple */
+.eyebrow,.pp-ceja,.p-ceja{font-size:17px!important;line-height:1.3;font-weight:600!important;letter-spacing:-.01em!important;color:var(--tinta-2)!important}
+.p-oscuro .eyebrow,.pp-comp .pp-ceja,.p-oscuro .pp-ceja{color:#86868b!important}
+/* El remate del titular sigue la frase: sin cursiva ni color */
+h1 em,h2 em,h3 em,.pp em,.serif{font-family:var(--font-sans)!important;font-style:normal!important;font-weight:inherit!important;color:inherit!important;letter-spacing:inherit!important}
+.pp-num{font-family:var(--font-sans)!important;font-style:normal!important;font-weight:600;color:var(--tinta-2)!important;font-size:17px!important}
+.pp-comp .pp-num{color:#86868b!important}
+/* Titular de las páginas interiores: tamaño de ficha de producto de Apple */
+.page-hero h1{font-size:clamp(40px,5vw,64px)!important;line-height:1.05!important;letter-spacing:-.03em!important}
