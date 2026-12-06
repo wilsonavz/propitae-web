@@ -70,8 +70,6 @@ def migas_html(items, depth, claro=False):
 # ---------------------------------------------------------------- piezas comunes
 def cabeza(depth, titulo, desc, url, imagen='/assets/img/compartir.png', robots='index, follow, max-image-preview:large', datos=(), tipo='website', extra='', serif=True):
     r = rel(depth)
-    preload_serif = (f'\n<link rel="preload" href="{r}assets/fonts/instrument-serif-latin-400-italic.woff2"'
-                     ' as="font" type="font/woff2" crossorigin>') if serif else ''
     return f'''<!doctype html>
 <html lang="es">
 <head>
@@ -96,11 +94,6 @@ def cabeza(depth, titulo, desc, url, imagen='/assets/img/compartir.png', robots=
 <link rel="apple-touch-icon" href="https://biblioteca.clickia.io/v1/marca/iconos/icono-180.png">
 <link rel="manifest" href="{r}site.webmanifest">
 <link rel="alternate" type="text/plain" title="Resumen para asistentes de IA" href="/llms.txt">
-<link rel="preload" href="{r}assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>{preload_serif}
-<link rel="stylesheet" href="https://biblioteca.clickia.io/v1/biblioteca.css">
-<link rel="stylesheet" href="/assets/css/puente.css?v=20261206">
-<link rel="stylesheet" href="{r}assets/css/base.css?v=20261205">
-<link rel="stylesheet" href="{r}assets/css/extras.css">
 <script src="{r}assets/js/site.js" defer></script>{extra}
 {chr(10).join(ld(d) for d in datos)}
 </head>
@@ -118,7 +111,7 @@ def cabecera(depth, actual=''):
 def pie(depth, scripts=()):
     r = rel(depth)
     sc = ''.join(f'\n<script src="{r}{s}" defer></script>' for s in scripts)
-    pie_html = (RAIZ / 'tools' / 'pie.html').read_text(encoding='utf-8').strip()  # el mismo pie que la portada
+    pie_html = __import__('marco').pie('')  # el mismo pie que la portada; marco.aplicar pone el camino de cada página
     return pie_html + f'''
 <a class="wa-float" href="https://wa.me/{WA}?text=Hola%2C%20os%20escribo%20desde%20la%20web%20propitae.es%20y%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp">
 {SVG_WA}

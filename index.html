@@ -24,11 +24,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="https://biblioteca.clickia.io/v1/marca/iconos/icono-32.png">
 <link rel="apple-touch-icon" href="https://biblioteca.clickia.io/v1/marca/iconos/icono-180.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="preload" href="assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/01.webp" as="image">
-<link rel="stylesheet" href="https://biblioteca.clickia.io/v1/biblioteca.css">
-<link rel="stylesheet" href="assets/css/extras.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -173,7 +169,7 @@ input,select,textarea,button{font:inherit;}
 @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important;}html{scroll-behavior:auto;}.ticker-track{animation:ticker 32s linear infinite !important;}}
 .motivo{background:#FFFFFF;color:var(--tinta);}.motivo.on{background:var(--tinta);color:#FFFFFF;}
 .pp{font-family:var(--p-sans);color:var(--p-negro);background:#FFFFFF;font-size:17px;line-height:1.55;overflow-x:clip}
-.pp em{font-family:var(--p-serif);font-style:normal;font-weight:400;letter-spacing:0;text-transform:none}
+.pp em{font-family:var(--font-sans);font-style:normal;font-weight:400;letter-spacing:0;text-transform:none}
 .pp-w{max-width:var(--p-ancho);margin:0 auto;padding:0 var(--p-margen)}
 .pp-b{display:inline-flex;align-items:center;gap:8px;padding:11px 21px;border-radius:var(--radio-pildora);font-weight:400;font-size:17px;text-decoration:none;white-space:nowrap}
 .pp-b1{background:var(--azul);color:var(--blanco)}
@@ -202,7 +198,7 @@ input,select,textarea,button{font:inherit;}
 .pp-confianza div{font-size:14px;color:var(--tinta-2);line-height:1.35}
 .pp-confianza b{display:block;font-size:26px;color:var(--p-negro);font-weight:600;letter-spacing:-.02em}
 .pp-foto-hero{position:relative;height:clamp(420px,44vw,620px)}
-.pp-arco{position:absolute;inset:0;border-radius:999px 999px 24px 24px;overflow:hidden;display:block;background:#E9E4DF}
+.pp-arco{position:absolute;inset:0;border-radius:999px 999px 24px 24px;overflow:hidden;display:block;background:#e8e8ed}
 .pp-arco img{position:absolute;left:0;top:-3%;width:100%;height:106%;object-fit:cover;object-position:40% 50%;display:block}
 .pp-etq{position:absolute;right:20px;top:24px;background:rgba(255,255,255,.94);border-radius:999px;padding:8px 16px;font-size:13px;font-weight:600}
 .pp-tarjeta-eq{position:absolute;left:-44px;bottom:44px;background:#FFFFFF;border-radius:20px;padding:14px 22px 14px 14px;display:flex;align-items:center;gap:14px;box-shadow:0 18px 40px rgba(11,11,12,.12)}
@@ -222,7 +218,7 @@ input,select,textarea,button{font:inherit;}
 .pp-tx b{font-size:26px;font-weight:600;letter-spacing:-.02em;margin-bottom:8px}
 .pp-tx>span:not(.pp-num):not(.pp-enl){color:var(--tinta-2);font-size:16px;margin-bottom:18px;flex-grow:1}
 .pp-enl{font-weight:600;font-size:15px;color:var(--p-azul-texto)}
-.pp-num{font-family:var(--p-serif);font-style:normal;color:var(--p-azul-texto);font-size:24px;margin-bottom:6px;display:block;line-height:1.2}
+.pp-num{font-family:var(--font-sans);font-style:normal;color:var(--p-azul-texto);font-size:24px;margin-bottom:6px;display:block;line-height:1.2}
 
 /* casas */
 .casas-lista{display:grid;grid-template-columns:1.4fr 1fr;gap:20px}
@@ -269,7 +265,7 @@ input,select,textarea,button{font:inherit;}
 .pp-comp .pp-h2{margin-top:14px}
 .pp-comp .pp-h2 em{color:var(--p-azul)}
 .pp-comp-g{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 48px;margin-top:52px}
-.pp-comp-g div{border-top:1px solid #3A3B3F;padding-top:24px}
+.pp-comp-g div{border-top:1px solid #3a3a3c;padding-top:24px}
 .pp-comp .pp-num{color:var(--p-azul)}
 .pp-comp h3{font-size:22px;font-weight:600;margin:0 0 10px;letter-spacing:-.01em;line-height:1.25}
 .pp-comp p:not(.pp-ceja){color:var(--tinta-3);font-size:16px;margin:0}
@@ -309,8 +305,8 @@ input,select,textarea,button{font:inherit;}
 .pp-cred,.pp-ps-g{grid-template-columns:1fr}
 }
 </style>
-<link rel="stylesheet" href="/assets/css/marco.css?v=20261206">
-<link rel="stylesheet" href="/assets/css/puente.css?v=20261206">
+<link rel="stylesheet" href="https://biblioteca.clickia.io/v1/biblioteca.css">
+<link rel="stylesheet" href="/assets/css/propitae.css?v=20261206b">
 </head>
 <body>
 <div class="pp">
@@ -318,7 +314,7 @@ input,select,textarea,button{font:inherit;}
 <!-- CABECERA: tools/cabecera.html -->
 <header class="site-header b-barra">
 <div class="b-barra__dentro">
-<a class="b-nombre" href="/" aria-label="Propitae, inicio"><img src="https://biblioteca.clickia.io/v1/marca/propitae-tinta.svg" alt="Propitae" width="88" height="20"></a>
+<a class="b-nombre" href="/">Propitae</a>
 <nav class="site-nav" aria-label="Principal">
 <ul class="b-barra__menu">
 <li><a href="/vender/">Vender</a></li>
@@ -339,7 +335,7 @@ input,select,textarea,button{font:inherit;}
 <div class="pp-w pp-hero-in">
 <div>
 <p class="pp-ceja" style="animation: rise .8s ease both">Asesores de Huspy en Madrid</p>
-<h1 class="pp-h1"><span style="animation: rise .9s .1s ease both">Vende, compra y financia tu casa </span><em style="animation: rise .9s .25s ease both">con Huspy.</em></h1>
+<h1 class="pp-h1"><span style="animation: rise .9s .1s ease both">Vende, compra y financia tu casa </span>con Huspy.</h1>
 <p class="pp-entrada" style="animation: rise .9s .35s ease both">Llevamos tu operación en persona, de la primera visita a la notaría, con la red que vendió más de 2.300 casas el último año.</p>
 <div class="pp-acc" style="animation: rise .9s .45s ease both"><a class="btn pp-b pp-b1" href="vender/">Valora tu vivienda gratis</a><a class="btn pp-b pp-b3" href="#personal-shopper">Busco casa</a></div>
 <div class="pp-confianza" style="animation: rise .9s .55s ease both">
@@ -362,7 +358,7 @@ input,select,textarea,button{font:inherit;}
 <!-- SERVICIOS -->
 <section id="servicios" class="pp-sec">
 <div class="pp-w">
-<div class="pp-cab-sec rv"><h2 class="pp-h2">¿En qué te <em>podemos ayudar?</em></h2><p class="pp-lead">Vender, comprar o financiar. Siempre con las mismas dos personas.</p></div>
+<div class="pp-cab-sec rv"><h2 class="pp-h2">¿En qué te podemos ayudar?</h2><p class="pp-lead">Vender, comprar o financiar. Siempre con las mismas dos personas.</p></div>
 <div class="pp-serv">
 <a id="vender" class="pp-card lift zoom rv" href="vender/"><span class="pp-ph"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/04-m.webp" alt="Jardín de una casa en venta" width="800" height="533" loading="lazy"></span><span class="pp-tx"><span class="pp-num">01</span><b>Vender tu casa</b><span>Precio con ventas reales de tu zona y tu casa en más de 30 portales.</span><span class="pp-enl">Para propietarios ›</span></span></a>
 <a id="comprar" class="pp-card lift zoom rv d1" href="personal-shopper/"><span class="pp-ph"><img src="inmuebles/casa-en-venta-pioz-los-charquillos/fotos/02-m.webp" alt="Piscina cubierta de una casa en venta" width="800" height="533" loading="lazy"></span><span class="pp-tx"><span class="pp-num">02</span><b>Comprar tu casa</b><span>Solo ves casas que encajan contigo, y antes de firmar la revisamos por dentro.</span><span class="pp-enl">Para compradores ›</span></span></a>
@@ -388,7 +384,7 @@ input,select,textarea,button{font:inherit;}
 <div class="pp-ps">
 <div class="pp-ps-tx rv">
 <p class="pp-ceja">Personal Shopper inmobiliario</p>
-<h2 class="pp-h2">Te buscamos la casa, <em>o la inversión.</em></h2>
+<h2 class="pp-h2">Te buscamos la casa, o la inversión.</h2>
 <p>Buscamos, visitamos y negociamos por ti. Solo te enseñamos lo que encaja contigo, y antes de firmar entramos a revisarla por dentro.</p>
 <div class="pp-acc"><a class="btn pp-b pp-b2" href="cita/?motivo=shopper">Quiero mi Personal Shopper</a><a class="btn pp-b pp-b3" href="personal-shopper/">Cómo trabajamos</a></div>
 </div>
@@ -406,7 +402,7 @@ input,select,textarea,button{font:inherit;}
 <div class="pp-retratos rv"><a href="equipo/wilson-vasquez/" aria-label="Wilson Vásquez"><img src="assets/img/wilson.webp" alt="Wilson Vásquez, asesor inmobiliario" width="900" height="1125" loading="lazy"></a><a href="equipo/alexandra-pilapanta/" aria-label="Alexandra Pilapanta"><img src="assets/img/alexandra.webp" alt="Alexandra Pilapanta, asesora inmobiliaria" width="900" height="1125" loading="lazy"></a></div>
 <div class="rv d1">
 <p class="pp-ceja">Quiénes somos</p>
-<h2 class="pp-h2">Una inmobiliaria <em>de personas para personas.</em></h2>
+<h2 class="pp-h2">Una inmobiliaria de personas para personas.</h2>
 <p>Hemos estado al otro lado de la mesa, como compradores y como inversores. Sabemos lo que se siente al firmar sin tenerlo claro.</p>
 <p>Por eso trabajamos así: con precios que se pueden defender, con el comprador y el propietario en la misma mesa y sin tocar nunca el dinero de nadie.</p>
 <div class="pp-cred">
@@ -423,7 +419,7 @@ input,select,textarea,button{font:inherit;}
 <div class="pp-w">
 <div class="pp-comp">
 <p class="pp-ceja">Nuestro compromiso</p>
-<h2 class="pp-h2">Agencias hay muchas. <em>Pocas trabajan así.</em></h2>
+<h2 class="pp-h2">Agencias hay muchas. Pocas trabajan así.</h2>
 <div class="pp-comp-g">
 <div class="rv"><span class="pp-num">01</span><h3>Conoces a quien compra tu casa.</h3><p>Cuando hay una oferta seria, os reunimos. Sabes quién compra, para qué y con qué dinero.</p></div>
 <div class="rv d1"><span class="pp-num">02</span><h3>Sabes cada semana cómo va tu venta.</h3><p>Visitas al anuncio, llamadas, visitas a la casa y lo que opinan los compradores. Decidimos juntos con datos.</p></div>
@@ -436,7 +432,7 @@ input,select,textarea,button{font:inherit;}
 <!-- LA RED HUSPY -->
 <section id="huspy" class="pp-sec">
 <div class="pp-w">
-<div class="pp-cab-sec rv"><h2 class="pp-h2">La red que hay <em>detrás de tu casa.</em></h2><p class="pp-lead">Tecnología propia, abogados, su firma de hipotecas y compradores de toda España.</p></div>
+<div class="pp-cab-sec rv"><h2 class="pp-h2">La red que hay detrás de tu casa.</h2><p class="pp-lead">Tecnología propia, abogados, su firma de hipotecas y compradores de toda España.</p></div>
 <div class="pp-cifras rv">
 <div><b><i>+</i>2.300</b><span>casas vendidas el último año</span></div>
 <div><b>60 <i>días</i></b><span>tiempo medio con el plan Premium</span></div>
@@ -453,7 +449,7 @@ input,select,textarea,button{font:inherit;}
 <div class="pp-cierre">
 <div class="pp-cierre-tx">
 <p class="pp-ceja">Sin compromiso</p>
-<h2 class="pp-h2">¿Cuánto vale <em>tu casa?</em></h2>
+<h2 class="pp-h2">¿Cuánto vale tu casa?</h2>
 <p>Te damos un precio realista, con las ventas de tu zona, y te explicamos cómo venderla sin rebajas.</p>
 <a class="btn pp-b pp-b1" href="vender/">Valora tu vivienda gratis</a>
 </div>
@@ -465,6 +461,7 @@ input,select,textarea,button{font:inherit;}
 <!-- PIE: tools/pie.html -->
 <footer class="site-footer b-pie">
 <div class="b-pie__dentro">
+<ol class="b-camino" aria-label="Estás en"><li><a class="b-puerta" href="https://wilson.clickia.io/" aria-label="Wilson Vásquez"><svg viewBox="16 4 32 56" aria-hidden="true"><path d="M16 60V20A16 16 0 0 1 34 4.13V60Z"/><path d="M40 6.14A16 16 0 0 1 48 20V60H40Z"/></svg></a></li><li><a href="/" aria-current="page">Propitae</a></li></ol>
 <p class="b-pie__nota">Wilson Vásquez y Alexandra Pilapanta son asesores colaboradores de Huspy. Las cifras de la red son de Huspy.</p>
 <nav class="b-pie__mapa" aria-label="Mapa del sitio">
 <div><h4>Vender</h4><ul><li><a href="/vender/">Cómo vendemos</a></li><li><a href="/gestiones/">Gestiones</a></li><li><a href="/dossier/">Dosieres</a></li></ul></div>
@@ -473,8 +470,7 @@ input,select,textarea,button{font:inherit;}
 <div><h4>Contacto</h4><ul><li><a href="tel:+34665288919">665 288 919</a></li><li><a href="mailto:hola@propitae.es">hola@propitae.es</a></li><li><a href="/cita/">Pedir una llamada</a></li></ul></div>
 </nav>
 <div class="b-pie__legal"><span>Copyright © 2026 Wilson Vásquez. Todos los derechos reservados.</span>
-<ul><li><a href="/aviso-legal/">Aviso legal</a></li><li><a href="/privacidad/">Privacidad</a></li><li><a href="/cookies/">Cookies</a></li></ul></div>
-<div class="b-pie__firma"><img src="https://biblioteca.clickia.io/v1/marca/wilson-vasquez-tinta.svg" alt="Wilson Vásquez" width="94" height="12"><a class="b-sello sello-clickia" href="https://clickia.io/conoce?ref=propitae.es">Diseñada por Clickia</a></div>
+<ul><li><a href="/aviso-legal/">Aviso legal</a></li><li><a href="/privacidad/">Privacidad</a></li><li><a href="/cookies/">Cookies</a></li><li><a href="https://clickia.io/conoce?ref=propitae.es">Diseñada por Clickia</a></li></ul></div>
 </div>
 </footer>
 

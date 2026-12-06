@@ -73,7 +73,7 @@ h1 em,h2 em,h3 em,.pp em,.serif{font-family:var(--font-sans)!important;font-styl
    Componentes (clases con prefijo p-). Úsalos en vez de estilos sueltos.
    ========================================================================== */
 .p-base{font-family:var(--p-sans);color:var(--p-negro);font-size:var(--p-h-texto);line-height:var(--p-interlineado);-webkit-font-smoothing:antialiased}
-.p-serif{font-family:var(--p-serif);font-style:italic;font-weight:400;letter-spacing:0;text-transform:none}
+.p-serif{font-family:var(--font-sans);font-style:normal;font-weight:400;letter-spacing:0;text-transform:none}
 .p-ceja{margin:0;font-size:var(--p-t-ceja);font-weight:700;letter-spacing:var(--p-tracking-ceja);text-transform:uppercase;color:var(--p-azul-texto)}
 .p-oscuro .p-ceja{color:var(--p-azul)}
 .p-titular{margin:0;font-weight:800;letter-spacing:var(--p-tracking-titular);line-height:1.02;text-transform:uppercase}
@@ -96,7 +96,7 @@ h1 em,h2 em,h3 em,.pp em,.serif{font-family:var(--font-sans)!important;font-styl
 /* Cabecera y pie de herramientas */
 .p-cabecera{background:var(--p-negro);color:var(--p-blanco);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--p-3) var(--p-4);padding:var(--p-3) var(--p-5);min-height:60px}
 .p-cabecera .p-logo{height:24px;width:auto;display:block}
-.p-cabecera .p-herramienta{border-left:1px solid #44474C;padding-left:var(--p-3);font-size:var(--p-t-pequeno);color:var(--p-linea)}
+.p-cabecera .p-herramienta{border-left:1px solid #48484a;padding-left:var(--p-3);font-size:var(--p-t-pequeno);color:var(--p-linea)}
 .p-pie{background:var(--p-negro);color:var(--p-texto-2-oscuro);font-size:var(--p-t-etiqueta);padding:var(--p-6) var(--p-margen)}
 
 /* Botones */
@@ -140,12 +140,12 @@ h1 em,h2 em,h3 em,.pp em,.serif{font-family:var(--font-sans)!important;font-styl
 .p-avance .p-paso::before{content:"";display:block;height:6px;border-radius:var(--p-r-pildora);background:var(--p-linea)}
 .p-avance .p-paso.hecho{color:var(--p-negro)}.p-avance .p-paso.hecho::before{background:var(--p-ok)}
 .p-avance .p-paso.actual{color:var(--p-negro);font-weight:800}.p-avance .p-paso.actual::before{background:var(--p-azul)}
-.p-oscuro .p-avance .p-paso{color:var(--p-texto-2-oscuro)}.p-oscuro .p-avance .p-paso:not(.hecho):not(.actual)::before{background:#2A2C30}
+.p-oscuro .p-avance .p-paso{color:var(--p-texto-2-oscuro)}.p-oscuro .p-avance .p-paso:not(.hecho):not(.actual)::before{background:#2c2c2e}
 .p-oscuro .p-avance .p-paso.hecho,.p-oscuro .p-avance .p-paso.actual{color:var(--p-blanco)}
 
 /* Anillo de porcentaje (como Folio) */
 .p-anillo{--v:0;width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:17px;
-  background:radial-gradient(closest-side,var(--p-negro) 78%,transparent 79% 100%),conic-gradient(var(--p-ok) calc(var(--v)*1%),#2A2C30 0)}
+  background:radial-gradient(closest-side,var(--p-negro) 78%,transparent 79% 100%),conic-gradient(var(--p-ok) calc(var(--v)*1%),#2c2c2e 0)}
 
 /* ==========================================================================
    Herramientas · armazón común (v1.1 · 14/11/2026)
@@ -202,7 +202,7 @@ h1 em,h2 em,h3 em,.pp em,.serif{font-family:var(--font-sans)!important;font-styl
 .p-panel-cab{display:flex;align-items:center;gap:10px;margin:0 0 12px}
 .p-panel-cab h2{margin:0;font-size:var(--p-h-3);font-weight:700;flex:1;min-width:0}
 .p-vacio{padding:48px 24px;text-align:center;color:var(--p-texto-2)}
-.p-vacio h2{margin:0 0 6px;font-family:var(--p-serif);font-style:italic;font-weight:400;font-size:30px;color:var(--p-negro)}
+.p-vacio h2{margin:0 0 6px;font-family:var(--font-sans);font-style:normal;font-weight:400;font-size:30px;color:var(--p-negro)}
 .p-modal-fondo{position:fixed;inset:0;z-index:100;background:rgba(11,11,12,.45);display:flex;align-items:flex-start;justify-content:center;padding:6vh 16px;overflow:auto}
 .p-modal{width:100%;max-width:560px;background:var(--p-blanco);border-radius:20px;box-shadow:var(--p-sombra)}
 @media (max-width:860px){

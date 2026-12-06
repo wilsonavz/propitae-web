@@ -21,12 +21,6 @@
 <link rel="icon" type="image/png" sizes="32x32" href="https://biblioteca.clickia.io/v1/marca/iconos/icono-32.png">
 <link rel="apple-touch-icon" href="https://biblioteca.clickia.io/v1/marca/iconos/icono-180.png">
 <link rel="manifest" href="../site.webmanifest">
-<link rel="preload" href="../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../assets/fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="https://biblioteca.clickia.io/v1/biblioteca.css">
-<link rel="stylesheet" href="../assets/css/base.css?v=20261205">
-<link rel="stylesheet" href="../assets/css/extras.css">
-<link rel="stylesheet" href="../assets/css/captacion.css?v=20261205">
 <script src="../assets/js/site.js" defer></script>
 <style>
 .ay-foto{border-radius:999px 999px 28px 28px;overflow:clip;aspect-ratio:4/5;background:var(--p-azul-suave);max-width:420px;width:100%;margin:0 0 0 auto}
@@ -56,14 +50,14 @@
 .ay-lista li{counter-increment:paso;display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--p-linea)}
 .ay-lista li:first-child{border-top:0;padding-top:0}
 .ay-lista li:last-child{padding-bottom:0}
-.ay-lista li::before{content:counter(paso);font-family:var(--p-serif);font-style:normal;font-size:28px;line-height:1;color:var(--p-azul-texto)}
+.ay-lista li::before{content:counter(paso);font-family:var(--font-sans);font-style:normal;font-size:28px;line-height:1;color:var(--p-azul-texto)}
 .ay-nota{margin:20px 0 0;max-width:600px;font-size:17px;line-height:1.5;color:var(--tinta)}
 .ay-nota.peq{font-size:15px;color:var(--p-texto-2)}
 .ay-yo{display:grid;grid-template-columns:1fr;gap:28px;align-items:center}
 @media (min-width:860px){.ay-yo{grid-template-columns:200px minmax(0,1fr);gap:48px}}
 .ay-yo img{width:200px;height:200px;border-radius:50%;object-fit:cover;object-position:50% 10%;background:var(--p-azul-suave)}
 .ay-yo p{margin:0 0 14px;font-size:18px;line-height:1.55;max-width:820px;color:var(--tinta)}
-.ay-cita{margin:22px 0 0;padding-left:18px;border-left:3px solid var(--p-azul);font-family:var(--p-serif);font-style:normal;font-size:24px;line-height:1.3;color:var(--p-negro)}
+.ay-cita{margin:22px 0 0;padding-left:18px;border-left:3px solid var(--p-azul);font-family:var(--font-sans);font-style:normal;font-size:24px;line-height:1.3;color:var(--p-negro)}
 .ay-cita cite{display:block;margin-top:6px;font-family:var(--p-sans);font-style:normal;font-size:14px;color:var(--p-texto-2)}
 .ay-cierre p{max-width:520px;text-wrap:balance}
 .ay-qr{display:flex;align-items:center;gap:16px}
@@ -79,7 +73,7 @@
 .ay-gest-lista li{border-top:1px solid rgba(255,255,255,.2);padding:20px 0 24px}
 .ay-gest-lista h3{margin:0 0 8px;font-size:20px;font-weight:600;color:var(--p-blanco)}
 .ay-gest-lista p{margin:0;font-size:16px;line-height:1.5;color:var(--tinta-3)}
-.ay-gest-cta{display:grid;grid-template-columns:1fr;gap:28px;align-items:center;background:#1A1B1E;border-radius:var(--p-r-tarjeta);padding:clamp(24px,3vw,36px)}
+.ay-gest-cta{display:grid;grid-template-columns:1fr;gap:28px;align-items:center;background:#1c1c1e;border-radius:var(--p-r-tarjeta);padding:clamp(24px,3vw,36px)}
 @media (min-width:960px){.ay-gest-cta{grid-template-columns:minmax(0,1fr) auto;gap:48px}}
 .ay-gest-garantias{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;font-size:17px;line-height:1.45;color:#FFFFFF}
 .ay-gest-garantias li{display:flex;gap:12px}
@@ -94,14 +88,14 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://propitae.es/"},{"@type":"ListItem","position":2,"name":"Gestiones de vivienda","item":"https://propitae.es/gestiones/"}]}
 </script>
-<link rel="stylesheet" href="/assets/css/marco.css?v=20261206">
-<link rel="stylesheet" href="/assets/css/puente.css?v=20261206">
+<link rel="stylesheet" href="https://biblioteca.clickia.io/v1/biblioteca.css">
+<link rel="stylesheet" href="/assets/css/propitae.css?v=20261206b">
 </head>
 <body>
 <a class="sr-only" href="#contenido">Saltar al contenido</a>
 <header class="site-header b-barra">
 <div class="b-barra__dentro">
-<a class="b-nombre" href="/" aria-label="Propitae, inicio"><img src="https://biblioteca.clickia.io/v1/marca/propitae-tinta.svg" alt="Propitae" width="88" height="20"></a>
+<a class="b-nombre" href="/">Propitae</a>
 <nav class="site-nav" aria-label="Principal">
 <ul class="b-barra__menu">
 <li><a href="/vender/">Vender</a></li>
@@ -209,6 +203,7 @@
 </main>
 <footer class="site-footer b-pie">
 <div class="b-pie__dentro">
+<ol class="b-camino" aria-label="Estás en"><li><a class="b-puerta" href="https://wilson.clickia.io/" aria-label="Wilson Vásquez"><svg viewBox="16 4 32 56" aria-hidden="true"><path d="M16 60V20A16 16 0 0 1 34 4.13V60Z"/><path d="M40 6.14A16 16 0 0 1 48 20V60H40Z"/></svg></a></li><li><a href="/">Propitae</a></li><li><a href="/gestiones/" aria-current="page">Gestiones</a></li></ol>
 <p class="b-pie__nota">Wilson Vásquez y Alexandra Pilapanta son asesores colaboradores de Huspy. Las cifras de la red son de Huspy.</p>
 <nav class="b-pie__mapa" aria-label="Mapa del sitio">
 <div><h4>Vender</h4><ul><li><a href="/vender/">Cómo vendemos</a></li><li><a href="/gestiones/">Gestiones</a></li><li><a href="/dossier/">Dosieres</a></li></ul></div>
@@ -217,8 +212,7 @@
 <div><h4>Contacto</h4><ul><li><a href="tel:+34665288919">665 288 919</a></li><li><a href="mailto:hola@propitae.es">hola@propitae.es</a></li><li><a href="/cita/">Pedir una llamada</a></li></ul></div>
 </nav>
 <div class="b-pie__legal"><span>Copyright © 2026 Wilson Vásquez. Todos los derechos reservados.</span>
-<ul><li><a href="/aviso-legal/">Aviso legal</a></li><li><a href="/privacidad/">Privacidad</a></li><li><a href="/cookies/">Cookies</a></li></ul></div>
-<div class="b-pie__firma"><img src="https://biblioteca.clickia.io/v1/marca/wilson-vasquez-tinta.svg" alt="Wilson Vásquez" width="94" height="12"><a class="b-sello sello-clickia" href="https://clickia.io/conoce?ref=propitae.es">Diseñada por Clickia</a></div>
+<ul><li><a href="/aviso-legal/">Aviso legal</a></li><li><a href="/privacidad/">Privacidad</a></li><li><a href="/cookies/">Cookies</a></li><li><a href="https://clickia.io/conoce?ref=propitae.es">Diseñada por Clickia</a></li></ul></div>
 </div>
 </footer>
 <a class="wa-float" href="https://wa.me/34665288919?text=Hola%20Wilson%2C%20quiero%20que%20te%20encargues%20de%20mi%20caso.%0A%0ATema%20%28herencia%2C%20deuda%2C%20divorcio%2C%20alquiler%2C%20banco%20o%20seguro%2C%20papeles%29%3A%0AQu%C3%A9%20me%20pasa%3A%0AFechas%20o%20plazos%3A%0AQu%C3%A9%20documentos%20tengo%3A" target="_blank" rel="noopener noreferrer" aria-label="Escríbeme por WhatsApp">
