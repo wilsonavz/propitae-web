@@ -92,12 +92,13 @@ def cabeza(depth, titulo, desc, url, imagen='/assets/img/og-huspy.jpg', robots='
 <meta property="og:image" content="{WEB}{imagen}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#FFFFFF">
-<link rel="icon" type="image/png" sizes="32x32" href="{r}assets/img/favicon-32.png">
-<link rel="apple-touch-icon" href="{r}assets/img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://biblioteca.clickia.io/v1/marca/iconos/icono-32.png">
+<link rel="apple-touch-icon" href="https://biblioteca.clickia.io/v1/marca/iconos/icono-180.png">
 <link rel="manifest" href="{r}site.webmanifest">
 <link rel="alternate" type="text/plain" title="Resumen para asistentes de IA" href="/llms.txt">
 <link rel="preload" href="{r}assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>{preload_serif}
-<link rel="stylesheet" href="{r}assets/css/marca.css">
+<link rel="stylesheet" href="https://biblioteca.clickia.io/v1/biblioteca.css">
+<link rel="stylesheet" href="/assets/css/puente.css?v=20261206">
 <link rel="stylesheet" href="{r}assets/css/base.css?v=20261205">
 <link rel="stylesheet" href="{r}assets/css/extras.css">
 <script src="{r}assets/js/site.js" defer></script>{extra}
@@ -324,7 +325,7 @@ def catalogo():
 </section>
 <section class="wrap" style="padding-bottom:var(--p-seccion)">
 <div class="cta-bloque" style="margin-top:0"><strong>¿No encuentras lo que buscas?</strong><span>Con el Personal Shopper inmobiliario buscamos, visitamos y negociamos por ti. Y si vendes, valoramos tu casa gratis y sin compromiso.</span>
-<div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn-azul" href="../personal-shopper/">Busco casa</a><a class="btn btn-borde" style="border-color:#0B0B0C" href="../vender/">Quiero vender</a></div></div>
+<div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn-azul" href="../personal-shopper/">Busco casa</a><a class="btn btn-borde" style="border-color:var(--tinta)" href="../vender/">Quiero vender</a></div></div>
 </section>
 </main>
 '''
@@ -390,7 +391,7 @@ def articulo(a, todos):
 <header class="page-hero"><div class="wrap" style="max-width:960px">
 {migas_html(mig, d)}
 <p class="eyebrow">{E(a['categoria'])}</p>
-<h1 style="text-transform:none;font-size:clamp(36px,5vw,62px);line-height:1.04;font-weight:700">{a['titulo_html'] if a.get('titulo_html') else E(a['titulo'])}</h1>
+<h1 style="text-transform:none;font-size:clamp(36px,5vw,62px);line-height:1.04;font-weight:600">{a['titulo_html'] if a.get('titulo_html') else E(a['titulo'])}</h1>
 <p class="lead">{E(a['entradilla'])}</p>
 <p class="meta">Por <a href="{rel(d)}{au['url'].lstrip('/')}">{E(au['nombre'])}</a> · <time datetime="{a['fecha']}">{fecha_larga(a['fecha'])}</time>{f' · actualizado el <time datetime="{a["modificado"]}">{fecha_larga(a["modificado"])}</time>' if a['modificado'] != a['fecha'] else ''} · {a['minutos']} min de lectura</p>
 </div></header>

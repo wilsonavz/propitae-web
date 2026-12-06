@@ -1,44 +1,16 @@
 /* =========================================================
-   PROPITAE · marco común de la web (cabecera y pie)
-   Lo cargan TODAS las páginas, también la portada.
+   Propitae · marco común (cabecera y pie) con las piezas de la Biblioteca:
+   .b-barra y .b-pie. Aquí solo lo propio de esta web.
    El HTML sale de tools/cabecera.html y tools/pie.html (tools/marco.py los aplica).
    ========================================================= */
-
-/* ---- Cabecera ---- */
-.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:var(--p-negro);border-bottom:1px solid #E4E1DA;font-family:var(--p-sans);}
-.site-header .wrap{max-width:var(--p-ancho);margin:0 auto;padding:0 var(--p-margen);min-height:76px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;}
-.site-header .brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--p-negro);padding:6px 0;}
-.site-header .brand img{height:22px;width:auto;display:block;}
-.site-header .brand .by{border-left:1px solid var(--p-linea);padding-left:14px;color:#55585D;font-size:14px;font-weight:500;line-height:1.2;}
-.site-nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;font-size:15px;font-weight:500;}
-.site-nav a{color:var(--p-negro);text-decoration:none;padding:12px 0;}
-.site-nav a:hover,.site-nav a[aria-current="page"]{color:var(--p-azul-texto);}
-.site-nav a[aria-current="page"]{font-weight:600;}
-.site-nav a.cta{background:var(--p-negro);color:#FFFFFF;padding:11px 22px;border-radius:999px;font-weight:700;transition:transform .2s ease;}
-.site-nav a.cta:hover{color:#FFFFFF;transform:translateY(-1px);}
-@media (max-width:900px){.site-nav a:not(.cta){display:none;}}
-@media (max-width:440px){
-  .site-header .wrap{min-height:64px;gap:10px;}
-  .site-header .brand{gap:10px;}
-  .site-header .brand .by{font-size:12px;padding-left:10px;}
-  .site-nav a.cta{padding:10px 16px;font-size:14px;}
-}
-
-/* ---- Pie ---- */
-.site-footer{background:var(--p-crema);color:var(--p-negro);border-top:1px solid #E4E1DA;font-family:var(--p-sans);}
-.site-footer .wrap{max-width:var(--p-ancho);margin:0 auto;padding:48px var(--p-margen) 104px;display:flex;flex-direction:column;gap:28px;}
-.site-footer a{color:#44474C;text-decoration:none;}
-.site-footer a:hover{color:var(--p-azul-texto);}
-.pie-arriba{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;}
-.pie-marca img{height:30px;width:auto;display:block;}
-.pie-lema{margin:0;font-size:15px;color:#44474C;}
-.pie-contacto{margin:0 0 0 auto;display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px;font-weight:500;}
-.pie-contacto a{color:var(--p-negro);}
-.pie-abajo{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;border-top:1px solid #DDD8CF;padding-top:20px;font-size:14px;}
-.pie-menu,.pie-legal{display:flex;flex-wrap:wrap;align-items:center;gap:2px 22px;}
-.pie-menu a,.pie-legal a{padding:8px 0;}
-.pie-legal span{color:#6B6F75;}
-.site-footer .sello-clickia{margin:-8px 0 0;font-size:12.5px;}
-.site-footer .sello-clickia a{color:#8A8F94;}
-.site-footer .sello-clickia b{font-weight:600;}
-@media (max-width:700px){.pie-contacto{margin-left:0;}}
+.site-header.b-barra{font-family:var(--font-sans)}
+.site-header .b-barra__dentro{max-width:var(--p-ancho);padding:0 var(--p-margen)}
+.site-header .b-nombre img{height:15px;width:auto;display:block}
+.site-nav{display:flex;align-items:center;gap:28px}
+.site-nav a[aria-current="page"]{opacity:1}
+.site-nav a.cta{display:inline-flex;align-items:center;min-height:28px;padding:4px 11px;border-radius:var(--radio-pildora);background:var(--azul);color:var(--blanco);font-size:12px;line-height:16px;text-decoration:none}
+.site-nav a.cta:hover{background:var(--azul-hover)}
+@media (max-width:900px){.site-nav .b-barra__menu{display:none}}
+.site-footer.b-pie{font-family:var(--font-sans)}
+.site-footer .b-pie__dentro{max-width:var(--p-ancho);padding:24px var(--p-margen) 96px}
+.site-footer .b-pie__firma img{height:12px;width:auto;display:block;opacity:.6}

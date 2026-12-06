@@ -16,7 +16,8 @@ import re
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CABECERA = (RAIZ / 'tools' / 'cabecera.html').read_text(encoding='utf-8').strip()
 PIE = (RAIZ / 'tools' / 'pie.html').read_text(encoding='utf-8').strip()
-CSS = '/assets/css/marco.css?v=20261205'
+CSS = '/assets/css/marco.css?v=20261206'
+PUENTE = '/assets/css/puente.css?v=20261206'  # va el último: traduce los estilos antiguos a la Biblioteca
 
 # qué entrada del menú se marca en cada sección
 SECCIONES = {'vender': '/vender/', 'personal-shopper': '/personal-shopper/', 'financiacion': '/financiacion/',
@@ -45,8 +46,8 @@ def aplicar(p):
     if RE_PIE.search(s):
         s = RE_PIE.sub(lambda m: PIE, s, count=1)
     # estilos del marco, una sola vez, justo antes de </head>
-    s = re.sub(r'\s*<link rel="stylesheet" href="[^"]*marco\.css[^"]*">', '', s)
-    s = s.replace('</head>', f'<link rel="stylesheet" href="{CSS}">\n</head>', 1)
+    s = re.sub(r'\s*<link rel="stylesheet" href="[^"]*(?:marco|puente)\.css[^"]*">', '', s)
+    s = s.replace('</head>', f'<link rel="stylesheet" href="{CSS}">\n<link rel="stylesheet" href="{PUENTE}">\n</head>', 1)
     if s != o:
         p.write_text(s, encoding='utf-8')
         return True
