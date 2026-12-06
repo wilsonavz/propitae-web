@@ -1,50 +1,53 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <title>Chalet en venta en San Fernando de Henares · Parque Henares</title>
+<link rel="stylesheet" href="https://biblioteca.clickia.io/v1/biblioteca.css">
 <style>
-@font-face{font-family:Corm;src:url(cormorant-garamond-latin-500-normal.woff2);font-weight:500}
-@font-face{font-family:Corm;src:url(cormorant-garamond-latin-500-italic.woff2);font-weight:500;font-style:normal}
 @page{size:1440px 810px;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Inter,sans-serif;color:#1e2420;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.pg{width:1440px;height:810px;position:relative;overflow:hidden;page-break-after:always;background:#ebe4d8}
-.light{background:#f5f1ea}
-.dark{background:#1e2420;color:#f5f1ea}
-.lab{font-size:17px;letter-spacing:-.01em;font-weight:600;color:#a4532b}
-.dark .lab,.ondark .lab{color:#c79673}
-h1,h2{font-family:Corm;font-weight:500;line-height:1.1}
+body{font-family:var(--font-sans);color:var(--tinta);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{width:1440px;height:810px;position:relative;overflow:hidden;page-break-after:always;background:var(--fondo-2)}
+.light{background:var(--fondo-2)}
+.dark{background:var(--tinta);color:var(--fondo-2)}
+.lab{font-size:17px;letter-spacing:-.01em;font-weight:600;color:var(--tinta)}
+.dark .lab,.ondark .lab{color:var(--tinta-2)}
+h1,h2{font-family:var(--font-sans);font-weight:600;line-height:1.08;letter-spacing:-.03em}
 h2{font-size:52px;margin-top:14px}
 p{font-size:21px;line-height:1.55}
-.foot{position:absolute;left:96px;right:96px;bottom:44px;display:flex;justify-content:space-between;font-size:17px;color:#5d625e;letter-spacing:.02em}
-.dark .foot,.ondark .foot{color:#a9aca8}
+.foot{position:absolute;left:96px;right:96px;bottom:44px;display:flex;justify-content:space-between;font-size:17px;color:var(--tinta-2);letter-spacing:.02em}
+.dark .foot,.ondark .foot{color:var(--tinta-3)}
 .in{position:absolute;left:96px;right:96px;top:96px}
 img{display:block;object-fit:cover}
-.cap{font-size:17px;color:#3d423e;margin-top:12px}
+.cap{font-size:17px;color:var(--tinta);margin-top:12px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px}
 .two img{width:100%;height:420px;border-radius:4px}
 .three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;margin-top:44px}
 .three img{width:100%;height:400px;border-radius:4px}
 .cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;margin-top:36px}
-.card{background:#fdfcf9;border:1px solid #ddd5c8;border-radius:4px;padding:26px 28px 30px}
-.card:before{content:"";display:block;width:36px;height:3px;background:#a4532b;margin-bottom:18px}
+.card{background:var(--fondo);border:1px solid var(--fondo-2);border-radius:4px;padding:26px 28px 30px}
+.card:before{content:"";display:block;width:36px;height:3px;background:var(--tinta);margin-bottom:18px}
 .card b{display:block;font-size:24px;font-weight:600;margin-bottom:10px}
-.card span{font-size:19px;line-height:1.5;color:#3d423e}
+.card span{font-size:19px;line-height:1.5;color:var(--tinta)}
 .bleed{position:absolute;inset:0;width:100%;height:100%}
-.tag{position:absolute;left:56px;bottom:56px;background:#1e2420;color:#f5f1ea;padding:28px 40px 30px}
+.tag{position:absolute;left:56px;bottom:56px;background:var(--tinta);color:var(--fondo-2);padding:28px 40px 30px}
 .tag h2{font-size:44px;margin-top:8px}
-.num{position:absolute;right:56px;bottom:56px;background:#1e2420;color:#a9aca8;font-size:17px;padding:8px 14px}
+.num{position:absolute;right:56px;bottom:56px;background:var(--tinta);color:var(--tinta-3);font-size:17px;padding:8px 14px}
+
+/* Biblioteca: titulares y cifras en Inter 600, apretados */
+h1,h2,h3{font-weight:600!important;letter-spacing:-.03em}
+[class*="precio"],[class*="cifra"] b,[class*="num"]{font-weight:600}
 </style></head><body>
 
 <!-- 1 portada -->
 <section class="pg dark">
   <div style="position:absolute;left:0;top:0;width:600px;height:810px;padding:96px">
     <div class="lab">En venta · Parque Henares</div>
-    <h1 style="font-size:62px;margin-top:26px">Chalet adosado en San Fernando de Henares</h1>
-    <p style="font-family:Corm;font-style:normal;font-size:28px;margin-top:22px;line-height:1.35">Piscina, bodega y terraza: una casa para disfrutar en familia</p>
-    <p style="font-size:19px;margin-top:22px;color:#d6d8d4">Parque Henares · San Fernando de Henares, Madrid</p>
+    <h1 style="font-size:52px;line-height:1.05;margin-top:26px">Chalet adosado en San Fernando de Henares</h1>
+    <p style="font-family:var(--font-sans);font-style:normal;font-size:28px;margin-top:22px;line-height:1.35">Piscina, bodega y terraza: una casa para disfrutar en familia</p>
+    <p style="font-size:19px;margin-top:22px;color:var(--linea)">Parque Henares · San Fernando de Henares, Madrid</p>
     <div style="position:absolute;left:96px;right:56px;bottom:96px;border-top:1px solid #4a504c;padding-top:34px">
-      <div style="font-family:Corm;font-size:68px;line-height:1">699.900 €</div>
-      <p style="font-size:19px;margin-top:14px;color:#d6d8d4">323 m² · 4 habitaciones · 3 baños · parcela de 180 m²</p>
+      <div style="font-family:var(--font-sans);font-size:60px;line-height:1;font-weight:600;letter-spacing:-.03em">699.900 €</div>
+      <p style="font-size:19px;margin-top:14px;color:var(--linea)">323 m² · 4 habitaciones · 3 baños · parcela de 180 m²</p>
     </div>
   </div>
   <img src="img/f1.jpg" style="position:absolute;left:600px;top:0;width:840px;height:810px">
@@ -57,12 +60,12 @@ img{display:block;object-fit:cover}
     <h2>Espacio de sobra en cada planta</h2>
   </div>
   <div style="position:absolute;left:96px;top:390px;width:640px;display:grid;grid-template-columns:repeat(3,1fr);gap:0 28px">
-    <div style="border-top:1px solid #c9c1b4;padding:20px 0 34px"><div style="font-family:Corm;font-size:50px;line-height:1">323 m²</div><div style="font-size:17px;color:#5d625e;margin-top:6px">construidos</div></div>
-    <div style="border-top:1px solid #c9c1b4;padding:20px 0 34px"><div style="font-family:Corm;font-size:50px;line-height:1">180 m²</div><div style="font-size:17px;color:#5d625e;margin-top:6px">de parcela</div></div>
-    <div style="border-top:1px solid #c9c1b4;padding:20px 0 34px"><div style="font-family:Corm;font-size:50px;line-height:1">4</div><div style="font-size:17px;color:#5d625e;margin-top:6px">habitaciones</div></div>
-    <div style="border-top:1px solid #c9c1b4;padding:20px 0"><div style="font-family:Corm;font-size:50px;line-height:1">3</div><div style="font-size:17px;color:#5d625e;margin-top:6px">baños</div></div>
-    <div style="border-top:1px solid #c9c1b4;padding:20px 0"><div style="font-family:Corm;font-size:50px;line-height:1">4</div><div style="font-size:17px;color:#5d625e;margin-top:6px">plantas</div></div>
-    <div style="border-top:1px solid #c9c1b4;padding:20px 0"><div style="font-family:Corm;font-size:50px;line-height:1">Sur</div><div style="font-size:17px;color:#5d625e;margin-top:6px">orientación</div></div>
+    <div style="border-top:1px solid var(--linea);padding:20px 0 34px"><div style="font-family:var(--font-sans);font-size:50px;line-height:1">323 m²</div><div style="font-size:17px;color:var(--tinta-2);margin-top:6px">construidos</div></div>
+    <div style="border-top:1px solid var(--linea);padding:20px 0 34px"><div style="font-family:var(--font-sans);font-size:50px;line-height:1">180 m²</div><div style="font-size:17px;color:var(--tinta-2);margin-top:6px">de parcela</div></div>
+    <div style="border-top:1px solid var(--linea);padding:20px 0 34px"><div style="font-family:var(--font-sans);font-size:50px;line-height:1">4</div><div style="font-size:17px;color:var(--tinta-2);margin-top:6px">habitaciones</div></div>
+    <div style="border-top:1px solid var(--linea);padding:20px 0"><div style="font-family:var(--font-sans);font-size:50px;line-height:1">3</div><div style="font-size:17px;color:var(--tinta-2);margin-top:6px">baños</div></div>
+    <div style="border-top:1px solid var(--linea);padding:20px 0"><div style="font-family:var(--font-sans);font-size:50px;line-height:1">4</div><div style="font-size:17px;color:var(--tinta-2);margin-top:6px">plantas</div></div>
+    <div style="border-top:1px solid var(--linea);padding:20px 0"><div style="font-family:var(--font-sans);font-size:50px;line-height:1">Sur</div><div style="font-size:17px;color:var(--tinta-2);margin-top:6px">orientación</div></div>
   </div>
   <img src="img/f25.jpg" style="position:absolute;left:800px;top:96px;width:544px;height:560px;border-radius:4px">
   <div class="foot"><span>Chalet en venta en San Fernando de Henares · Ref. HWX023RF</span><span>02</span></div>
@@ -74,8 +77,8 @@ img{display:block;object-fit:cover}
   <div style="position:absolute;left:840px;right:96px;top:150px">
     <div class="lab">La propiedad</div>
     <h2>Un hogar para vivir y para compartir</h2>
-    <p style="margin-top:28px;color:#d6d8d4;font-size:20px">Cuatro plantas en las que cada espacio tiene su propio carácter: jardín y piscina para el buen tiempo, un salón amplio y luminoso, cuatro dormitorios y una bodega con barra para las reuniones con familia y amigos.</p>
-    <p style="margin-top:20px;color:#d6d8d4;font-size:20px">Junto al polideportivo municipal, a pocos minutos del centro y con comercios y servicios alrededor. Metro, autobús y Cercanías cerca, y la Avenida de América a unos 20 minutos.</p>
+    <p style="margin-top:28px;color:var(--linea);font-size:20px">Cuatro plantas en las que cada espacio tiene su propio carácter: jardín y piscina para el buen tiempo, un salón amplio y luminoso, cuatro dormitorios y una bodega con barra para las reuniones con familia y amigos.</p>
+    <p style="margin-top:20px;color:var(--linea);font-size:20px">Junto al polideportivo municipal, a pocos minutos del centro y con comercios y servicios alrededor. Metro, autobús y Cercanías cerca, y la Avenida de América a unos 20 minutos.</p>
   </div>
   <div class="foot" style="left:840px"><span>Ref. HWX023RF</span><span>03</span></div>
 </section>
@@ -100,7 +103,7 @@ img{display:block;object-fit:cover}
 <!-- 5 piscina -->
 <section class="pg">
   <img class="bleed" src="img/f1.jpg">
-  <div class="tag"><div class="lab" style="color:#c79673">Jardín y piscina</div><h2>Tu verano empieza en casa</h2></div>
+  <div class="tag"><div class="lab" style="color:var(--tinta-2)">Jardín y piscina</div><h2>Tu verano empieza en casa</h2></div>
   <div class="num">05</div>
 </section>
 
@@ -189,7 +192,7 @@ img{display:block;object-fit:cover}
   <div style="position:absolute;left:980px;right:96px;top:170px">
     <div class="lab">La bodega</div>
     <h2>Un rincón para celebrar en casa</h2>
-    <p style="margin-top:28px;color:#d6d8d4;font-size:20px">Barra de bar, botelleros y una pared de piedra natural con cortina de agua. Un espacio diferente para las reuniones familiares, las celebraciones y las noches con amigos.</p>
+    <p style="margin-top:28px;color:var(--linea);font-size:20px">Barra de bar, botelleros y una pared de piedra natural con cortina de agua. Un espacio diferente para las reuniones familiares, las celebraciones y las noches con amigos.</p>
   </div>
   <div class="foot" style="left:980px"><span>Ref. HWX023RF</span><span>12</span></div>
 </section>
@@ -221,24 +224,24 @@ img{display:block;object-fit:cover}
 </section>
 
 <!-- 15 potencial -->
-<section class="pg ondark" style="color:#f5f1ea">
+<section class="pg ondark" style="color:var(--fondo-2)">
   <img class="bleed" src="img/blur.jpg">
   <div class="bleed" style="background:rgba(20,24,21,.62)"></div>
   <div class="in">
     <div class="lab">El potencial</div>
     <h2>Imagina tu vida aquí</h2>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:70px">
-      <div style="background:rgba(30,36,32,.78);border:1px solid rgba(255,255,255,.12);padding:26px 28px"><div style="width:36px;height:3px;background:#c79673;margin-bottom:16px"></div><b style="font-size:23px">Para una familia</b><p style="font-size:18px;color:#d6d8d4;margin-top:8px">Cuatro dormitorios, tres baños y espacio de sobra en cuatro plantas.</p></div>
-      <div style="background:rgba(30,36,32,.78);border:1px solid rgba(255,255,255,.12);padding:26px 28px"><div style="width:36px;height:3px;background:#c79673;margin-bottom:16px"></div><b style="font-size:23px">Para recibir</b><p style="font-size:18px;color:#d6d8d4;margin-top:8px">Bodega con barra, porche y piscina: la casa de las reuniones.</p></div>
-      <div style="background:rgba(30,36,32,.78);border:1px solid rgba(255,255,255,.12);padding:26px 28px"><div style="width:36px;height:3px;background:#c79673;margin-bottom:16px"></div><b style="font-size:23px">Para trabajar desde casa</b><p style="font-size:18px;color:#d6d8d4;margin-top:8px">Rincones con luz natural donde montar tu despacho.</p></div>
-      <div style="background:rgba(30,36,32,.78);border:1px solid rgba(255,255,255,.12);padding:26px 28px"><div style="width:36px;height:3px;background:#c79673;margin-bottom:16px"></div><b style="font-size:23px">Para moverte fácil</b><p style="font-size:18px;color:#d6d8d4;margin-top:8px">Metro, autobús y Cercanías cerca; Avenida de América a unos 20 minutos.</p></div>
+      <div style="background:rgba(30,36,32,.78);border:1px solid rgba(255,255,255,.12);padding:26px 28px"><div style="width:36px;height:3px;background:var(--tinta-2);margin-bottom:16px"></div><b style="font-size:23px">Para una familia</b><p style="font-size:18px;color:var(--linea);margin-top:8px">Cuatro dormitorios, tres baños y espacio de sobra en cuatro plantas.</p></div>
+      <div style="background:rgba(30,36,32,.78);border:1px solid rgba(255,255,255,.12);padding:26px 28px"><div style="width:36px;height:3px;background:var(--tinta-2);margin-bottom:16px"></div><b style="font-size:23px">Para recibir</b><p style="font-size:18px;color:var(--linea);margin-top:8px">Bodega con barra, porche y piscina: la casa de las reuniones.</p></div>
+      <div style="background:rgba(30,36,32,.78);border:1px solid rgba(255,255,255,.12);padding:26px 28px"><div style="width:36px;height:3px;background:var(--tinta-2);margin-bottom:16px"></div><b style="font-size:23px">Para trabajar desde casa</b><p style="font-size:18px;color:var(--linea);margin-top:8px">Rincones con luz natural donde montar tu despacho.</p></div>
+      <div style="background:rgba(30,36,32,.78);border:1px solid rgba(255,255,255,.12);padding:26px 28px"><div style="width:36px;height:3px;background:var(--tinta-2);margin-bottom:16px"></div><b style="font-size:23px">Para moverte fácil</b><p style="font-size:18px;color:var(--linea);margin-top:8px">Metro, autobús y Cercanías cerca; Avenida de América a unos 20 minutos.</p></div>
     </div>
   </div>
   <div class="foot"><span>Chalet en venta en San Fernando de Henares · Ref. HWX023RF</span><span>15</span></div>
 </section>
 
 <!-- 16 ficha -->
-<section class="pg ondark" style="color:#f5f1ea">
+<section class="pg ondark" style="color:var(--fondo-2)">
   <img class="bleed" src="img/blur.jpg">
   <div class="bleed" style="background:rgba(20,24,21,.45)"></div>
   <div style="position:absolute;left:96px;top:96px;width:360px">
@@ -247,21 +250,21 @@ img{display:block;object-fit:cover}
   </div>
   <div style="position:absolute;left:96px;bottom:130px;width:400px">
     <div class="lab">Precio</div>
-    <div style="font-family:Corm;font-size:64px;line-height:1.1;margin-top:8px">699.900 €</div>
-    <p style="font-size:19px;color:#e4e5e2">323 m² · 4 habitaciones · 3 baños<br>Parcela de 180 m²</p>
+    <div style="font-family:var(--font-sans);font-size:64px;line-height:1.1;margin-top:8px">699.900 €</div>
+    <p style="font-size:19px;color:var(--linea)">323 m² · 4 habitaciones · 3 baños<br>Parcela de 180 m²</p>
   </div>
-  <div style="position:absolute;left:526px;right:96px;top:96px;bottom:130px;background:rgba(253,252,249,.95);border-radius:6px;padding:40px 40px;color:#1e2420;display:grid;grid-template-columns:1.35fr 1fr;gap:44px">
+  <div style="position:absolute;left:526px;right:96px;top:96px;bottom:130px;background:rgba(255,255,255,.95);border-radius:6px;padding:40px 40px;color:var(--tinta);display:grid;grid-template-columns:1.35fr 1fr;gap:44px">
     <div>
       <div class="lab" style="font-size:16px">Datos</div>
       <table style="width:100%;border-collapse:collapse;margin-top:14px;font-size:19px">
-        <tr><td style="padding:13px 0;border-bottom:1px solid #ddd5c8">Precio por m²</td><td style="text-align:right;font-weight:600;border-bottom:1px solid #ddd5c8">2.166 €/m²</td></tr>
-        <tr><td style="padding:13px 0;border-bottom:1px solid #ddd5c8">IBI</td><td style="text-align:right;font-weight:600;border-bottom:1px solid #ddd5c8">600 €/año</td></tr>
-        <tr><td style="padding:13px 0;border-bottom:1px solid #ddd5c8">Gastos de comunidad</td><td style="text-align:right;font-weight:600;border-bottom:1px solid #ddd5c8">Sin gastos</td></tr>
-        <tr><td style="padding:13px 0;border-bottom:1px solid #ddd5c8">Certificado energético</td><td style="text-align:right;font-weight:600;border-bottom:1px solid #ddd5c8">E</td></tr>
-        <tr><td style="padding:13px 0;border-bottom:1px solid #ddd5c8">Año de construcción</td><td style="text-align:right;font-weight:600;border-bottom:1px solid #ddd5c8">2000</td></tr>
-        <tr><td style="padding:13px 0;border-bottom:1px solid #ddd5c8">Estado</td><td style="text-align:right;font-weight:600;border-bottom:1px solid #ddd5c8">Buen estado</td></tr>
-        <tr><td style="padding:13px 0;border-bottom:1px solid #ddd5c8">Orientación</td><td style="text-align:right;font-weight:600;border-bottom:1px solid #ddd5c8">Sur</td></tr>
-        <tr><td style="padding:13px 0;border-bottom:1px solid #ddd5c8">Mobiliario</td><td style="text-align:right;font-weight:600;border-bottom:1px solid #ddd5c8">Sin amueblar</td></tr>
+        <tr><td style="padding:13px 0;border-bottom:1px solid var(--fondo-2)">Precio por m²</td><td style="text-align:right;font-weight:600;border-bottom:1px solid var(--fondo-2)">2.166 €/m²</td></tr>
+        <tr><td style="padding:13px 0;border-bottom:1px solid var(--fondo-2)">IBI</td><td style="text-align:right;font-weight:600;border-bottom:1px solid var(--fondo-2)">600 €/año</td></tr>
+        <tr><td style="padding:13px 0;border-bottom:1px solid var(--fondo-2)">Gastos de comunidad</td><td style="text-align:right;font-weight:600;border-bottom:1px solid var(--fondo-2)">Sin gastos</td></tr>
+        <tr><td style="padding:13px 0;border-bottom:1px solid var(--fondo-2)">Certificado energético</td><td style="text-align:right;font-weight:600;border-bottom:1px solid var(--fondo-2)">E</td></tr>
+        <tr><td style="padding:13px 0;border-bottom:1px solid var(--fondo-2)">Año de construcción</td><td style="text-align:right;font-weight:600;border-bottom:1px solid var(--fondo-2)">2000</td></tr>
+        <tr><td style="padding:13px 0;border-bottom:1px solid var(--fondo-2)">Estado</td><td style="text-align:right;font-weight:600;border-bottom:1px solid var(--fondo-2)">Buen estado</td></tr>
+        <tr><td style="padding:13px 0;border-bottom:1px solid var(--fondo-2)">Orientación</td><td style="text-align:right;font-weight:600;border-bottom:1px solid var(--fondo-2)">Sur</td></tr>
+        <tr><td style="padding:13px 0;border-bottom:1px solid var(--fondo-2)">Mobiliario</td><td style="text-align:right;font-weight:600;border-bottom:1px solid var(--fondo-2)">Sin amueblar</td></tr>
       </table>
     </div>
     <div>
@@ -277,13 +280,13 @@ img{display:block;object-fit:cover}
 <!-- 17 cierre -->
 <section class="pg" style="background:var(--tinta);color:#fff">
   <div style="position:absolute;left:96px;top:72px;width:640px">
-    <img src="img/logo.png" style="height:40px;width:auto;object-fit:contain">
-    <div style="font-size:17px;letter-spacing:-.01em;font-weight:600;color:#3d9be9;margin-top:30px">TU PRÓXIMA CASA</div>
-    <div style="font-family:Corm;font-size:72px;line-height:1.05;margin-top:12px">Ven a verla.<br><i style="color:#3d9be9">Te va a enamorar.</i></div>
+    <img src="https://biblioteca.clickia.io/v1/marca/propitae-tinta.svg" style="height:40px;width:auto;object-fit:contain">
+    <div style="font-size:17px;letter-spacing:-.01em;font-weight:600;color:var(--azul);margin-top:30px">TU PRÓXIMA CASA</div>
+    <div style="font-family:var(--font-sans);font-size:72px;line-height:1.05;margin-top:12px">Ven a verla.<br><i style="color:var(--azul)">Te va a enamorar.</i></div>
     <p style="margin-top:26px;font-size:21px">Te la enseñamos cuando mejor te venga.<br><b>¿Necesitas financiación?</b> Te ayudamos a conseguir tu hipoteca.</p>
     <div style="font-size:30px;font-weight:600;margin-top:44px">Wilson y Alexandra</div>
-    <div style="font-family:Corm;font-style:normal;font-size:19px;color:#b9bcc0;margin-top:6px">Tus asesores en Propitae, la inmobiliaria de personas para personas</div>
-    <p style="font-size:21px;margin-top:16px">665 288 919 · WhatsApp<br><span style="color:#3d9be9;text-decoration:underline">propitae.es</span> · hola@propitae.es</p>
+    <div style="font-family:var(--font-sans);font-style:normal;font-size:19px;color:var(--tinta-3);margin-top:6px">Tus asesores en Propitae, la inmobiliaria de personas para personas</div>
+    <p style="font-size:21px;margin-top:16px">665 288 919 · WhatsApp<br><span style="color:var(--azul);text-decoration:underline">propitae.es</span> · hola@propitae.es</p>
     <div style="font-size:16px;color:#8a8d91;margin-top:56px">Propitae, con el respaldo de Huspy · Ref. HWX023RF</div>
   </div>
   <img src="img/equipo.jpg" style="position:absolute;right:0;top:0;width:660px;height:810px">

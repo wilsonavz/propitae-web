@@ -3,7 +3,7 @@
 Dosier en PDF apaisado (1440 × 810 px), con el mismo diseño que los de Pioz y San Fernando de Henares.
 
 ## Cómo se hace uno nuevo
-1. Copia `ejemplo-san-fernando.html` a una carpeta de trabajo, con las fuentes `.woff2` de aquí al lado y una carpeta `img/` con las fotos (`f1.jpg`, `f3.jpg`…), `logo.png` y `equipo.jpg` (se sacan de la última página de cualquier dosier publicado con `pdfimages`).
+1. Copia `ejemplo-san-fernando.html` a una carpeta de trabajo, una carpeta `img/` con las fotos (`f1.jpg`, `f3.jpg`…), la marca sale de la Biblioteca (`https://biblioteca.clickia.io/v1/marca/propitae-tinta.svg`) y `equipo.jpg` (se sacan de la última página de cualquier dosier publicado con `pdfimages`).
 2. Cambia textos, cifras, fotos y la referencia. Solo lo que diga el anuncio o se vea en las fotos; nada de datos del propietario ni dirección exacta.
 3. Genera el PDF:
    `google-chrome --headless=new --no-sandbox --no-pdf-header-footer --print-to-pdf=salida.pdf --virtual-time-budget=5000 file://$PWD/dossier.html`
