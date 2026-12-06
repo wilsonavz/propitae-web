@@ -16,7 +16,7 @@ import re
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CABECERA = (RAIZ / 'tools' / 'cabecera.html').read_text(encoding='utf-8').strip()
 PIE = (RAIZ / 'tools' / 'pie.html').read_text(encoding='utf-8').strip()
-BIB = 'https://biblioteca.clickia.io/v1/biblioteca.css'
+BIB = 'https://biblioteca.clickia.io/v1/biblioteca.css?v=2'
 CSS = '/assets/css/propitae.css?v=20261206b'  # una sola hoja propia (tools/estilos.py)
 # hojas y letras del diseño anterior que ya no carga ninguna página
 RE_VIEJO = re.compile(r'\s*<link rel="(?:stylesheet|preload)" href="[^"]*(?:base|extras|captacion|marco|puente|fonts|propitae)\.css[^"]*">'

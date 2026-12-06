@@ -1,11 +1,11 @@
 /* ==========================================================================
    PROPITAE · marca.css (v2.0 · 06/12/2026) · ahora es la Biblioteca
    Lo cargan las herramientas (CRM, Folio, equipo, valorador e informes).
-   Todo sale de https://biblioteca.clickia.io/v1/biblioteca.css: letra Inter,
+   Todo sale de https://biblioteca.clickia.io/v1/biblioteca.css?v=2: letra Inter,
    un solo azul y los grises de Apple. Los nombres antiguos (--p-…) y las clases
    p-… se mantienen para no tocar el código de las herramientas.
    ========================================================================== */
-@import url("https://biblioteca.clickia.io/v1/biblioteca.css");
+@import url("https://biblioteca.clickia.io/v1/biblioteca.css?v=2");
 :root{
   --p-negro:var(--tinta); --p-grafito:var(--tinta);
   --p-azul:var(--azul); --p-azul-texto:var(--enlace); --p-azul-suave:var(--fondo-2);
