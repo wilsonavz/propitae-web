@@ -68,7 +68,7 @@ def migas_html(items, depth, claro=False):
 
 
 # ---------------------------------------------------------------- piezas comunes
-def cabeza(depth, titulo, desc, url, imagen='/assets/img/compartir.png', robots='index, follow, max-image-preview:large', datos=(), tipo='website', extra='', serif=True):
+def cabeza(depth, titulo, desc, url, imagen='/assets/img/compartir-propitae.png', robots='index, follow, max-image-preview:large', datos=(), tipo='website', extra='', serif=True):
     r = rel(depth)
     return f'''<!doctype html>
 <html lang="es">
@@ -364,7 +364,7 @@ def articulo(a, todos):
     rel_arts = [x for x in todos if x['slug'] != a['slug'] and x['categoria'] == a['categoria']][:2] or [x for x in todos if x['slug'] != a['slug']][:2]
     mig = [('Inicio', '/'), ('Blog', '/blog/'), (a['titulo_corto'] if a.get('titulo_corto') else a['titulo'], None)]
     post = {'@context': 'https://schema.org', '@type': 'Article', 'headline': a['titulo'], 'description': a['descripcion'],
-            'image': WEB + a.get('imagen', '/assets/img/compartir.png'), 'datePublished': a['fecha'], 'dateModified': a['modificado'],
+            'image': WEB + a.get('imagen', '/assets/img/compartir-propitae.png'), 'datePublished': a['fecha'], 'dateModified': a['modificado'],
             'inLanguage': 'es-ES', 'mainEntityOfPage': WEB + url, 'wordCount': a['palabras'], 'articleSection': a['categoria'],
             'keywords': ', '.join(a.get('claves', [])),
             'author': {'@id': WEB + au['url'] + '#persona', '@type': 'Person',
@@ -376,7 +376,7 @@ def articulo(a, todos):
     if a.get('faq'):
         datos.append({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
             {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': r}} for q, r in a['faq']]})
-    h = cabeza(d, f"{a.get('titulo_seo', a['titulo'])} | Propitae", a['descripcion'], url, a.get('imagen', '/assets/img/compartir.png'), datos=datos, tipo='article', serif='class="serif"' in a.get('titulo_html', ''),
+    h = cabeza(d, f"{a.get('titulo_seo', a['titulo'])} | Propitae", a['descripcion'], url, a.get('imagen', '/assets/img/compartir-propitae.png'), datos=datos, tipo='article', serif='class="serif"' in a.get('titulo_html', ''),
                extra=f'\n<meta property="article:published_time" content="{a["fecha"]}">\n<meta property="article:modified_time" content="{a["modificado"]}">\n<meta name="author" content="{E(au["nombre"])}">')
     h += cabecera(d, 'blog')
     h += f'''<main id="contenido">
