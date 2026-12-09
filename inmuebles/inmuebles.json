@@ -3,7 +3,7 @@
   "inmuebles": [
     {
       "slug": "local-en-venta-alcala-de-henares-el-val",
-      "indexar": false,
+      "indexar": true,
       "estado": "En venta",
       "exclusiva": false,
       "ref": "PT-ALC-01",
