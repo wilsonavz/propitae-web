@@ -160,6 +160,18 @@ def dimensiones(ruta):
         return imagen.size
 
 
+AREAS = {'Madrid': 'Madrid capital',
+         'San Sebastián de los Reyes': 'Zona norte', 'Tres Cantos': 'Zona norte', 'Alcobendas': 'Zona norte', 'Colmenar Viejo': 'Zona norte',
+         'Alcalá de Henares': 'Corredor del Henares', 'San Fernando de Henares': 'Corredor del Henares', 'Coslada': 'Corredor del Henares',
+         'Torrejón de Ardoz': 'Corredor del Henares', 'Meco': 'Corredor del Henares', 'Azuqueca de Henares': 'Corredor del Henares',
+         'Pioz': 'Guadalajara', 'Guadalajara': 'Guadalajara'}
+
+
+def area(municipio):
+    """Agrupa los municipios en zonas para el filtro del catálogo. El resto del oeste y la sierra van juntos."""
+    return AREAS.get(municipio, 'Oeste y sierra')
+
+
 def tarjeta_inmueble(i, depth, nivel=2, diferida=True):
     r = rel(depth)
     foto = i['fotos'][0]
@@ -167,7 +179,8 @@ def tarjeta_inmueble(i, depth, nivel=2, diferida=True):
     ancho, alto = dimensiones(ruta)
     carga = ' loading="lazy"' if diferida else ''
     etiqueta = 'Exclusiva' if i.get('exclusiva') and i['estado'] == 'En venta' else i['estado']
-    return f'''<a class="inm-card rv" href="{r}inmuebles/{i['slug']}/">
+    cat = f' data-cat="{slug(area(i["municipio"]))}"'
+    return f'''<a class="inm-card rv" href="{r}inmuebles/{i['slug']}/"{cat}>
 <div class="foto"><img src="{r}{ruta}" alt="{E(foto[1])}" width="{ancho}" height="{alto}"{carga}><span class="tag">{E(etiqueta)}</span></div>
 <div class="cuerpo"><span class="precio">{eur(i['precio'])}</span><h{nivel}>{E(i['titulo'])} {E(i.get('titulo_remate', ''))}</h{nivel}><span class="zona">{E(i['zona'])} · {E(i['municipio'])}</span>
 <ul class="pastillas">{''.join(f'<li>{E(x)}</li>' for x in pastillas(i))}</ul></div>
@@ -210,7 +223,8 @@ def ficha_inmueble(i, todos):
         botones.append(f'<button type="button" data-foto="{n}" aria-label="{E(nombre)}">'
                        f'<img src="{ruta}"{srcset} alt="{E(alt)}" width="{ancho}" height="{alto}"{carga}>{mas}</button>')
     gal = ''.join(botones)
-    otras = [o for o in todos if o['slug'] != i['slug'] and o['estado'] != 'Vendido']
+    otras = sorted((o for o in todos if o['slug'] != i['slug'] and o['estado'] != 'Vendido'),
+                   key=lambda o: (o['municipio'] != i['municipio'], abs(o['precio'] - i['precio'])))
     schema = {
         '@context': 'https://schema.org', '@type': 'RealEstateListing', '@id': WEB + url + '#anuncio', 'url': WEB + url,
         'name': i['titulo_seo'], 'description': i['descripcion_seo'], 'datePosted': i['fecha'], 'inLanguage': 'es-ES',
@@ -240,9 +254,9 @@ def ficha_inmueble(i, todos):
 <ul class="ficha-datos">
 <li>{svg('m2')}<b>{num(i['superficie'])} m²</b> construidos</li>
 {f"<li>{svg('parcela')}<b>{num(i['parcela'])} m²</b> de parcela</li>" if i.get('parcela') else ''}
-{f"<li>{svg('hab')}<b>{i['habitaciones']}</b> habitaciones</li>" if i.get('habitaciones') else ''}
+{f"<li>{svg('hab')}<b>{i['habitaciones']}</b> {'habitación' if i['habitaciones'] == 1 else 'habitaciones'}</li>" if i.get('habitaciones') else ''}
 {f"<li>{svg('bano')}<b>{i['banos']}</b> {'baño' if i['banos'] == 1 else 'baños'}</li>" if i.get('banos') else ''}
-{f"<li>{svg('ano')}Construida en <b>{i['ano']}</b></li>" if i.get('ano') else ''}
+{f"<li>{svg('ano')}Año <b>{i['ano']}</b></li>" if i.get('ano') else ''}
 </ul>
 <div class="ficha-cuerpo">
 <div>
@@ -290,7 +304,8 @@ def ficha_inmueble(i, todos):
 
 
 def catalogo():
-    datos = json.loads((RAIZ / 'inmuebles/inmuebles.json').read_text(encoding='utf-8'))['inmuebles']
+    import red  # inmuebles de compañeros de Huspy (inmuebles/red.json)
+    datos = json.loads((RAIZ / 'inmuebles/inmuebles.json').read_text(encoding='utf-8'))['inmuebles'] + red.fichas()
     visibles = [i for i in datos if i['estado'] != 'Vendido'] + [i for i in datos if i['estado'] == 'Vendido']
     for i in datos:
         ficha_inmueble(i, datos)
@@ -300,8 +315,15 @@ def catalogo():
     lista = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': 'Inmuebles en venta de Propitae',
              'itemListElement': [{'@type': 'ListItem', 'position': n + 1, 'url': f"{WEB}/inmuebles/{i['slug']}/", 'name': i['titulo_seo']}
                                  for n, i in enumerate(x for x in visibles if x.get('indexar'))]}
-    h = cabeza(d, 'Inmuebles en venta en el Corredor del Henares y Madrid | Propitae',
-               'Casas y pisos en venta que comercializa Propitae en el Corredor del Henares, Guadalajara y Madrid: fotos, ficha técnica, precio y visita con los asesores.',
+    zonas = {}
+    for i in visibles:
+        if i['estado'] != 'Vendido': zonas[area(i['municipio'])] = zonas.get(area(i['municipio']), 0) + 1
+    orden = sorted(zonas, key=lambda m: -zonas[m])
+    chips = ('<ul class="chips" aria-label="Zonas"><li><a href="#" data-filtro="" aria-current="true">Todos</a></li>'
+             + ''.join(f'<li><a href="#" data-filtro="{slug(m)}">{E(m)}</a></li>' for m in orden) + '</ul>') if len(orden) > 1 else ''
+    total = sum(zonas.values())
+    h = cabeza(d, 'Pisos y casas en venta en Madrid | Propitae',
+               f'{total} pisos, áticos y casas en venta en Madrid capital y la Comunidad de Madrid, con fotos, ficha técnica y precio. Te los enseñamos y te ayudamos con la hipoteca.',
                '/inmuebles/', robots='index, follow, max-image-preview:large' if indexar else 'noindex, follow', datos=[lista, migas(mig)])
     h += cabecera(d, 'inmuebles')
     h += f'''<main id="contenido">
@@ -310,11 +332,12 @@ def catalogo():
 {migas_html(mig, d)}
 <p class="eyebrow">Inmuebles</p>
 <h1>Casas en venta <span class="serif">con personas.</span></h1>
-<p class="lead">Viviendas que comercializamos en el Corredor del Henares y alrededores. Te las enseñamos nosotros y te acompañamos hasta la notaría.</p>
+<p class="lead">Pisos y casas en venta en Madrid y alrededores. Te los enseñamos nosotros y te acompañamos hasta la notaría.</p>
 </div>
 </section>
-<section class="wrap seccion">
-{f'<div class="inm-lista">{"".join(tarjeta_inmueble(i, d, diferida=n > 0) for n, i in enumerate(visibles))}</div>' if visibles else '<div class="inm-vacio">Estamos preparando las próximas viviendas. Si buscas algo concreto, escríbenos y lo buscamos por ti.</div>'}
+<section class="wrap seccion" style="display:flex;flex-direction:column;gap:32px">
+{chips}
+{f'<div class="inm-lista" data-lista>{"".join(tarjeta_inmueble(i, d, diferida=n > 2) for n, i in enumerate(visibles))}</div>' if visibles else '<div class="inm-vacio">Estamos preparando las próximas viviendas. Si buscas algo concreto, escríbenos y lo buscamos por ti.</div>'}
 </section>
 <section class="wrap" style="padding-bottom:var(--p-seccion)">
 <div class="cta-bloque" style="margin-top:0"><strong>¿No encuentras lo que buscas?</strong><span>Con el Personal Shopper inmobiliario buscamos, visitamos y negociamos por ti. Y si vendes, valoramos tu casa gratis y sin compromiso.</span>
@@ -322,7 +345,7 @@ def catalogo():
 </section>
 </main>
 '''
-    h += pie(d)
+    h += pie(d, ['assets/js/filtro.js'] if chips else [])
     escribir('inmuebles/index.html', h)
     return datos
 

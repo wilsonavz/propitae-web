@@ -1,0 +1,2544 @@
+{
+ "_ayuda": "Inmuebles de la red Huspy que comercializa Propitae. Se publican con la plantilla de tools/generar.py (vía tools/red.py). Nunca: propietario, número de portal, coordenadas, referencia de Huspy ni compañero. La calle solo si el anuncio ya la enseña. Para quitar uno vendido, se borra su bloque. Para añadir, se añade un bloque con una ref nueva.",
+ "inmuebles": [
+  {
+   "ref": "PT-MAD-01",
+   "slug": "duplex-2-dormitorios-en-venta-malasana-universidad-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Malasaña-Universidad",
+   "zona": "Malasaña-Universidad, Madrid capital Centro, Madrid capital",
+   "tipo": "DUPLEX",
+   "padre": "APARTMENT",
+   "precio": 750000,
+   "m2": 93,
+   "dorm": 2,
+   "banos": 2,
+   "ano": 2004,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "AIR_CONDITIONING",
+    "BUILT_IN_WARDROBES",
+    "CLASSIC_BUILDING",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN",
+    "TERRACE"
+   ],
+   "ori": [
+    "EAST",
+    "WEST"
+   ],
+   "ener": "E",
+   "ibi": 430,
+   "com": 98,
+   "alta": "2026-12-04",
+   "fotos": [
+    "01M90XSNQ09XGZ79FMT2K3EW7K",
+    "01M90XSNQ0JNRPCK84TCXVMM9J",
+    "01M90XSNQ0E939N58QER0CQEFW",
+    "01M90XSNQ03PPKVWN8KY7QKEF7",
+    "01M90XSNQ09A0ZZVH9PKTA5WPV",
+    "01M90XSNQ0FBD4FD77H5G4EZJB"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "NATURAL_GAS"
+   }
+  },
+  {
+   "ref": "PT-MAD-02",
+   "slug": "piso-1-dormitorio-en-venta-calle-de-silva-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle de Silva",
+   "barrio": "Malasaña-Universidad",
+   "zona": "Malasaña-Universidad, Madrid capital Centro, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 575000,
+   "m2": 60,
+   "dorm": 1,
+   "banos": 1,
+   "ano": 2005,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "AIR_CONDITIONING",
+    "BALCONY",
+    "BUILT_IN_WARDROBES",
+    "CLASSIC_BUILDING",
+    "DOORMAN",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN"
+   ],
+   "ori": [
+    "EAST"
+   ],
+   "ener": "E",
+   "ibi": 416,
+   "com": 89,
+   "alta": "2026-12-04",
+   "fotos": [
+    "01M90WH6CFC78SKK5NCZN8X991",
+    "01M90WH6CF265RTBDE8YEVR18R",
+    "01M90WH6CEA2RMNV0F8S4K4MN8",
+    "01M90WH6CEA48Y8A5HVNYE8Z0V",
+    "01M90WH6CEDAESNDAFS08QS8RV",
+    "01M90WH6CEVTF6SSPVK6EGJ9VT"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "NATURAL_GAS"
+   }
+  },
+  {
+   "ref": "PT-MAD-03",
+   "slug": "estudio-en-venta-calle-de-irun-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle de Irún",
+   "barrio": "Argüelles",
+   "zona": "Argüelles, Moncloa, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 490000,
+   "m2": 55,
+   "dorm": 0,
+   "banos": 1,
+   "ano": 2021,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "AIR_CONDITIONING",
+    "BUILT_IN_WARDROBES",
+    "CONCIERGE",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN",
+    "GARDEN",
+    "PUBLIC_POOL",
+    "STORAGE_ROOM",
+    "SHARED_GYM"
+   ],
+   "ori": [
+    "EAST"
+   ],
+   "ener": "B",
+   "alta": "2026-11-23",
+   "fotos": [
+    "01M8NZ4RTE4FEHBYSG4FVY92K0",
+    "01M8NZ4RTE10FW4AJ2Z5F9FKDK",
+    "01M8NZ4RTEGSJAT3PJ509BKXN6",
+    "01M8NZ4RTE8XEQ2HF2ZNHT45WG",
+    "01M8NZ4RTEVND4CXTQ3EJ6EVX5",
+    "01M8NZ4RTEX4M2TYEMH8SZEYC7"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "ELECTRIC"
+   },
+   "tags": [
+    "EXCLUSIVE"
+   ]
+  },
+  {
+   "ref": "PT-MAD-04",
+   "slug": "piso-3-dormitorios-en-venta-calle-de-atocha-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle de Atocha",
+   "barrio": "Lavapiés-Embajadores",
+   "zona": "Lavapiés-Embajadores, Madrid capital Centro, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 1750000,
+   "m2": 174,
+   "dorm": 3,
+   "banos": 4,
+   "ano": 1980,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "BALCONY",
+    "BUILT_IN_WARDROBES",
+    "DOORMAN",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN",
+    "PARKING_SPACE",
+    "TERRACE"
+   ],
+   "ori": [
+    "NORTH",
+    "EAST"
+   ],
+   "ener": "E",
+   "ibi": 1200,
+   "com": 356,
+   "alta": "2026-10-29",
+   "fotos": [
+    "01M64GDE0547WRK1S57T4E4DJ2",
+    "01M64GDE05AD142V8HPD1XWKN3",
+    "01M64GDE05JF57CEZXVQW8VXTS",
+    "01M64GDE056R8T0YQ263N1JF67",
+    "01M64GDE0543AAMJV83J0FSR03",
+    "01M64GDE05SY54XN39QY6JGECG"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "NATURAL_GAS"
+   }
+  },
+  {
+   "ref": "PT-MAD-05",
+   "slug": "piso-3-dormitorios-en-venta-calle-de-la-infanta-maria-teresa-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle de la Infanta María Teresa",
+   "barrio": "Bernabéu-Hispanoamérica",
+   "zona": "Bernabéu-Hispanoamérica, Chamartín, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 1240000,
+   "m2": 153,
+   "dorm": 3,
+   "banos": 3,
+   "ano": 1971,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "BUILT_IN_WARDROBES",
+    "DOORMAN",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN",
+    "STORAGE_ROOM",
+    "TERRACE"
+   ],
+   "ori": [
+    "SOUTH"
+   ],
+   "ener": "E",
+   "ibi": 1020,
+   "com": 135,
+   "alta": "2026-10-29",
+   "fotos": [
+    "01M64NVCFZEF4Q8WPN063MTGS8",
+    "01M64NVCFZXRCKM4GRTT6AGRYQ",
+    "01M64NVCFZXYWRF1EBFPTW2YSH",
+    "01M64NVCFZ4V20YRGC8SDNARQN",
+    "01M64NVCFZVBZGM39KSWZS0ABV",
+    "01M64NVCFZWCG7NHW79ZC32CXW"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "NATURAL_GAS"
+   }
+  },
+  {
+   "ref": "PT-ALC-02",
+   "slug": "piso-3-dormitorios-en-venta-calle-orquidea-alcala-de-henares",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle Orquídea",
+   "barrio": "Reyes Católicos",
+   "zona": "Reyes Católicos, Alcalá de Henares, Corredor del Henares",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 215900,
+   "m2": 73,
+   "dorm": 3,
+   "banos": 2,
+   "ano": 1975,
+   "cond": "GOOD_CONDITION",
+   "disp": "RENTED",
+   "vista": "EXTERIOR",
+   "amen": [
+    "AIR_CONDITIONING",
+    "CLASSIC_BUILDING",
+    "EQUIPPED_KITCHEN",
+    "PARKING_SPACE",
+    "STORAGE_ROOM"
+   ],
+   "ori": [
+    "SOUTH"
+   ],
+   "ener": "F",
+   "ibi": 245,
+   "com": 160,
+   "alta": "2026-10-22",
+   "fotos": [
+    "01M5JT5T80G12X5AJ3J9TVXECS",
+    "01M5JT5T80W88F8TNESX9QP42Y",
+    "01M5VW16F6Z1DEXSYDFFXPNSF2",
+    "01M5VW16F6RZCV87GAR7XHMRZE",
+    "01M5VW16F613HGWZXVZMDM267F",
+    "01M5VW16F6A9PQCSND0WMG1KF2"
+   ],
+   "cal": {
+    "heatingType": "CENTRALISED",
+    "heatingFuel": "HEAT_PUMP"
+   },
+   "tags": [
+    "EXCLUSIVE"
+   ]
+  },
+  {
+   "ref": "PT-MAD-06",
+   "slug": "piso-1-dormitorio-en-venta-calle-de-la-via-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle de la Vía",
+   "barrio": "Opañel",
+   "zona": "Opañel, Carabanchel, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 175000,
+   "m2": 50,
+   "dorm": 1,
+   "banos": 1,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "EQUIPPED_KITCHEN"
+   ],
+   "ori": [
+    "NORTH"
+   ],
+   "ener": "E",
+   "ibi": 100,
+   "com": 15,
+   "alta": "2026-10-20",
+   "fotos": [
+    "01M7A1EE6HBY2CFSVC188K3H08",
+    "01M7A1EE6HQH4MZZDV06JNFQEH",
+    "01M7A1EE6HWAHQ6G321FYHKETG",
+    "01M7A1EE6HDRSBT6YKQYZ5NEPV",
+    "01M7A1EE6HSWQVXPVP0FSFDZWA",
+    "01M7A1EE6H9761MS3BX3NBEZX6"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "HEAT_PUMP"
+   },
+   "tags": [
+    "EXCLUSIVE"
+   ]
+  },
+  {
+   "ref": "PT-SSR-01",
+   "slug": "loft-1-dormitorio-en-venta-avenida-de-tenerife-san-sebastian-de-los-reyes",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Avenida de Tenerife",
+   "barrio": "Praderón",
+   "zona": "Praderón, San Sebastián de los Reyes, Zona norte",
+   "tipo": "LOFT",
+   "padre": "APARTMENT",
+   "precio": 180000,
+   "m2": 40,
+   "dorm": 1,
+   "banos": 1,
+   "cond": "UNDER_REFORMATION",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "BUILT_IN_WARDROBES",
+    "CONCIERGE",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN",
+    "PARKING_SPACE"
+   ],
+   "ori": [
+    "SOUTH"
+   ],
+   "ener": "B",
+   "com": 100,
+   "alta": "2026-10-16",
+   "fotos": [
+    "01M52QKTH4HPWBQMG1VJB629W0",
+    "01M52QKTH4QPNWTJED8MMESX00",
+    "01M52QKTH4CWTX580840T7EW53",
+    "01M52QKTH493SRN4Q5W0JS3AJ4",
+    "01M52QKTH4G0J7E59GJ563041F",
+    "01M52QKTH4BASKYAX2VPB903Z5"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "HEAT_PUMP"
+   }
+  },
+  {
+   "ref": "PT-SSR-02",
+   "slug": "loft-1-dormitorio-en-venta-avenida-de-tenerife-san-sebastian-de-los-reyes-40m2",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Avenida de Tenerife",
+   "barrio": "Praderón",
+   "zona": "Praderón, San Sebastián de los Reyes, Zona norte",
+   "tipo": "LOFT",
+   "padre": "APARTMENT",
+   "precio": 200000,
+   "m2": 40,
+   "dorm": 1,
+   "banos": 1,
+   "cond": "UNDER_REFORMATION",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "BUILT_IN_WARDROBES",
+    "CONCIERGE",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN",
+    "AIR_CONDITIONING",
+    "PARKING_SPACE"
+   ],
+   "ori": [
+    "SOUTH",
+    "NORTH"
+   ],
+   "ener": "B",
+   "com": 100,
+   "alta": "2026-10-16",
+   "fotos": [
+    "01M52SJZNEBPPBFEFZGAN06V5A",
+    "01M52SJZNE5TDK3P2XQWTZXV65",
+    "01M52SJZNEBKMDZ7BJ2YQ3YZ8Y",
+    "01M52SJZNEM3QCQEKFPHS0VVWA",
+    "01M52SJZNESG5W2ZP7DQEZYKF2",
+    "01M52SJZNE8SFBS0TCPYNMNGER"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "HEAT_PUMP"
+   }
+  },
+  {
+   "ref": "PT-SSR-03",
+   "slug": "loft-1-dormitorio-en-venta-avenida-de-tenerife-san-sebastian-de-los-reyes-pt-ssr-03",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Avenida de Tenerife",
+   "barrio": "Praderón",
+   "zona": "Praderón, San Sebastián de los Reyes, Zona norte",
+   "tipo": "LOFT",
+   "padre": "APARTMENT",
+   "precio": 190000,
+   "m2": 40,
+   "dorm": 1,
+   "banos": 1,
+   "cond": "UNDER_REFORMATION",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "BUILT_IN_WARDROBES",
+    "CONCIERGE",
+    "EQUIPPED_KITCHEN",
+    "PARKING_SPACE"
+   ],
+   "ori": [
+    "SOUTH"
+   ],
+   "ener": "A",
+   "com": 100,
+   "alta": "2026-10-16",
+   "fotos": [
+    "01M52RKYQH81RY181W63WFKRQ9",
+    "01M52RKYQHE3PC53Z1QY8DEPAB",
+    "01M52RKYQH1GJBSDSE845J5Q6E",
+    "01M52RKYQH5F6XNY6P9YPV0CKK",
+    "01M52RKYQHGS224BC1TDCJZKZB",
+    "01M52RKYQH261YD7GCQVCCCKJA"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "HEAT_PUMP"
+   }
+  },
+  {
+   "ref": "PT-SSR-04",
+   "slug": "loft-1-dormitorio-en-venta-avenida-de-tenerife-san-sebastian-de-los-reyes-pt-ssr-04",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Avenida de Tenerife",
+   "barrio": "Praderón",
+   "zona": "Praderón, San Sebastián de los Reyes, Zona norte",
+   "tipo": "LOFT",
+   "padre": "APARTMENT",
+   "precio": 195000,
+   "m2": 40,
+   "dorm": 1,
+   "banos": 1,
+   "cond": "UNDER_REFORMATION",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "BUILT_IN_WARDROBES",
+    "CONCIERGE",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN",
+    "AIR_CONDITIONING",
+    "PARKING_SPACE"
+   ],
+   "ori": [
+    "SOUTH"
+   ],
+   "ener": "B",
+   "com": 100,
+   "alta": "2026-10-16",
+   "fotos": [
+    "01M52S19NJ8AF1S2C8JGAM9ZWK",
+    "01M52S19NJDYWBNNA93XEXR7YW",
+    "01M52S19NJVZ3NPKWSWRSE0488",
+    "01M52S19NJQ89CNBJMCWW8PAN7",
+    "01M52S19NJX97PE39KC9M4CA7Z",
+    "01M52S19NJ41T62T92G0C7B0YC"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "HEAT_PUMP"
+   }
+  },
+  {
+   "ref": "PT-MAD-07",
+   "slug": "piso-4-dormitorios-en-venta-plaza-de-san-juan-de-la-cruz-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Plaza de San Juan de la Cruz",
+   "barrio": "Nuevos Ministerios-Ríos Rosas",
+   "zona": "Nuevos Ministerios-Ríos Rosas, Chamberí, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 2299000,
+   "m2": 230,
+   "dorm": 4,
+   "banos": 3,
+   "ano": 1963,
+   "cond": "REQUIRES_REFORMATION",
+   "disp": "OWNER_OCCUPIED",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ELEVATOR",
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "CONCIERGE",
+    "DOORMAN"
+   ],
+   "ori": [
+    "NORTH"
+   ],
+   "ibi": 1792,
+   "com": 300,
+   "alta": "2026-09-29",
+   "fotos": [
+    "01M45FRSECEPG6GPP9HVB9VAVV",
+    "01M45FRSEC33YS7C1VSM2JAQMX",
+    "01M45FRSECHKRZWR1M5T7HFB1B",
+    "01M45FRSECK3MF8MRQDKBD2FAC",
+    "01M45FRSECENJHWSNQVPXDVGCF",
+    "01M45FRSEC5XWS1WFZMZKHVRW8"
+   ],
+   "cal": {
+    "heatingType": "CENTRALISED",
+    "heatingFuel": "HEAT_PUMP"
+   }
+  },
+  {
+   "ref": "PT-MAD-08",
+   "slug": "piso-2-dormitorios-en-venta-calle-de-fermin-caballero-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle de Fermín Caballero",
+   "barrio": "Peñagrande",
+   "zona": "Peñagrande, Fuencarral, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 500000,
+   "m2": 84,
+   "dorm": 2,
+   "banos": 1,
+   "ano": 1986,
+   "cond": "REQUIRES_REFORMATION",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "TERRACE",
+    "BALCONY",
+    "CONCIERGE",
+    "DOORMAN",
+    "ELEVATOR"
+   ],
+   "ori": [
+    "EAST"
+   ],
+   "ibi": 300,
+   "com": 80,
+   "alta": "2026-09-16",
+   "fotos": [
+    "01M36SJJ2N56A4PQWCJX7SA22E",
+    "01M344B57F2J6QYP2XCN54WD8X",
+    "01M36SJJ2NXRX07QVS2F9EXTAA",
+    "01M344B5773E03VT5JDRBJ7CKR",
+    "01M36SJJ2NBV277QREB9M5S6TR",
+    "01M344B57G6H2NK09EN4G0PVZ8"
+   ]
+  },
+  {
+   "ref": "PT-MAD-09",
+   "slug": "piso-2-dormitorios-en-venta-calle-de-maria-de-molina-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle de María de Molina",
+   "barrio": "Lista",
+   "zona": "Lista, Barrio de Salamanca, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 679000,
+   "m2": 74,
+   "dorm": 2,
+   "banos": 1,
+   "ano": 1966,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "INTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "BUILT_IN_WARDROBES",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN"
+   ],
+   "ori": [
+    "NORTH"
+   ],
+   "ibi": 600,
+   "com": 100,
+   "alta": "2026-09-14",
+   "fotos": [
+    "01M4XS58E1Z9W8FXSZEXMBMCS3",
+    "01M2GGN72JXRH6ERDWEH1PHDT1",
+    "01M2GGN72K3EBB8PZ02RRV2Z5R",
+    "01M2GGN72K3H49TC55K1XAQQJG",
+    "01M2GGN72KFD7EF8TYNM9RTE1Q",
+    "01M2GGN72K19FN1AW1NX7D41F3"
+   ],
+   "cal": {
+    "heatingType": "CENTRALISED",
+    "heatingFuel": "NATURAL_GAS"
+   }
+  },
+  {
+   "ref": "PT-MAD-10",
+   "slug": "piso-2-dormitorios-en-venta-calle-del-duque-de-sesto-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle del Duque de Sesto",
+   "barrio": "Goya",
+   "zona": "Goya, Barrio de Salamanca, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 1450000,
+   "m2": 87,
+   "dorm": 2,
+   "banos": 3,
+   "ano": 1915,
+   "cond": "UNDER_REFORMATION",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "AIR_CONDITIONING",
+    "BALCONY",
+    "BUILT_IN_WARDROBES",
+    "CLASSIC_BUILDING",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN"
+   ],
+   "ori": [
+    "SOUTH"
+   ],
+   "ibi": 590,
+   "com": 170,
+   "alta": "2026-09-14",
+   "fotos": [
+    "01M2G7SKJHBHJJB6CE9SHWS0KQ",
+    "01M2G7SKJHKS1JQ9PRVQY9BSCC",
+    "01M2G7SKJH6KJ7NJ52DGNTQTWT",
+    "01M2G7SKJHFJ7HBBF53ZZM1AW0",
+    "01M2G7SKJH512YGZQNGAWRAA0N"
+   ]
+  },
+  {
+   "ref": "PT-MAD-11",
+   "slug": "piso-4-dormitorios-en-venta-calle-de-serrano-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle de Serrano",
+   "barrio": "Castellana",
+   "zona": "Castellana, Barrio de Salamanca, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 4600000,
+   "m2": 311,
+   "dorm": 4,
+   "banos": 5,
+   "ano": 2017,
+   "cond": "GOOD_CONDITION",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "BUILT_IN_WARDROBES",
+    "CLASSIC_BUILDING",
+    "CONCIERGE",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN",
+    "GARDEN",
+    "SHARED_GYM",
+    "STORAGE_ROOM",
+    "PARKING_SPACE"
+   ],
+   "ori": [
+    "EAST"
+   ],
+   "ibi": 3800,
+   "com": 870,
+   "alta": "2026-09-14",
+   "fotos": [
+    "01M2N4CH4W31GYY0DYG15W66YK",
+    "01M2N4CH4WVX4FZ7RK026GPEPH",
+    "01M2N4CH4W3CQ7CAATF6SCDFT9",
+    "01M2N4CH4WFRW7AK1H0ZMT23G7",
+    "01M2N4CH4WQ508SEFXXND0CCBV",
+    "01M2N4CH4WXE8J6WGH0XT9WK8D"
+   ],
+   "cal": {
+    "heatingType": "CENTRALISED",
+    "heatingFuel": "HEAT_PUMP"
+   },
+   "tags": [
+    "EXCLUSIVE"
+   ]
+  },
+  {
+   "ref": "PT-MAD-12",
+   "slug": "piso-1-dormitorio-en-venta-calle-del-espiritu-santo-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle del Espíritu Santo",
+   "barrio": "Malasaña-Universidad",
+   "zona": "Malasaña-Universidad, Madrid capital Centro, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 685000,
+   "m2": 69,
+   "dorm": 1,
+   "banos": 1,
+   "ano": 1915,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "BALCONY",
+    "BUILT_IN_WARDROBES",
+    "CLASSIC_BUILDING",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN",
+    "STORAGE_ROOM"
+   ],
+   "ori": [
+    "NORTH"
+   ],
+   "ener": "F",
+   "ibi": 450,
+   "com": 100,
+   "alta": "2026-09-08",
+   "fotos": [
+    "01M3BQX2DAGSW0S7CF5M2QKZT9",
+    "01M3BQX2DA2CDVENQGMCV5KE5M",
+    "01M3BQX2DA2A34QGMNC1N8V870",
+    "01M3BQX2DAKSKKG54ZWFM5DAZP",
+    "01M3BQX2DA9AJ5NDCM9W4D8NZ5",
+    "01M3BQX2DAV66V99V2ZJY3ZY58"
+   ],
+   "cal": {
+    "heatingType": "CENTRALISED",
+    "heatingFuel": "ELECTRIC"
+   }
+  },
+  {
+   "ref": "PT-MAD-13",
+   "slug": "piso-2-dormitorios-en-venta-calle-via-carpetana-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle Vía Carpetana",
+   "barrio": "Aluche",
+   "zona": "Aluche, Latina, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 245000,
+   "m2": 65,
+   "dorm": 2,
+   "banos": 1,
+   "ano": 1969,
+   "cond": "GOOD_CONDITION",
+   "disp": "OWNER_OCCUPIED",
+   "vista": "EXTERIOR",
+   "amen": [
+    "AIR_CONDITIONING",
+    "BALCONY",
+    "EQUIPPED_KITCHEN",
+    "PET_FRIENDLY"
+   ],
+   "ori": [
+    "EAST"
+   ],
+   "ener": "E",
+   "ibi": 238,
+   "com": 29,
+   "alta": "2026-08-19",
+   "fotos": [
+    "01M5MHN649Y5TCK0612Z48HD6C",
+    "01M5MHN64DM4PS3ZJPG2ZJJ4TR",
+    "01M5MHN64D364XTNXFC6XW7SCE",
+    "01M5MHN63S1F25C77VVCN7ZM8P",
+    "01M5MHN64DN6AEPH4ZNEB5V5SK",
+    "01M5MHN6499Y3QDS165RJXWMYS"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "HEAT_PUMP"
+   },
+   "tags": [
+    "EXCLUSIVE"
+   ]
+  },
+  {
+   "ref": "PT-SLE-01",
+   "slug": "casa-7-dormitorios-en-venta-zaburdon-monte-escorial-san-lorenzo-de-el-escorial",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Zaburdón - Monte Escorial",
+   "zona": "Zaburdón - Monte Escorial, San Lorenzo de El Escorial, Zona noroeste",
+   "tipo": "HOUSE",
+   "padre": "HOUSE",
+   "precio": 1410000,
+   "m2": 416,
+   "dorm": 7,
+   "banos": 5,
+   "cond": "GOOD_CONDITION",
+   "disp": "OWNER_OCCUPIED",
+   "amen": [
+    "PRIVATE_GARDEN",
+    "PRIVATE_POOL",
+    "BUILT_IN_WARDROBES",
+    "EQUIPPED_KITCHEN"
+   ],
+   "ori": [
+    "SOUTH",
+    "EAST"
+   ],
+   "ener": "B",
+   "ibi": 1350,
+   "alta": "2026-08-06",
+   "fotos": [
+    "01M09VX9XW6EAN8GQAMA4BG1QY",
+    "01M09VX9XX27M4QQPRHAKSBHA6",
+    "01M43FQXWTKQNNFFXRFJFNC5RX",
+    "01M43FQXWT2EVAC6GVWG5JGDRW",
+    "01M43FQXWTP505TB29XHRP4M5V",
+    "01M43FV9PP0VK4YMWXEFW96HC1"
+   ],
+   "tags": [
+    "EXCLUSIVE"
+   ]
+  },
+  {
+   "ref": "PT-ESC-01",
+   "slug": "casa-6-dormitorios-en-venta-pinosol-el-alcor-peralejo-el-escorial",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Pinosol - El Alcor - Peralejo",
+   "zona": "Pinosol - El Alcor - Peralejo, El Escorial, Zona noroeste",
+   "tipo": "HOUSE",
+   "padre": "HOUSE",
+   "precio": 950000,
+   "m2": 498,
+   "dorm": 6,
+   "banos": 3,
+   "ano": 1982,
+   "cond": "GOOD_CONDITION",
+   "disp": "OWNER_OCCUPIED",
+   "amen": [
+    "BUILT_IN_WARDROBES",
+    "EQUIPPED_KITCHEN",
+    "PRIVATE_GARDEN"
+   ],
+   "ori": [
+    "SOUTH",
+    "EAST"
+   ],
+   "ener": "D",
+   "ibi": 600,
+   "alta": "2026-08-06",
+   "fotos": [
+    "01KZB8HQRSAVR90VF3K46M6DA5",
+    "01KZB8HQRR0G4S7DJER367AVCR",
+    "01KZB8HQRR2B0J6SSV3W5EDPJ9",
+    "01KZB8HQRS0CDH1JKPHMRGX91V",
+    "01KZB8HQRSPPJGW9V9T31TE3RP",
+    "01KZB8HQRSFH5YBF5JN0499BF7"
+   ],
+   "cal": {
+    "heatingType": "CENTRALISED",
+    "heatingFuel": "NATURAL_GAS"
+   }
+  },
+  {
+   "ref": "PT-MAD-14",
+   "slug": "piso-3-dormitorios-en-venta-nuevos-ministerios-rios-rosas-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Nuevos Ministerios-Ríos Rosas",
+   "zona": "Nuevos Ministerios-Ríos Rosas, Chamberí, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 1490000,
+   "m2": 158,
+   "dorm": 3,
+   "banos": 3,
+   "ano": 1942,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "INTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "BUILT_IN_WARDROBES",
+    "CLASSIC_BUILDING",
+    "DOORMAN",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN",
+    "STORAGE_ROOM"
+   ],
+   "ori": [
+    "WEST",
+    "SOUTH",
+    "EAST",
+    "NORTH"
+   ],
+   "ibi": 900,
+   "com": 179,
+   "alta": "2026-07-20",
+   "fotos": [
+    "01KY4BS5TFV9WESEG65G4G327C",
+    "01KY4BS5TFGW86SPM6BSV54M1B",
+    "01KY4BS5TFPFKB6ES0PWNCKESX",
+    "01KY4BS5TF7Z3R8FJ6C7ZE00CZ",
+    "01KY4BS5TFS4CSBMZ3XHFTMSY0",
+    "01KY4BS5TFKN8H1GWZ8V2RSRMM"
+   ],
+   "cal": {
+    "heatingType": "CENTRALISED",
+    "heatingFuel": "HEAT_PUMP"
+   },
+   "tags": [
+    "EXCLUSIVE"
+   ]
+  },
+  {
+   "ref": "PT-LRZ-01",
+   "slug": "casa-4-dormitorios-en-venta-marazuela-el-torreon-las-rozas-de-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Marazuela- El Torreón",
+   "zona": "Marazuela- El Torreón, Marazuela- El Torreón, Las Rozas de Madrid",
+   "tipo": "HOUSE",
+   "padre": "HOUSE",
+   "precio": 1320000,
+   "m2": 322,
+   "dorm": 4,
+   "banos": 5,
+   "cond": "GOOD_CONDITION",
+   "disp": "VACANT",
+   "amen": [
+    "PRIVATE_POOL",
+    "PRIVATE_GARDEN",
+    "DOORMAN",
+    "AIR_CONDITIONING",
+    "CONCIERGE",
+    "BUILT_IN_WARDROBES"
+   ],
+   "ori": [
+    "SOUTH",
+    "EAST",
+    "NORTH",
+    "WEST"
+   ],
+   "ener": "C",
+   "ibi": 1344,
+   "alta": "2026-07-14",
+   "fotos": [
+    "01KY4HEFT9EQ0K628SAZER1P96",
+    "01KY4HEFT97GJE32QN7SDQ9AH2",
+    "01KY4HEFT93BGWSPRNZ4SSA2Z5",
+    "01KY4HEFT999W115JKD3A9XSNW",
+    "01KY4HEFT9CHWY2Z28VTMZG4ZE",
+    "01KY4HEFT94VAQSPPT5ZDZ18RX"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "NATURAL_GAS"
+   },
+   "tags": [
+    "EXCLUSIVE"
+   ]
+  },
+  {
+   "ref": "PT-MAD-15",
+   "slug": "piso-1-dormitorio-en-venta-rosas-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Rosas",
+   "zona": "Rosas, San Blas, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 309000,
+   "m2": 55,
+   "dorm": 1,
+   "banos": 1,
+   "ano": 2007,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "DOORMAN"
+   ],
+   "ori": [
+    "SOUTH"
+   ],
+   "alta": "2026-07-14",
+   "fotos": [
+    "01KXGEWFQAJY3RVSWES85AJP7M",
+    "01KXGEWFQA52Q4T43K4BX0YY0N",
+    "01KXGEWFQAV8W84VSJ5S16QJ54",
+    "01KXGEWFQA348FNXWWN7DDAHTZ",
+    "01KXGEWFQA4848NJG9FV4DZVX4",
+    "01KXGEWFQATVAF2YNJC7410NDP"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "ELECTRIC"
+   }
+  },
+  {
+   "ref": "PT-MAD-16",
+   "slug": "piso-1-dormitorio-en-venta-rosas-madrid-57m2",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Rosas",
+   "zona": "Rosas, San Blas, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 309000,
+   "m2": 57,
+   "dorm": 1,
+   "banos": 1,
+   "ano": 2007,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "DOORMAN"
+   ],
+   "ori": [
+    "SOUTH"
+   ],
+   "alta": "2026-07-14",
+   "fotos": [
+    "01KXGE08CSBW9386001DXM7087",
+    "01KXGE08CSPDVCP48CQEYREKWE",
+    "01KXGE08CS5RBCJTC06J53NX4E",
+    "01KXGE08CSY17R11QW065MZ804",
+    "01KXGE08CS56V0BPPDQDE8M622",
+    "01KXGE08CSBRMAD3W1XR4X10DR"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "HEAT_PUMP"
+   }
+  },
+  {
+   "ref": "PT-MAD-17",
+   "slug": "piso-1-dormitorio-en-venta-rosas-madrid-59m2",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Rosas",
+   "zona": "Rosas, San Blas, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 309000,
+   "m2": 59,
+   "dorm": 1,
+   "banos": 1,
+   "ano": 2007,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "DOORMAN",
+    "EQUIPPED_KITCHEN"
+   ],
+   "ori": [
+    "WEST"
+   ],
+   "alta": "2026-07-14",
+   "fotos": [
+    "01KXGE25XR475B08FM3P2Z8PYG",
+    "01KXGE25XRQKG0JHW99V04CW3Z",
+    "01KXGE25XR2ERV7PEF3FNPW69B",
+    "01KXGE25XRJ46K3G6Y012DG7Q3",
+    "01KXGE25XRN5PCBX9WAZBYHD42"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "ELECTRIC"
+   }
+  },
+  {
+   "ref": "PT-MAD-18",
+   "slug": "piso-3-dormitorios-en-venta-malasana-universidad-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Malasaña-Universidad",
+   "zona": "Malasaña-Universidad, Madrid capital Centro, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 1095000,
+   "m2": 113,
+   "dorm": 3,
+   "banos": 2,
+   "ano": 1900,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "BALCONY",
+    "BUILT_IN_WARDROBES",
+    "CLASSIC_BUILDING",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN",
+    "PARKING_SPACE"
+   ],
+   "ori": [
+    "SOUTH"
+   ],
+   "ener": "E",
+   "ibi": 620,
+   "com": 195,
+   "alta": "2026-07-14",
+   "fotos": [
+    "01KXFYR76Y51JE49RKAR53CQVV",
+    "01KXFYR76YTY576PNZ2D5D13SG",
+    "01KXFYR76YPS0RGZJP802VF9VN",
+    "01KXFYR76YPZG1YY00Q99J6N1N",
+    "01KXFYR76Y6K9FG21H40GS57GQ",
+    "01KXFYR76Y7BCYR4N835BZ3G30"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "NATURAL_GAS"
+   }
+  },
+  {
+   "ref": "PT-MAD-19",
+   "slug": "piso-1-dormitorio-en-venta-rosas-madrid-pt-mad-19",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Rosas",
+   "zona": "Rosas, San Blas, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 295000,
+   "m2": 57,
+   "dorm": 1,
+   "banos": 1,
+   "ano": 2007,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "DOORMAN",
+    "EQUIPPED_KITCHEN"
+   ],
+   "ori": [
+    "WEST"
+   ],
+   "alta": "2026-07-14",
+   "fotos": [
+    "01KXGCVM6VT7SH7MRQ1ZSMM75K",
+    "01KXGCVM6VB1J1BHM6AW2K02ET",
+    "01KXGCVM6V90ECW65FN14EKB04",
+    "01KXGCVM6VS70B8879EH16CAF8",
+    "01KXGCVM6V8Q8H3C4E12A53YW4"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "ELECTRIC"
+   }
+  },
+  {
+   "ref": "PT-MAD-20",
+   "slug": "piso-2-dormitorios-en-venta-rosas-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Rosas",
+   "zona": "Rosas, San Blas, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 315000,
+   "m2": 56,
+   "dorm": 2,
+   "banos": 1,
+   "ano": 2007,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "EQUIPPED_KITCHEN"
+   ],
+   "ori": [
+    "WEST"
+   ],
+   "alta": "2026-07-10",
+   "fotos": [
+    "01KX6CF4Z7FFPTZ0XN01G065NZ",
+    "01KX6CF4Z71NDRF85D3S7YZ6A9",
+    "01KX6CF4Z7M4EQZ9WD9DCS0REW",
+    "01KX6CF4Z7PD06CS7MXGSTQ13D",
+    "01KX6CF4Z7P24RKB7BY9BZNYA6"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "HEAT_PUMP"
+   }
+  },
+  {
+   "ref": "PT-MAD-21",
+   "slug": "piso-2-dormitorios-en-venta-rosas-madrid-57m2",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Rosas",
+   "zona": "Rosas, San Blas, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 319000,
+   "m2": 57,
+   "dorm": 2,
+   "banos": 1,
+   "ano": 2007,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING"
+   ],
+   "ori": [
+    "WEST"
+   ],
+   "alta": "2026-07-10",
+   "fotos": [
+    "01KX6C10DJMPZX8J9D3DVPDH51",
+    "01KX6C10DJ9THCA4HWK2JKY8ZY",
+    "01KX6C10DJ75QZ5VBJ4ZCJP3HT",
+    "01KX6C10DJA4C9BTP6A4XS3EEQ",
+    "01KX6C10DJVT7MJVECW53VWKEX"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "HEAT_PUMP"
+   }
+  },
+  {
+   "ref": "PT-MAD-22",
+   "slug": "piso-2-dormitorios-en-venta-rosas-madrid-60m2",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Rosas",
+   "zona": "Rosas, San Blas, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 319000,
+   "m2": 60,
+   "dorm": 2,
+   "banos": 1,
+   "ano": 2007,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "EQUIPPED_KITCHEN",
+    "AIR_CONDITIONING"
+   ],
+   "ori": [
+    "WEST"
+   ],
+   "alta": "2026-07-10",
+   "fotos": [
+    "01KX6BRBSTKTPWP98BF2V21DVE",
+    "01KX6BRBSTWT9AGR4JFF02S85E",
+    "01KX6BRBST3NENYESMN3VSSS5T",
+    "01KX6BRBSTWHE871A30DNHNJ7H",
+    "01KX6BTC5R5SEFQ5AEWYWVKNRY"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "ELECTRIC"
+   }
+  },
+  {
+   "ref": "PT-MAD-23",
+   "slug": "piso-2-dormitorios-en-venta-calle-de-arturo-soria-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle de Arturo Soria",
+   "barrio": "Costillares",
+   "zona": "Costillares, Ciudad Lineal, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 575000,
+   "m2": 105,
+   "dorm": 2,
+   "banos": 2,
+   "ano": 1990,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "BUILT_IN_WARDROBES",
+    "DOORMAN",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN",
+    "PARKING_SPACE",
+    "PUBLIC_POOL",
+    "STORAGE_ROOM"
+   ],
+   "ori": [
+    "SOUTH",
+    "WEST"
+   ],
+   "ibi": 600,
+   "com": 110,
+   "alta": "2026-07-10",
+   "fotos": [
+    "01KX5TJREN4N5NDMZBHVB8PP9G",
+    "01KX5TJRENAHWM38W7QD4H4GTJ",
+    "01KX5TJRENC44H2FC08G0QFW2W",
+    "01KX5TJREN7SV8QJ64TJW54NE4",
+    "01KX5TJRENW10MVVGJE15XZF9R",
+    "01KX5TJRENAE9E3HWXS2XM76WY"
+   ]
+  },
+  {
+   "ref": "PT-MAD-24",
+   "slug": "piso-1-dormitorio-en-venta-calle-de-arturo-soria-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle de Arturo Soria",
+   "barrio": "Costillares",
+   "zona": "Costillares, Ciudad Lineal, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 480000,
+   "m2": 80,
+   "dorm": 1,
+   "banos": 1,
+   "ano": 1990,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "BUILT_IN_WARDROBES",
+    "DOORMAN",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN",
+    "PARKING_SPACE",
+    "STORAGE_ROOM",
+    "PUBLIC_POOL"
+   ],
+   "ori": [
+    "EAST"
+   ],
+   "ibi": 490,
+   "com": 80,
+   "alta": "2026-07-10",
+   "fotos": [
+    "01KX5S7A2NJ6A6M2PBG0N6B1YQ",
+    "01KX5S7A2NETACVZGCYA34669T",
+    "01KX5S7A2N07E7V1TBRKN5GTAJ",
+    "01KX5S7A2N9XYES32KE7WXBJ60",
+    "01KX5S7A2NBC12Z4H71Y72ZSM8",
+    "01KX5S7A2NREW3PCM68YZQ90TD"
+   ]
+  },
+  {
+   "ref": "PT-MAD-25",
+   "slug": "piso-1-dormitorio-en-venta-calle-de-arturo-soria-madrid-70m2",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle de Arturo Soria",
+   "barrio": "Costillares",
+   "zona": "Costillares, Ciudad Lineal, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 445000,
+   "m2": 70,
+   "dorm": 1,
+   "banos": 1,
+   "ano": 1990,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "AIR_CONDITIONING",
+    "BUILT_IN_WARDROBES",
+    "DOORMAN",
+    "ELEVATOR",
+    "STORAGE_ROOM",
+    "PARKING_SPACE",
+    "ACCESSIBLE_HOUSING",
+    "PUBLIC_POOL",
+    "EQUIPPED_KITCHEN"
+   ],
+   "ori": [
+    "EAST",
+    "NORTH"
+   ],
+   "ibi": 450,
+   "com": 75,
+   "alta": "2026-07-10",
+   "fotos": [
+    "01KX5QJBNE06EVJ25MQ3EXEJSF",
+    "01KX5QJBNE35JTFQ35RJ2A6KMY",
+    "01KX5QJBNESSY8V3QH7Z6822X5",
+    "01KX5QJBNE75EMDRM8FTYSWQAJ",
+    "01KX5QJBNEH8MAJZXQE7H08WZQ",
+    "01KX5QJBNENDDX0PKP2D147AZY"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "HEAT_PUMP"
+   }
+  },
+  {
+   "ref": "PT-MAD-26",
+   "slug": "piso-4-dormitorios-en-venta-paseo-del-rey-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Paseo del Rey",
+   "barrio": "Argüelles",
+   "zona": "Argüelles, Moncloa, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 1690000,
+   "m2": 231,
+   "dorm": 4,
+   "banos": 3,
+   "cond": "GOOD_CONDITION",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "BUILT_IN_WARDROBES",
+    "AIR_CONDITIONING",
+    "BALCONY",
+    "DOORMAN",
+    "CONCIERGE",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN",
+    "TERRACE",
+    "STORAGE_ROOM"
+   ],
+   "ori": [
+    "SOUTH"
+   ],
+   "ener": "E",
+   "alta": "2026-07-09",
+   "fotos": [
+    "01KXDZPXCCCER3KNMGXQZ19PAD",
+    "01KXDZPXCC8JVRTK4N54J6FTEQ",
+    "01KXDZPXCC32JWSKJTXFE40Y8R",
+    "01KXDZPXCC82SHV4QV3TB2T77V",
+    "01KXDZPXCC8MKQ4H94TJQCEACK",
+    "01KXDZPXCCMK92HYBDTA90DEG3"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "NATURAL_GAS"
+   }
+  },
+  {
+   "ref": "PT-MAD-27",
+   "slug": "atico-3-dormitorios-en-venta-legazpi-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Legazpi",
+   "zona": "Legazpi, Arganzuela, Madrid capital",
+   "tipo": "PENTHOUSE",
+   "padre": "APARTMENT",
+   "precio": 1030000,
+   "m2": 150,
+   "dorm": 3,
+   "banos": 2,
+   "ano": 2005,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "BALCONY",
+    "BUILT_IN_WARDROBES",
+    "CONCIERGE",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN",
+    "GARDEN",
+    "MOUNTAIN_VIEW",
+    "PARKING_SPACE",
+    "PET_FRIENDLY",
+    "PUBLIC_POOL",
+    "SHARED_GYM",
+    "STORAGE_ROOM",
+    "TERRACE"
+   ],
+   "ori": [
+    "SOUTH"
+   ],
+   "ener": "E",
+   "ibi": 468,
+   "com": 174,
+   "alta": "2026-07-07",
+   "fotos": [
+    "01M84W2ET5HZGPACN3PHREJM2S",
+    "01M8VBB3MWA08S5BMYZJDDNJQM",
+    "01KYQ74RJQS9NZEHARP8GEH0R1",
+    "01M8VBB3MWCWBJ22V24VBKXWG5",
+    "01KYQ74RJQXNF8QRZV8NXGFE2D",
+    "01M8VBB3MWF3SMVVEV7PY9PQH8"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "NATURAL_GAS"
+   },
+   "tags": [
+    "EXCLUSIVE"
+   ]
+  },
+  {
+   "ref": "PT-COS-01",
+   "slug": "piso-2-dormitorios-en-venta-calle-del-doctor-jimenez-diaz-coslada",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle del Doctor Jiménez Díaz",
+   "barrio": "Coslada Pueblo",
+   "zona": "Coslada Pueblo, Coslada, Corredor del Henares",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 246750,
+   "m2": 97,
+   "dorm": 2,
+   "banos": 1,
+   "ano": 2009,
+   "cond": "GOOD_CONDITION",
+   "disp": "RENTED",
+   "vista": "EXTERIOR",
+   "amen": [
+    "BUILT_IN_WARDROBES"
+   ],
+   "ori": [
+    "SOUTH"
+   ],
+   "ibi": 360,
+   "com": 82,
+   "alta": "2026-06-12",
+   "fotos": [
+    "01KTYBHY7AR4NJJ2DM43478EQ6",
+    "01KTYBHY7B80Q9Q8ANYYX6VH91",
+    "01KTYBHY7BTDJPEB2V1HX2SHBR",
+    "01KTYBHY7BTBA16M1KQDF3YZMN",
+    "01KTYBHY7BYMN1GXS1AJ5RHMGA",
+    "01KV57QE555BV0K1WZX7ME9620"
+   ],
+   "cal": {
+    "heatingType": "CENTRALISED",
+    "heatingFuel": "NATURAL_GAS"
+   },
+   "tags": [
+    "EXCLUSIVE"
+   ]
+  },
+  {
+   "ref": "PT-MAD-28",
+   "slug": "piso-1-dormitorio-en-venta-chueca-justicia-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Chueca-Justicia",
+   "zona": "Chueca-Justicia, Madrid capital Centro, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 695000,
+   "m2": 54,
+   "dorm": 1,
+   "banos": 1,
+   "ano": 1910,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "BALCONY",
+    "AIR_CONDITIONING",
+    "BUILT_IN_WARDROBES",
+    "CLASSIC_BUILDING",
+    "EQUIPPED_KITCHEN"
+   ],
+   "ori": [
+    "SOUTH"
+   ],
+   "ibi": 300,
+   "com": 105,
+   "alta": "2026-05-20",
+   "fotos": [
+    "01KS2584ZYRCQGMDS2YFC4KZYQ",
+    "01KS25853AD1R89VF6PV26BNHA",
+    "01KS2584ZW24RSB39D0RKTYPVQ",
+    "01KS2584ZZKWDG2AKES14A901Q",
+    "01KS2585433X3K90364JXAKRZ6",
+    "01KS2584YYCCZM2T5Z4RQR74F4"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "ELECTRIC"
+   }
+  },
+  {
+   "ref": "PT-MAD-29",
+   "slug": "piso-2-dormitorios-en-venta-trafalgar-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Trafalgar",
+   "zona": "Trafalgar, Chamberí, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 1645000,
+   "m2": 116,
+   "dorm": 2,
+   "banos": 2,
+   "ano": 2000,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "AIR_CONDITIONING",
+    "BUILT_IN_WARDROBES",
+    "DOORMAN",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN",
+    "TERRACE"
+   ],
+   "ori": [
+    "WEST"
+   ],
+   "ener": "E",
+   "ibi": 734,
+   "com": 130,
+   "alta": "2026-05-20",
+   "fotos": [
+    "01KS21M874DF24254SA3J57RCF",
+    "01KS21M874X5Q543B6D70RV2H8",
+    "01KS21M874P1WPJH4NH0K0JQZY",
+    "01KS21M874Q3ARR58PDJPAZKWV",
+    "01KS21M874N0ATG8D4T5CXBY37",
+    "01KS21M874Z7RN843C99QYMJYY"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "NATURAL_GAS"
+   }
+  },
+  {
+   "ref": "PT-SLE-02",
+   "slug": "casa-7-dormitorios-en-venta-abantos-carmelitas-san-lorenzo-de-el-escorial",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Abantos - Carmelitas",
+   "zona": "Abantos - Carmelitas, San Lorenzo de El Escorial, Zona noroeste",
+   "tipo": "HOUSE",
+   "padre": "HOUSE",
+   "precio": 920000,
+   "m2": 340,
+   "dorm": 7,
+   "banos": 5,
+   "ano": 1992,
+   "cond": "GOOD_CONDITION",
+   "disp": "VACANT",
+   "amen": [
+    "AIR_CONDITIONING",
+    "BUILT_IN_WARDROBES",
+    "EQUIPPED_KITCHEN",
+    "MOUNTAIN_VIEW",
+    "PRIVATE_POOL",
+    "PRIVATE_GARDEN",
+    "TERRACE",
+    "STORAGE_ROOM",
+    "PARKING_SPACE"
+   ],
+   "ori": [
+    "SOUTH"
+   ],
+   "ener": "E",
+   "ibi": 1252,
+   "alta": "2026-05-18",
+   "fotos": [
+    "01KSFG2QYBFC0Z4XFSHM2BQJ8K",
+    "01KSFG2QYBRZX35W75B3W9HXPB",
+    "01KSFG2QYBC30E5HKS19A3JZT2",
+    "01KSFG2QYBS8WXQ5REQWF6D8SQ",
+    "01KSFG2QYBS1HSH5RFNWMMJ8FT",
+    "01KSFG2QYB214N16QMXZV0352B"
+   ],
+   "cal": {
+    "heatingType": "CENTRALISED",
+    "heatingFuel": "HEAT_PUMP"
+   }
+  },
+  {
+   "ref": "PT-MAD-30",
+   "slug": "piso-2-dormitorios-en-venta-calle-de-ruiz-de-alarcon-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle de Ruiz de Alarcón",
+   "barrio": "Jerónimos",
+   "zona": "Jerónimos, Retiro, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 3500000,
+   "m2": 228,
+   "dorm": 2,
+   "banos": 3,
+   "ano": 1915,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "BALCONY",
+    "BUILT_IN_WARDROBES",
+    "CLASSIC_BUILDING",
+    "DOORMAN",
+    "ELEVATOR",
+    "PARKING_SPACE"
+   ],
+   "ori": [
+    "EAST"
+   ],
+   "ener": "E",
+   "ibi": 3000,
+   "com": 300,
+   "alta": "2026-05-16",
+   "fotos": [
+    "01KRXQRF84K92SBQJPHCTP0F48",
+    "01KRXQRF84Z977YF86V9ZAN9S7",
+    "01KRXQRF840QMMEQEVJCRZVX5H",
+    "01KRXQRF84FBP9QRGV6972VEK2",
+    "01KRXQRF84A7Q3ZZXPAAMCAZ6H",
+    "01KRXQRF84NBSWG7BS9AMMNX45"
+   ],
+   "cal": {
+    "heatingType": "CENTRALISED",
+    "heatingFuel": "NATURAL_GAS"
+   }
+  },
+  {
+   "ref": "PT-MAD-31",
+   "slug": "loft-en-venta-calle-de-la-academia-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle de la Academia",
+   "barrio": "Jerónimos",
+   "zona": "Jerónimos, Retiro, Madrid capital",
+   "tipo": "LOFT",
+   "padre": "APARTMENT",
+   "precio": 800000,
+   "m2": 55,
+   "dorm": 0,
+   "banos": 1,
+   "ano": 1970,
+   "cond": "GOOD_CONDITION",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "BALCONY",
+    "BUILT_IN_WARDROBES",
+    "CLASSIC_BUILDING",
+    "ELEVATOR",
+    "TERRACE",
+    "EQUIPPED_KITCHEN"
+   ],
+   "ori": [
+    "SOUTH"
+   ],
+   "ener": "E",
+   "ibi": 800,
+   "com": 300,
+   "alta": "2026-05-12",
+   "fotos": [
+    "01KRGSYXS073MVWGVQC1P9T2VR",
+    "01KRGSYXS04YKQN20GGN00NXG6",
+    "01KRGSYXRZDA7CZ8JJ5SY4YR0P",
+    "01KRGSYXRYV962VBV65T2MS5GH",
+    "01KRGSYXRYCZCZ7E5H2MCXME2C",
+    "01KRGSYXRY7DBG05EXW8YF9RNX"
+   ],
+   "cal": {
+    "heatingType": "CENTRALISED",
+    "heatingFuel": "NATURAL_GAS"
+   }
+  },
+  {
+   "ref": "PT-MAD-32",
+   "slug": "piso-2-dormitorios-en-venta-calle-de-santa-feliciana-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle de Santa Feliciana",
+   "barrio": "Trafalgar",
+   "zona": "Trafalgar, Chamberí, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 525000,
+   "m2": 58,
+   "dorm": 2,
+   "banos": 2,
+   "ano": 1930,
+   "cond": "GOOD_CONDITION",
+   "disp": "VACANT",
+   "vista": "INTERIOR",
+   "amen": [
+    "ACCESSIBLE_HOUSING",
+    "AIR_CONDITIONING",
+    "BUILT_IN_WARDROBES",
+    "CLASSIC_BUILDING",
+    "ELEVATOR"
+   ],
+   "ori": [
+    "WEST"
+   ],
+   "ener": "E",
+   "ibi": 131,
+   "com": 45,
+   "alta": "2026-05-01",
+   "fotos": [
+    "01KQVVP3AQTHJ3M38VQ6FQC4TR",
+    "01KQVVP3AR4PSZZWMVPQEY4ATT",
+    "01KQVVP3ARGHVRMSKTE3KE6W16",
+    "01KQVVP3AR7K78SR6Y7ZZEP882",
+    "01KQVVP3AR7JRH2SMDMVXGHFAP",
+    "01KQVVP3AR3QA2RV8DST2XJ0WZ"
+   ],
+   "cal": {
+    "heatingType": "CENTRALISED",
+    "heatingFuel": "NATURAL_GAS"
+   }
+  },
+  {
+   "ref": "PT-SLE-03",
+   "slug": "casa-6-dormitorios-en-venta-abantos-carmelitas-san-lorenzo-de-el-escorial",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Abantos - Carmelitas",
+   "zona": "Abantos - Carmelitas, San Lorenzo de El Escorial, Zona noroeste",
+   "tipo": "HOUSE",
+   "padre": "HOUSE",
+   "precio": 1095000,
+   "m2": 530,
+   "dorm": 6,
+   "banos": 5,
+   "ano": 1993,
+   "cond": "REQUIRES_REFORMATION",
+   "disp": "VACANT",
+   "amen": [
+    "CLASSIC_BUILDING",
+    "EQUIPPED_KITCHEN",
+    "GARDEN",
+    "BUILT_IN_WARDROBES"
+   ],
+   "ori": [
+    "SOUTH"
+   ],
+   "ener": "E",
+   "ibi": 1445,
+   "alta": "2026-04-28",
+   "fotos": [
+    "01KR39XP4ZD97J2AAG8EYNXAH0",
+    "01KR39XP52R6MK5M4A1Z3V9QF4",
+    "01KR39XP52FFD6HXQ14Z3PP07Y",
+    "01KR39XP4ZXGCFKH5HQQW0CWGJ",
+    "01KR39XP4ZGSD2126EBYHF52FP",
+    "01KR39XP5025KGXDJ853X2AX5E"
+   ]
+  },
+  {
+   "ref": "PT-VCA-01",
+   "slug": "casa-5-dormitorios-en-venta-calle-castillo-de-alarcon-villanueva-de-la-canada",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle Castillo de Alarcón",
+   "barrio": "Villafranca del Castillo",
+   "zona": "Villafranca del Castillo, Villanueva de la Cañada, Zona noroeste",
+   "tipo": "HOUSE",
+   "padre": "HOUSE",
+   "precio": 1750000,
+   "m2": 500,
+   "dorm": 5,
+   "banos": 4,
+   "ano": 1975,
+   "cond": "GOOD_CONDITION",
+   "disp": "VACANT",
+   "amen": [
+    "TERRACE",
+    "PARKING_SPACE",
+    "BUILT_IN_WARDROBES",
+    "AIR_CONDITIONING",
+    "STORAGE_ROOM",
+    "GARDEN"
+   ],
+   "ori": [
+    "NORTH",
+    "SOUTH",
+    "EAST",
+    "WEST"
+   ],
+   "com": 100,
+   "alta": "2026-04-24",
+   "fotos": [
+    "01KPZQAM263GAYNZAWY2PXG41G",
+    "01KPZQAM26H7KTZQC2CMH8ZFH3",
+    "01KPZQAM269XJQ8N49G05Z0BGZ",
+    "01KPZQAM26DZMCWCC0P89S3N35",
+    "01KPZQAM26T6SAWT3X8XRYJ0GR"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "NATURAL_GAS"
+   }
+  },
+  {
+   "ref": "PT-VCA-02",
+   "slug": "casa-4-dormitorios-en-venta-calle-castillo-de-alarcon-villanueva-de-la-canada",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle Castillo de Alarcón",
+   "barrio": "Villafranca del Castillo",
+   "zona": "Villafranca del Castillo, Villanueva de la Cañada, Zona noroeste",
+   "tipo": "HOUSE",
+   "padre": "HOUSE",
+   "precio": 1800000,
+   "m2": 300,
+   "dorm": 4,
+   "banos": 5,
+   "ano": 1986,
+   "cond": "GOOD_CONDITION",
+   "disp": "VACANT",
+   "amen": [
+    "GARDEN",
+    "PRIVATE_GARDEN",
+    "PET_FRIENDLY",
+    "PRIVATE_POOL",
+    "STORAGE_ROOM",
+    "AIR_CONDITIONING",
+    "PARKING_SPACE",
+    "BUILT_IN_WARDROBES",
+    "ACCESSIBLE_HOUSING",
+    "TERRACE"
+   ],
+   "ori": [
+    "NORTH",
+    "SOUTH",
+    "EAST",
+    "WEST"
+   ],
+   "com": 100,
+   "alta": "2026-04-24",
+   "fotos": [
+    "01KPZPJ1HWDR4VZ6PKS5FTWASN",
+    "01KPZPJ1HWDRWCC6M0M00RBNGW",
+    "01KPZPP1EKSFZQYEHRSQFF30Q4",
+    "01KPZPP1EKM9HJ66VR98WT2CSN",
+    "01KPZPJ1HWPAS7WNS6AM86GC0S"
+   ]
+  },
+  {
+   "ref": "PT-TRC-01",
+   "slug": "loft-en-venta-sector-oficios-tres-cantos",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Sector Oficios",
+   "barrio": "Primera Fase - Nuevo Tres Cantos",
+   "zona": "Primera Fase - Nuevo Tres Cantos, Tres Cantos, Zona norte",
+   "tipo": "LOFT",
+   "padre": "APARTMENT",
+   "precio": 195000,
+   "m2": 35,
+   "dorm": 0,
+   "banos": 1,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "AIR_CONDITIONING"
+   ],
+   "ori": [
+    "EAST"
+   ],
+   "ibi": 300,
+   "com": 50,
+   "alta": "2026-04-20",
+   "fotos": [
+    "01KRNJ1706TAW2MBQH7MNVWCB5",
+    "01KRNJ34TK7GMRAV0E937KXRKB",
+    "01KRNJ34TK4X0F0GRVMBK7CNDC",
+    "01KRNJ2AESHYBFCCJYEDGR8KWC",
+    "01KR3NXE5RMDMCG3F1VZ3P99TV",
+    "01KR3NXE5RK3BT2MPX2EX3THEJ"
+   ]
+  },
+  {
+   "ref": "PT-TRC-02",
+   "slug": "loft-en-venta-sector-oficios-tres-cantos-30m2",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Sector Oficios",
+   "barrio": "Primera Fase - Nuevo Tres Cantos",
+   "zona": "Primera Fase - Nuevo Tres Cantos, Tres Cantos, Zona norte",
+   "tipo": "LOFT",
+   "padre": "APARTMENT",
+   "precio": 190000,
+   "m2": 30,
+   "dorm": 0,
+   "banos": 1,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "AIR_CONDITIONING"
+   ],
+   "ori": [
+    "EAST"
+   ],
+   "ibi": 300,
+   "com": 50,
+   "alta": "2026-04-20",
+   "fotos": [
+    "01KRNJ61PE3KWD7Z71F1FGN1S9",
+    "01KRNJ6Z3DHN5AXN5N5CDVW8Z2",
+    "01KRNJ61PEK0SW5KZXBAJV4FKE",
+    "01KR3NG97M2WCQK62HRWAVR8WR",
+    "01KR3NG97MJYNSV2Z9J80JWHWQ",
+    "01KR3NG97MC8Q73T86K5EB1V07"
+   ]
+  },
+  {
+   "ref": "PT-MAD-33",
+   "slug": "piso-3-dormitorios-en-venta-calle-de-caracas-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle de Caracas",
+   "barrio": "Almagro",
+   "zona": "Almagro, Chamberí, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 1695000,
+   "m2": 149,
+   "dorm": 3,
+   "banos": 2,
+   "ano": 1931,
+   "cond": "GOOD_CONDITION",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "ELEVATOR",
+    "BUILT_IN_WARDROBES",
+    "AIR_CONDITIONING",
+    "ACCESSIBLE_HOUSING",
+    "EQUIPPED_KITCHEN",
+    "DOORMAN",
+    "CLASSIC_BUILDING"
+   ],
+   "ori": [
+    "WEST"
+   ],
+   "ener": "C",
+   "ibi": 1067,
+   "com": 180,
+   "alta": "2026-04-06",
+   "fotos": [
+    "01M4XTBYQ2PWY1RVNYYXHQDT2Z",
+    "01M4XTBYQYZJ6S1NPN7W89HVF7",
+    "01KPB823MEWHD5DF8N7Q20ZMJ9",
+    "01KPB823ME3KN7NKK47EGWX9NE",
+    "01KPB823MEQ739V24AMBGHVHTX",
+    "01KPB823MEKZHHNBKHYBJZFGND"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "NATURAL_GAS"
+   },
+   "tags": [
+    "EXCLUSIVE"
+   ]
+  },
+  {
+   "ref": "PT-MAD-34",
+   "slug": "piso-2-dormitorios-en-venta-calle-del-principe-de-vergara-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle del Príncipe de Vergara",
+   "barrio": "Goya",
+   "zona": "Goya, Barrio de Salamanca, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 1895000,
+   "m2": 175,
+   "dorm": 2,
+   "banos": 2,
+   "ano": 1920,
+   "cond": "GOOD_CONDITION",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "AIR_CONDITIONING",
+    "BUILT_IN_WARDROBES",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN",
+    "CLASSIC_BUILDING",
+    "DOORMAN",
+    "ACCESSIBLE_HOUSING"
+   ],
+   "ori": [
+    "WEST"
+   ],
+   "ibi": 1478,
+   "com": 108,
+   "alta": "2026-02-03",
+   "fotos": [
+    "01KGJQA5EJNPCZ6PQZ3VM0BW1X",
+    "01KGJQA5EJDKQ1WVTHHJ8NHDTF",
+    "01KGJQA5EJRSFNFWAVEAD7HYT3",
+    "01KGJQA5EJG7BM9VNAM867VKJ1",
+    "01KGJQA5EJ3EGN52H1VQFG5P8F",
+    "01KGJQA5EJGGWM4SWVVBKPHPBJ"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "HEAT_PUMP"
+   }
+  },
+  {
+   "ref": "PT-MAD-35",
+   "slug": "piso-3-dormitorios-en-venta-calle-marques-de-la-valdavia-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle Marqués de la Valdavia",
+   "barrio": "Palos de la Frontera",
+   "zona": "Palos de la Frontera, Arganzuela, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 914000,
+   "m2": 119,
+   "dorm": 3,
+   "banos": 2,
+   "ano": 1978,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "PET_FRIENDLY",
+    "AIR_CONDITIONING",
+    "BUILT_IN_WARDROBES",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN",
+    "CONCIERGE",
+    "ACCESSIBLE_HOUSING",
+    "PARKING_SPACE"
+   ],
+   "ori": [
+    "SOUTH",
+    "EAST",
+    "WEST"
+   ],
+   "ener": "E",
+   "ibi": 713,
+   "com": 133,
+   "alta": "2026-02-02",
+   "fotos": [
+    "01KHQZ41YF7P7VDX0KFXPRGHRV",
+    "01M3VPM54AA3TMMS0FW0BH7WKF",
+    "01KHQZ39BX8CAR082VX6Y6FTCQ",
+    "01M3VH93FJ952KM4J8Z1ZBBST9",
+    "01KHQZ39BX0S9JCX26J8DW3ZQ2",
+    "01M3VH93FJSRP1X0GQ8MAMZ6YC"
+   ],
+   "cal": {
+    "heatingType": "CENTRALISED",
+    "heatingFuel": "HEAT_PUMP"
+   }
+  },
+  {
+   "ref": "PT-TRC-03",
+   "slug": "loft-1-dormitorio-en-venta-sector-oficios-tres-cantos",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Sector Oficios",
+   "barrio": "Primera Fase - Nuevo Tres Cantos",
+   "zona": "Primera Fase - Nuevo Tres Cantos, Tres Cantos, Zona norte",
+   "tipo": "LOFT",
+   "padre": "APARTMENT",
+   "precio": 215000,
+   "m2": 46,
+   "dorm": 1,
+   "banos": 1,
+   "cond": "GOOD_CONDITION",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "AIR_CONDITIONING",
+    "PET_FRIENDLY",
+    "ELEVATOR"
+   ],
+   "ori": [
+    "EAST"
+   ],
+   "ibi": 300,
+   "com": 50,
+   "alta": "2026-01-22",
+   "fotos": [
+    "01KRNJ9B3J1EMP0C3J7787QS0R",
+    "01KRNJ8G1VVQQKF5PNR1DH4E20",
+    "01KRNJ9B3JNGCAAEEC8BWFG0PN",
+    "01KRNJ8G1VW1EV1VSKKNRE1KJV",
+    "01KRNJ9GPTBPC6G436X1W810KP",
+    "01KR3MT547FAV0NP8VS0X7VNJQ"
+   ]
+  },
+  {
+   "ref": "PT-TRC-04",
+   "slug": "loft-1-dormitorio-en-venta-sector-oficios-tres-cantos-36m2",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Sector Oficios",
+   "barrio": "Primera Fase - Nuevo Tres Cantos",
+   "zona": "Primera Fase - Nuevo Tres Cantos, Tres Cantos, Zona norte",
+   "tipo": "LOFT",
+   "padre": "APARTMENT",
+   "precio": 205000,
+   "m2": 36,
+   "dorm": 1,
+   "banos": 1,
+   "cond": "UNDER_REFORMATION",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "AIR_CONDITIONING",
+    "EQUIPPED_KITCHEN",
+    "PET_FRIENDLY",
+    "ELEVATOR"
+   ],
+   "ori": [
+    "SOUTH"
+   ],
+   "ibi": 300,
+   "com": 50,
+   "alta": "2025-10-17",
+   "fotos": [
+    "01KQ7DQR507MS3NW1TV36KS2CV",
+    "01KQ7DQR50TST6JYX7S9S7HMSD",
+    "01KQ7DR1FR9EN3RYZNW3R3XSV0",
+    "01KQ7DQR50KD1HD6YZYZ58GJ3V",
+    "01KB8647PAZG4Q6PV1B1JA7S03"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "HEAT_PUMP"
+   }
+  },
+  {
+   "ref": "PT-MAD-36",
+   "slug": "piso-1-dormitorio-en-venta-calle-de-carlos-arniches-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle de Carlos Arniches",
+   "barrio": "Lavapiés-Embajadores",
+   "zona": "Lavapiés-Embajadores, Madrid capital Centro, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 275000,
+   "m2": 40,
+   "dorm": 1,
+   "banos": 1,
+   "cond": "GOOD_CONDITION",
+   "disp": "VACANT",
+   "vista": "INTERIOR",
+   "amen": [
+    "TERRACE",
+    "STORAGE_ROOM",
+    "EQUIPPED_KITCHEN",
+    "ELEVATOR"
+   ],
+   "ori": [
+    "EAST"
+   ],
+   "ibi": 132,
+   "com": 46,
+   "alta": "2025-10-16",
+   "fotos": [
+    "01KB6T8AN55V4RBRSCN47H261G",
+    "01KB6T8B0ZQ9GY1NMFHZEPZG1X",
+    "01KB6T8B96Q1X4RJVGW8WWB7F0",
+    "01KB6T8BGBR45SYBJ9DRT9KS65",
+    "01KB6T8BT9H3WQ9E03P3CJ45AG",
+    "01KB6T8PAJK3852NSAPGT1WKGR"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "NATURAL_GAS"
+   },
+   "tags": [
+    "EXCLUSIVE"
+   ]
+  },
+  {
+   "ref": "PT-MAD-37",
+   "slug": "piso-4-dormitorios-en-venta-corredera-baja-de-san-pablo-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Corredera Baja de San Pablo",
+   "barrio": "Malasaña-Universidad",
+   "zona": "Malasaña-Universidad, Madrid capital Centro, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 890000,
+   "m2": 91,
+   "dorm": 4,
+   "banos": 3,
+   "ano": 1940,
+   "cond": "GOOD_CONDITION",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "EQUIPPED_KITCHEN",
+    "AIR_CONDITIONING",
+    "BUILT_IN_WARDROBES",
+    "BALCONY",
+    "ELEVATOR"
+   ],
+   "ori": [
+    "EAST"
+   ],
+   "ibi": 800,
+   "com": 100,
+   "alta": "2025-10-16",
+   "fotos": [
+    "01KB62Y8T5HE8DJKP33VFJM0XV",
+    "01KB62Y90X7T6CAT1NZCC98677",
+    "01KB62Y984HDNV8WAJERKAZM9T",
+    "01KB62Y9DFTHR58NM48MWS87D5",
+    "01KB62Y9KVZ4128B57WZ7RDDQV",
+    "01KB62Y9RGYQ9Z5M3F26R39BPQ"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "ELECTRIC"
+   }
+  },
+  {
+   "ref": "PT-MAD-38",
+   "slug": "duplex-2-dormitorios-en-venta-calle-de-montalban-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle de Montalbán",
+   "barrio": "Jerónimos",
+   "zona": "Jerónimos, Retiro, Madrid capital",
+   "tipo": "DUPLEX",
+   "padre": "APARTMENT",
+   "precio": 2700000,
+   "m2": 220,
+   "dorm": 2,
+   "banos": 3,
+   "ano": 2020,
+   "cond": "GOOD_CONDITION",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "AIR_CONDITIONING",
+    "STORAGE_ROOM",
+    "PARKING_SPACE",
+    "BUILT_IN_WARDROBES",
+    "EQUIPPED_KITCHEN",
+    "PUBLIC_POOL"
+   ],
+   "ori": [
+    "EAST"
+   ],
+   "ibi": 3500,
+   "com": 1800,
+   "alta": "2025-10-15",
+   "fotos": [
+    "01KB4VVKKSFWQ0V9477GJZ4JNG",
+    "01KB4VVKTSMK9CM61XAJSQG2FF",
+    "01KB4VVYAGQ484917PJ03X8VGX",
+    "01KB4VVYN6EYCT2Q7HEH27W42A",
+    "01KB4VVYY9GB6CZ967GWSQGR2S",
+    "01KB4VVZ994ZC505M45D1WNC5C"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "NATURAL_GAS"
+   }
+  },
+  {
+   "ref": "PT-POZ-01",
+   "slug": "chalet-adosado-4-dormitorios-en-venta-calle-cibeles-pozuelo-de-alarcon",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle Cibeles",
+   "barrio": "Zona norte",
+   "zona": "Pozuelo de Alarcón Zona norte, Zona norte, Pozuelo de Alarcón",
+   "tipo": "TOWNHOUSE",
+   "padre": "HOUSE",
+   "precio": 1450000,
+   "m2": 430,
+   "dorm": 4,
+   "banos": 5,
+   "ano": 1985,
+   "cond": "GOOD_CONDITION",
+   "disp": "VACANT",
+   "amen": [
+    "AIR_CONDITIONING",
+    "TERRACE",
+    "STORAGE_ROOM",
+    "BUILT_IN_WARDROBES",
+    "EQUIPPED_KITCHEN",
+    "PRIVATE_POOL",
+    "PARKING_SPACE",
+    "PRIVATE_GARDEN",
+    "PET_FRIENDLY"
+   ],
+   "ori": [
+    "SOUTH",
+    "EAST",
+    "WEST"
+   ],
+   "ener": "D",
+   "ibi": 500,
+   "alta": "2025-10-14",
+   "fotos": [
+    "01KAGH3C0VF1YF9KTQE645RRWE",
+    "01KAGH3C5XA41J38EKE1EQV5CQ",
+    "01KAGH3CDE3P2T98RWT82D30YA",
+    "01KAGH3PWPPV1FC4M81XT31RRA",
+    "01KAGH3Q4DEA9H6RTQH6SF09FD",
+    "01KAGH3QAGFTF16PF5H6P6N121"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "NATURAL_GAS"
+   },
+   "tags": [
+    "EXCLUSIVE"
+   ]
+  },
+  {
+   "ref": "PT-MAD-39",
+   "slug": "piso-3-dormitorios-en-venta-calle-del-general-pardinas-madrid",
+   "estado": "En venta",
+   "indexar": true,
+   "calle": "Calle del General Pardiñas",
+   "barrio": "Lista",
+   "zona": "Lista, Barrio de Salamanca, Madrid capital",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 1599000,
+   "m2": 121,
+   "dorm": 3,
+   "banos": 2,
+   "ano": 1954,
+   "cond": "NEW",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "AIR_CONDITIONING",
+    "BALCONY",
+    "STORAGE_ROOM",
+    "BUILT_IN_WARDROBES",
+    "EQUIPPED_KITCHEN",
+    "PARKING_SPACE",
+    "ELEVATOR",
+    "ACCESSIBLE_HOUSING"
+   ],
+   "ori": [
+    "EAST"
+   ],
+   "ibi": 975,
+   "com": 209,
+   "alta": "2025-10-14",
+   "fotos": [
+    "01KAGJYXXNYNVX4Q7WGQPA5PME",
+    "01KAGJYY64DSMW4MXNP8XTSYT3",
+    "01KAGJYYCKQS15A8S67EVC4X1E",
+    "01KAGJYYJ77GCMJDRKC8FEFMFQ",
+    "01KAGJYYS70Y9ZB1AC8DYFHDC8",
+    "01KAGJYZ1AMYB8VWG4048JDC5M"
+   ],
+   "cal": {
+    "heatingType": "CENTRALISED",
+    "heatingFuel": "HEAT_PUMP"
+   }
+  }
+ ]
+}
