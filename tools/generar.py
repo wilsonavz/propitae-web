@@ -202,6 +202,7 @@ def ficha_inmueble(i, todos):
                    ('Orientación', i.get('orientacion')), ('IBI', f"{num(i['ibi_anual'])} €/año" if i.get('ibi_anual') else None),
                    ('Gastos de comunidad', i.get('comunidad')), ('Disponibilidad', i.get('disponibilidad')), ('Referencia', i['ref'])]
     tabla = ''.join(f'<tr><th scope="row">{E(k)}</th><td>{E(v)}</td></tr>' for k, v in datos_tabla if v)
+    dosier = i.get('dossier') or f"/dossier/{i['slug']}-PROPITAE.pdf"  # lo genera tools/dosier.py
     carpeta = url.lstrip("/")
     fotos_grandes = [(f'{base}{codigo}.webp', alt) for codigo, alt in fotos]
     listado_fotos = json.dumps([[ruta, alt, *dimensiones(f'{carpeta}{ruta}')]
@@ -285,7 +286,7 @@ def ficha_inmueble(i, todos):
 <p class="ref">{E(i['tipo'])} · Ref. {E(i['ref'])}</p>
 <a class="btn btn-wa btn-bloque" href="{E(wa)}" target="_blank" rel="noopener noreferrer">{SVG_WA.replace('width="26" height="26"', 'width="20" height="20"')}Pedir visita por WhatsApp</a>
 <a class="btn btn-negro btn-bloque" href="tel:+{WA}">{svg('tel')}Llamar: 665 288 919</a>
-{f'<a class="btn btn-borde btn-bloque" href="{E(i["dossier"])}" target="_blank" rel="noopener">{svg("pdf")}Descargar el dosier</a>' if i.get('dossier') else ''}
+{f'<a class="btn btn-borde btn-bloque" href="{E(dosier)}" target="_blank" rel="noopener">{svg("pdf")}Descargar el dosier</a>' if (RAIZ / dosier.lstrip('/')).exists() else ''}
 <div class="asesores"><img src="{rel(d)}assets/img/wilson.webp" alt="" width="48" height="48" loading="lazy"><img src="{rel(d)}assets/img/alexandra.webp" alt="" width="48" height="48" loading="lazy"><span><b>Wilson y Alexandra</b><br>Te {i.get('pronombre', 'la')} enseñamos cuando mejor te venga.</span></div>
 </div>
 <div class="caja-financiar"><b>¿Necesitas financiación?</b>Estudio gratuito de tu capacidad de compra y comparación de ofertas de varios bancos. <a href="{rel(d)}financiacion/">Cómo te ayudamos</a></div>

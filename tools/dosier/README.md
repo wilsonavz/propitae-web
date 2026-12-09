@@ -1,13 +1,11 @@
-# Plantilla de dosieres de inmuebles
+# Dosieres de inmuebles
 
-Dosier en PDF apaisado (1440 × 810 px), con el mismo diseño que los de Pioz y San Fernando de Henares.
+Desde el 10/12/2026 los dosieres salen solos: `tools/dosier.py` hace uno por inmueble (propios de `inmuebles/inmuebles.json` y de la red de `inmuebles/red.json`) con la plantilla de la marca actual (Biblioteca: blanco y gris claro, Inter, un solo azul, fotos redondeadas). La acción «Generar páginas» lo ejecuta en cada cambio y solo rehace los que cambian (`dossier/huellas.json`).
 
-## Cómo se hace uno nuevo
-1. Copia `ejemplo-san-fernando.html` a una carpeta de trabajo, una carpeta `img/` con las fotos (`f1.jpg`, `f3.jpg`…), la marca sale de la Biblioteca (`https://biblioteca.clickia.io/v1/marca/propitae-tinta.svg`) y `equipo.jpg` (se sacan de la última página de cualquier dosier publicado con `pdfimages`).
-2. Cambia textos, cifras, fotos y la referencia. Solo lo que diga el anuncio o se vea en las fotos; nada de datos del propietario ni dirección exacta.
-3. Genera el PDF:
-   `google-chrome --headless=new --no-sandbox --no-pdf-header-footer --print-to-pdf=salida.pdf --virtual-time-budget=5000 file://$PWD/dossier.html`
-4. Súbelo a `dossier/` con el nombre `<Tipo>-en-venta-en-<Municipio>-PROPITAE.pdf`, su portada en `dossier/portadas/` (720 × 405) y la entrada en `dossier/lista.json`.
-5. Ficha web: bloque nuevo en `inmuebles/inmuebles.json`, fotos en `inmuebles/<slug>/fotos/` (`NN.webp` grande y `NN-m.webp` de 800 px) y `compartir.jpg` (1200 × 630). La acción de GitHub genera la página.
+- PDF en la ruta del campo `dossier` del inmueble o, si no tiene, en `/dossier/<slug>-PROPITAE.pdf`. Portada de 720 × 405 en `dossier/portadas/`.
+- La ficha web enseña «Descargar el dosier» cuando el PDF existe.
+- Páginas: portada, cifras, la casa, lo que la hace única, fotos (hasta 12), ficha técnica, potencial (si lo tiene) y cierre con Wilson y Alexandra.
+- A mano: `python3 tools/dosier.py` (los que falten), `--todos` (todos) o `--html SLUG` (HTML para revisar). Si cambias la plantilla, cambia `VERSION` y se rehacen todos.
+- Solo datos del anuncio y lo que se ve en las fotos; nunca datos del propietario ni dirección exacta.
 
-Páginas del ejemplo: portada, cifras, la propiedad, lo que la hace única, fotos por estancias, potencial, ficha técnica y cierre con Wilson y Alexandra.
+`ejemplo-san-fernando.html` es la plantilla antigua hecha a mano; se guarda solo como referencia.
