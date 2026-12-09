@@ -2,6 +2,117 @@
   "_ayuda": "Catálogo de propitae.es. Cada bloque es un inmueble. Tras cambiar este archivo, se ejecuta tools/generar.py (lo hace solo la acción de GitHub). 'indexar': false lo publica sin que Google lo muestre todavía. 'estado': 'En venta', 'Reservado' o 'Vendido'. Nunca datos del propietario ni la dirección exacta.",
   "inmuebles": [
     {
+      "slug": "local-en-venta-alcala-de-henares-el-val",
+      "indexar": false,
+      "estado": "En venta",
+      "exclusiva": false,
+      "ref": "PT-ALC-01",
+      "tipo": "Local comercial",
+      "tipo_schema": "Place",
+      "operacion": "venta",
+      "articulo": "el",
+      "pronombre": "lo",
+      "nombre_bloque": "El local",
+      "potencial_titulo": "Para invertir o para emprender",
+      "titulo": "Local comercial en venta en Alcalá de Henares",
+      "titulo_remate": "listo para abrir",
+      "titulo_seo": "Local comercial en venta en Alcalá de Henares, Centro Comercial El Val",
+      "descripcion_seo": "Local comercial de 39 m² en el Centro Comercial El Val, Alcalá de Henares: escaparate a la galería, espacio diáfano, aseo propio y libre de inquilinos. 85.000 €.",
+      "zona": "Centro Comercial El Val",
+      "municipio": "Alcalá de Henares",
+      "provincia": "Madrid",
+      "precio": 85000,
+      "superficie": 39,
+      "superficie_util": 38,
+      "banos": 1,
+      "planta": "Baja",
+      "ibi_anual": 200,
+      "comunidad": "180 €",
+      "conservacion": "Reformado",
+      "disponibilidad": "Libre de inquilinos",
+      "dossier": "/dossier/Local-comercial-en-venta-en-Alcala-de-Henares-PROPITAE.pdf",
+      "fecha": "2026-12-09",
+      "entrada": "Un local listo para abrir o para alquilar, con escaparate a la galería de un centro comercial con vida.",
+      "descripcion": [
+        "Espacio rectangular y diáfano, con suelo de tarima, paredes blancas, luz perimetral y aire acondicionado. El escaparate acristalado da a la galería: se ve desde fuera y entra la luz del centro comercial.",
+        "Tiene aseo propio y está libre de inquilinos, así que puedes abrir tu negocio o ponerlo en alquiler desde el primer día.",
+        "Está dentro del Centro Comercial El Val, una galería comercial consolidada de Alcalá de Henares, con restaurantes, tiendas y servicios alrededor."
+      ],
+      "rasgos": [
+        [
+          "Escaparate acristalado",
+          "Visibilidad directa hacia la galería comercial."
+        ],
+        [
+          "Espacio diáfano",
+          "Sin pilares en medio: se adapta a casi cualquier actividad."
+        ],
+        [
+          "Aseo propio",
+          "Comodidad para ti o para tu inquilino."
+        ],
+        [
+          "Libre de inquilinos",
+          "Para uso propio o para alquilar cuando quieras."
+        ],
+        [
+          "Centro consolidado",
+          "El Val, una galería comercial conocida en Alcalá."
+        ],
+        [
+          "Precio accesible",
+          "85.000 €: una inversión al alcance de muchos bolsillos."
+        ]
+      ],
+      "comodidades": [
+        "Escaparate",
+        "Aire acondicionado",
+        "Aseo",
+        "Iluminación LED",
+        "Suelo de tarima"
+      ],
+      "potencial": [
+        [
+          "Para invertir",
+          "Con un alquiler estimado de 700 € al mes, la rentabilidad orientativa ronda el 9 %, ya descontados IBI y comunidad. No garantiza ocupación ni ingresos."
+        ],
+        [
+          "Para tu negocio",
+          "Boutique, comercio especializado, estética, servicios profesionales o estudio creativo."
+        ],
+        [
+          "Para empezar con poco",
+          "Un local listo, sin obras, para abrir sin una gran inversión inicial."
+        ],
+        [
+          "Para diversificar",
+          "Un activo comercial que complementa una cartera de viviendas."
+        ]
+      ],
+      "fotos": [
+        [
+          "01",
+          "Escaparate acristalado a la galería"
+        ],
+        [
+          "02",
+          "Interior diáfano, con vistas a la galería"
+        ],
+        [
+          "03",
+          "Espacio limpio y luminoso, listo para entrar"
+        ],
+        [
+          "04",
+          "Centro Comercial El Val por dentro"
+        ],
+        [
+          "05",
+          "Entrada principal del Centro Comercial El Val"
+        ]
+      ]
+    },
+    {
       "slug": "chalet-en-venta-san-fernando-de-henares-parque-henares",
       "indexar": true,
       "estado": "En venta",
