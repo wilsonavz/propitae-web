@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<!-- Plantilla de las piezas de redes. La pinta pintar.mjs: window.pintar(datos). Solo colores de marca. -->
+<style>
+:root{--negro:#0B0B0C;--azul:#00A0DC;--blanco:#fff;--gris:#BFC3C7;--sans:"Inter Display","Inter",system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:var(--negro);font-family:var(--sans);color:var(--blanco);-webkit-font-smoothing:antialiased;letter-spacing:-.015em}
+#lienzo{position:relative;overflow:hidden;background:var(--negro)}
+.c #lienzo{width:1080px;height:1350px}
+.v #lienzo{width:1080px;height:1920px}
+.foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.velo{position:absolute;inset:0}
+.logo{position:absolute;top:64px;left:72px;height:46px}
+.v .logo{top:150px;left:80px;height:54px}
+.chip{position:absolute;top:62px;right:72px;font-size:22px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:14px 22px;border-radius:999px;background:rgba(11,11,12,.55);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.18)}
+.v .chip{top:150px;right:80px;font-size:26px}
+.pie{position:absolute;left:72px;right:72px;bottom:72px}
+.v .pie{left:80px;right:80px;bottom:430px}
+.ceja{font-size:26px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gris);margin-bottom:18px}
+.v .ceja{font-size:30px}
+h1{font-size:84px;line-height:1.02;font-weight:600;letter-spacing:-.035em}
+.v h1{font-size:96px}
+.datos{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
+.datos span{font-size:28px;font-weight:500;padding:12px 22px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2)}
+.v .datos span{font-size:32px}
+.precio{display:flex;align-items:baseline;justify-content:space-between;margin-top:40px;padding-top:34px;border-top:2px solid rgba(255,255,255,.22)}
+.precio b{font-size:92px;font-weight:700;letter-spacing:-.04em}
+.v .precio b{font-size:104px}
+.precio i{font-style:normal;font-size:26px;color:var(--gris);font-weight:500}
+.raya{width:72px;height:6px;border-radius:3px;background:var(--azul);margin-bottom:30px}
+/* foto suelta */
+.cuenta{position:absolute;top:62px;right:72px;font-size:22px;font-weight:600;padding:12px 18px;border-radius:999px;background:rgba(11,11,12,.5);backdrop-filter:blur(8px)}
+.v .cuenta{top:150px;right:80px;font-size:26px}
+.marca{position:absolute;left:72px;bottom:64px;display:flex;align-items:center;gap:18px;font-size:28px;font-weight:600}
+.v .marca{left:80px;bottom:430px;font-size:34px}
+.marca img{height:40px}
+.v .marca img{height:48px}
+.marca em{font-style:normal;color:var(--gris);font-weight:500}
+/* cierre */
+.cierre{position:absolute;inset:0;padding:120px 80px 80px;display:flex;flex-direction:column}
+.v .cierre{padding:230px 80px 430px}
+.cierre .logo{position:static;height:54px;margin-bottom:auto;align-self:flex-start}
+.cierre h2{font-size:72px;line-height:1.04;font-weight:600;letter-spacing:-.035em;margin-top:28px}
+.v .cierre h2{font-size:88px}
+.cierre .pv{font-size:64px;font-weight:700;color:var(--azul);margin-top:18px;letter-spacing:-.03em}
+.v .cierre .pv{font-size:80px}
+.cierre ul{list-style:none;margin-top:44px;display:grid;gap:18px}
+.cierre li{font-size:34px;font-weight:500;display:flex;align-items:center;gap:20px}
+.v .cierre li{font-size:40px}
+.cierre li:before{content:"";width:12px;height:12px;border-radius:50%;background:var(--azul);flex:none}
+.boton{margin-top:56px;background:var(--blanco);color:var(--negro);border-radius:28px;padding:34px 40px}
+.boton b{display:block;font-size:40px;font-weight:700;letter-spacing:-.02em}
+.boton span{display:block;font-size:28px;color:#44474C;margin-top:8px;font-weight:500}
+.v .boton b{font-size:46px}.v .boton span{font-size:32px}
+.ref{margin-top:28px;font-size:22px;color:var(--gris);letter-spacing:.06em}
+</style></head>
+<body class="c"><div id="lienzo"></div>
+<script>
+const LOGO = 'logo-blanco.svg';  // copia de marca/sistema-de-diseno/assets/Logos
+const e = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+window.pintar = d => {
+  document.body.className = d.formato;
+  const L = document.getElementById('lienzo');
+  const datos = d.datos.map(x => `<span>${e(x)}</span>`).join('');
+  if (d.modo === 'portada') {
+    L.innerHTML = `<img class="foto" src="${d.foto}">
+      <div class="velo" style="background:linear-gradient(180deg,rgba(11,11,12,.55) 0%,rgba(11,11,12,0) 22%,rgba(11,11,12,0) 38%,rgba(11,11,12,.82) 68%,rgba(11,11,12,.96) 100%)"></div>
+      <img class="logo" src="${LOGO}"><div class="chip">${d.inquilino ? 'Para invertir' : 'En venta'}</div>
+      <div class="pie"><div class="raya"></div><div class="ceja">${e(d.lugar)}</div><h1>${e(d.nombre)}</h1>
+      <div class="datos">${datos}</div>
+      <div class="precio"><b>${e(d.precio)}</b><i>${d.formato === 'c' ? 'Desliza →' : ''}</i></div></div>`;
+  } else if (d.modo === 'foto') {
+    L.innerHTML = `<img class="foto" src="${d.foto}">
+      <div class="velo" style="background:linear-gradient(180deg,rgba(11,11,12,.35) 0%,rgba(11,11,12,0) 16%,rgba(11,11,12,0) 72%,rgba(11,11,12,.7) 100%)"></div>
+      ${d.formato === 'c' ? `<div class="cuenta">${d.n}/${d.total}</div>` : ''}
+      <div class="marca"><img src="${LOGO}"><em>${e(d.nombre)} · ${e(d.precio)}</em></div>`;
+  } else {
+    const puntos = (d.puntos.length ? d.puntos : d.datos).slice(0, 4).map(x => `<li>${e(x)}</li>`).join('');
+    L.innerHTML = `<img class="foto" src="${d.foto}" style="filter:blur(28px) brightness(.32);transform:scale(1.15)">
+      <div class="cierre"><img class="logo" src="${LOGO}">
+        <div class="ceja">${e(d.lugar)}</div><h2>${e(d.nombre)}</h2><div class="pv">${e(d.precio)}</div>
+        <ul>${puntos}</ul>
+        <div class="boton"><b>Más fotos en ${e(d.web)}</b><span>¿Quieres verlo? WhatsApp ${e(d.wa)}</span></div>
+        <div class="ref">REF. ${e(d.ref)}</div></div>`;
+  }
+  return Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; })));
+};
+</script></body></html>
