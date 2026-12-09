@@ -53,16 +53,27 @@ h1{font-size:88px;line-height:1.05;font-weight:600;letter-spacing:-.03em;color:v
 .boton.dos{background:rgba(255,255,255,.14)}
 .v .boton{font-size:34px}
 .ref{margin-top:40px;font-size:24px;color:var(--tinta-2)}
+/* portada en claro (prueba): foto arriba, texto en tinta sobre blanco */
+.claro .foto.arriba{height:62%}
+.claro .panel{position:absolute;left:0;right:0;bottom:0;height:38%;background:#fff;color:#1d1d1f;padding:44px 72px}
+.claro .panel .ceja{color:#6e6e73}.claro .panel h1{color:#1d1d1f;font-size:76px}
+.claro .panel .pildora{background:#f5f5f7;color:#1d1d1f;backdrop-filter:none}
+.claro .panel .precio{margin-top:26px}.claro .panel .precio b{font-size:80px;color:#1d1d1f}
 </style></head>
 <body class="c"><div id="lienzo"></div>
 <script>
 const NOMBRE = '../../assets/img/propitae-blanco.svg';  // «Propitae» escrito, el mismo de la web y la Biblioteca
 const e = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 window.pintar = d => {
-  document.body.className = d.formato;
+  document.body.className = d.formato + (d.tema === 'claro' ? ' claro' : '');
   const L = document.getElementById('lienzo');
   const datos = d.datos.map(x => `<span class="pildora">${e(x)}</span>`).join('');
-  if (d.modo === 'portada') {
+  if (d.modo === 'portada' && d.tema === 'claro') {
+    L.innerHTML = `<img class="foto arriba" src="${d.foto}">
+      <img class="nombre" src="${NOMBRE}" alt="Propitae"><span class="pildora chip">${d.inquilino ? 'Para invertir' : 'En venta'}</span>
+      <div class="panel"><div class="ceja">${e(d.lugar)}</div><h1>${e(d.nombre)}.</h1>
+      <div class="datos">${datos}</div><div class="precio"><b>${e(d.precio)}</b><i>Desliza ›</i></div></div>`;
+  } else if (d.modo === 'portada') {
     L.innerHTML = `<img class="foto" src="${d.foto}">
       <div class="velo" style="background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 20%,rgba(0,0,0,0) 40%,rgba(0,0,0,.78) 70%,rgba(0,0,0,.94) 100%)"></div>
       <img class="nombre" src="${NOMBRE}" alt="Propitae"><span class="pildora chip">${d.inquilino ? 'Para invertir' : 'En venta'}</span>
