@@ -150,7 +150,7 @@ def pastillas(i):
     p = []
     if i.get('superficie'): p.append(f"{num(i['superficie'])} m²")
     if i.get('habitaciones'): p.append(f"{i['habitaciones']} hab.")
-    if i.get('banos'): p.append(f"{i['banos']} baños")
+    if i.get('banos'): p.append(f"{i['banos']} {'baño' if i['banos'] == 1 else 'baños'}")
     if i.get('parcela'): p.append(f"Parcela {num(i['parcela'])} m²")
     return p
 
@@ -180,10 +180,10 @@ def ficha_inmueble(i, todos):
     titulo = f"{i['titulo_seo']} | Propitae"
     fotos = i['fotos']
     base = f"fotos/"
-    msg = f"Hola, me interesa la {i['titulo'].lower()} (ref. {i['ref']}) que he visto en propitae.es. ¿Podemos concertar una visita?"
+    msg = f"Hola, me interesa {i.get('articulo', 'la')} {i['titulo'][:1].lower() + i['titulo'][1:]} (ref. {i['ref']}) que he visto en propitae.es. ¿Podemos concertar una visita?"
     wa = f"https://wa.me/{WA}?text=" + re.sub(r'[^A-Za-z0-9\-_.~]', lambda m: ''.join(f'%{b:02X}' for b in m.group(0).encode()), msg)
     datos_tabla = [('Precio', eur(i['precio'])), ('Precio por m²', f"{num(round(i['precio'] / i['superficie']))} €/m²"),
-                   ('Superficie construida', f"{num(i['superficie'])} m²"), ('Parcela', f"{num(i['parcela'])} m²" if i.get('parcela') else None),
+                   ('Superficie construida', f"{num(i['superficie'])} m²"), ('Superficie útil', f"{num(i['superficie_util'])} m²" if i.get('superficie_util') else None), ('Planta', i.get('planta')), ('Parcela', f"{num(i['parcela'])} m²" if i.get('parcela') else None),
                    ('Habitaciones', i.get('habitaciones')), ('Baños', i.get('banos')), ('Año de construcción', i.get('ano')),
                    ('Estado de conservación', i.get('conservacion')), ('Certificado energético', i.get('certificado')),
                    ('Orientación', i.get('orientacion')), ('IBI', f"{num(i['ibi_anual'])} €/año" if i.get('ibi_anual') else None),
@@ -240,28 +240,28 @@ def ficha_inmueble(i, todos):
 <ul class="ficha-datos">
 <li>{svg('m2')}<b>{num(i['superficie'])} m²</b> construidos</li>
 {f"<li>{svg('parcela')}<b>{num(i['parcela'])} m²</b> de parcela</li>" if i.get('parcela') else ''}
-<li>{svg('hab')}<b>{i['habitaciones']}</b> habitaciones</li>
-<li>{svg('bano')}<b>{i['banos']}</b> baños</li>
+{f"<li>{svg('hab')}<b>{i['habitaciones']}</b> habitaciones</li>" if i.get('habitaciones') else ''}
+{f"<li>{svg('bano')}<b>{i['banos']}</b> {'baño' if i['banos'] == 1 else 'baños'}</li>" if i.get('banos') else ''}
 {f"<li>{svg('ano')}Construida en <b>{i['ano']}</b></li>" if i.get('ano') else ''}
 </ul>
 <div class="ficha-cuerpo">
 <div>
-<section class="ficha-bloque rv"><h2>La casa</h2>
+<section class="ficha-bloque rv"><h2>{E(i.get('nombre_bloque', 'La casa'))}</h2>
 <p class="entrada">{E(i['entrada'])}</p>
 {''.join(f'<p>{E(p)}</p>' for p in i['descripcion'])}
 </section>
-<section class="ficha-bloque rv"><h2>Lo que la hace <span class="serif">única</span></h2>
+<section class="ficha-bloque rv"><h2>Lo que {i.get('pronombre', 'la')} hace <span class="serif">{'único' if i.get('pronombre') == 'lo' else 'única'}</span></h2>
 <ul class="rasgos">{''.join(f'<li><b>{E(a)}</b><span>{E(b)}</span></li>' for a, b in i['rasgos'])}</ul>
 </section>
 <section class="ficha-bloque rv"><h2>Ficha <span class="serif">técnica</span></h2>
 <table class="tabla-ficha"><tbody>{tabla}</tbody></table>
 <ul class="comodidades">{''.join(f'<li>{E(c)}</li>' for c in i.get('comodidades', []))}</ul>
 </section>
-{f"""<section class="ficha-bloque rv"><h2>Imagina tu vida <span class="serif">aquí</span></h2>
+{f"""<section class="ficha-bloque rv"><h2>{E(i['potencial_titulo']) if i.get('potencial_titulo') else 'Imagina tu vida <span class="serif">aquí</span>'}</h2>
 <ul class="rasgos">{''.join(f'<li><b>{E(a)}</b><span>{E(b)}</span></li>' for a, b in i['potencial'])}</ul>
 </section>""" if i.get('potencial') else ''}
 <section class="ficha-bloque rv"><h2>Cómo <span class="serif">trabajamos</span></h2>
-<p>Cuando haya un acuerdo, comprador y propietario os sentáis en la misma mesa para hablar de la casa. Las arras van a la cuenta del propietario, con un contrato revisado por los abogados de Huspy.</p>
+<p>Cuando haya un acuerdo, comprador y propietario os sentáis en la misma mesa para hablar del inmueble. Las arras van a la cuenta del propietario, con un contrato revisado por los abogados de Huspy.</p>
 <p>Si necesitas hipoteca, estudiamos tu caso a fondo y comparamos ofertas de varios bancos antes de que des el paso.</p>
 </section>
 </div>
@@ -272,7 +272,7 @@ def ficha_inmueble(i, todos):
 <a class="btn btn-wa btn-bloque" href="{E(wa)}" target="_blank" rel="noopener noreferrer">{SVG_WA.replace('width="26" height="26"', 'width="20" height="20"')}Pedir visita por WhatsApp</a>
 <a class="btn btn-negro btn-bloque" href="tel:+{WA}">{svg('tel')}Llamar: 665 288 919</a>
 {f'<a class="btn btn-borde btn-bloque" href="{E(i["dossier"])}" target="_blank" rel="noopener">{svg("pdf")}Descargar el dosier</a>' if i.get('dossier') else ''}
-<div class="asesores"><img src="{rel(d)}assets/img/wilson.webp" alt="" width="48" height="48" loading="lazy"><img src="{rel(d)}assets/img/alexandra.webp" alt="" width="48" height="48" loading="lazy"><span><b>Wilson y Alexandra</b><br>Te la enseñamos cuando mejor te venga.</span></div>
+<div class="asesores"><img src="{rel(d)}assets/img/wilson.webp" alt="" width="48" height="48" loading="lazy"><img src="{rel(d)}assets/img/alexandra.webp" alt="" width="48" height="48" loading="lazy"><span><b>Wilson y Alexandra</b><br>Te {i.get('pronombre', 'la')} enseñamos cuando mejor te venga.</span></div>
 </div>
 <div class="caja-financiar"><b>¿Necesitas financiación?</b>Estudio gratuito de tu capacidad de compra y comparación de ofertas de varios bancos. <a href="{rel(d)}financiacion/">Cómo te ayudamos</a></div>
 </aside>

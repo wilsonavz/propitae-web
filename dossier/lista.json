@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "Local comercial en Alcalá de Henares",
+    "zona": "Centro Comercial El Val · Alcalá de Henares, Madrid",
+    "precio": "85.000 €",
+    "archivo": "Local-comercial-en-venta-en-Alcala-de-Henares-PROPITAE.pdf",
+    "portada": "portadas/Local-comercial-en-venta-en-Alcala-de-Henares-PROPITAE.jpg",
+    "estado": "En venta",
+    "fecha": "2026-12-09"
+  },
+  {
     "titulo": "Chalet adosado en San Fernando de Henares",
     "zona": "Parque Henares · San Fernando de Henares, Madrid",
     "precio": "699.900 €",

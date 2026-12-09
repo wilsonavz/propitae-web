@@ -21,7 +21,7 @@ CSS = '/assets/css/propitae.css?v=20261206b'  # una sola hoja propia (tools/esti
 # hojas y letras del diseño anterior que ya no carga ninguna página
 RE_VIEJO = re.compile(r'\s*<link rel="(?:stylesheet|preload)" href="[^"]*(?:base|extras|captacion|marco|puente|fonts|propitae)\.css[^"]*">'
                       r'|\s*<link rel="preload" href="[^"]*/fonts/[^"]*"[^>]*>'
-                      r'|\s*<link rel="stylesheet" href="https://biblioteca\.clickia\.io/v1/biblioteca\.css">')
+                      r'|\s*<link rel="stylesheet" href="https://biblioteca\.clickia\.io/v1/biblioteca\.css[^"]*">')
 RE_EM_TITULAR = re.compile(r'(<h[12][^>]*>)(.*?)(</h[12]>)', re.S)
 
 # qué entrada del menú se marca en cada sección
