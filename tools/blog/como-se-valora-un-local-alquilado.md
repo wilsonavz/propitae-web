@@ -8,7 +8,7 @@
   "autor": "wilson",
   "fecha": "2026-11-14",
   "claves": ["valorar local alquilado", "vender local con inquilino", "capitalización de rentas", "rentabilidad local comercial"],
-  "lugares": ["Torrejón de Ardoz", "Corredor del Henares"],
+  "lugares": ["Madrid"],
   "respuesta": "Un local alquilado se valora sobre todo por <strong>capitalización de la renta</strong>: renta neta anual dividida entre la rentabilidad que exige el comprador. Un local que deja 12.000 € netos al año vale unos 200.000 € para un inversor que pide un 6 %, y unos 150.000 € para uno que pide un 8 %. Por eso el precio depende tanto del contrato y del inquilino como del propio local.",
   "faq": [
     ["¿Qué rentabilidad pide un inversor por un local?", "Depende de la zona, del inquilino y del contrato. Un local en calle principal con un inquilino solvente y un contrato largo se paga con rentabilidades más bajas (es decir, a más precio) que uno en una calle secundaria o con el contrato a punto de vencer."],

@@ -162,8 +162,8 @@ def dimensiones(ruta):
 
 AREAS = {'Madrid': 'Madrid capital',
          'San Sebastián de los Reyes': 'Zona norte', 'Tres Cantos': 'Zona norte', 'Alcobendas': 'Zona norte', 'Colmenar Viejo': 'Zona norte',
-         'Alcalá de Henares': 'Corredor del Henares', 'San Fernando de Henares': 'Corredor del Henares', 'Coslada': 'Corredor del Henares',
-         'Torrejón de Ardoz': 'Corredor del Henares', 'Meco': 'Corredor del Henares', 'Azuqueca de Henares': 'Corredor del Henares',
+         'Alcalá de Henares': 'Zona este', 'San Fernando de Henares': 'Zona este', 'Coslada': 'Zona este',
+         'Torrejón de Ardoz': 'Zona este', 'Meco': 'Zona este', 'Azuqueca de Henares': 'Zona este',
          'Pioz': 'Guadalajara', 'Guadalajara': 'Guadalajara'}
 
 
@@ -323,7 +323,7 @@ def catalogo():
              + ''.join(f'<li><a href="#" data-filtro="{slug(m)}">{E(m)}</a></li>' for m in orden) + '</ul>') if len(orden) > 1 else ''
     total = sum(zonas.values())
     h = cabeza(d, 'Pisos y casas en venta en Madrid | Propitae',
-               f'{total} pisos, áticos y casas en venta en Madrid capital y la Comunidad de Madrid, con fotos, ficha técnica y precio. Te los enseñamos y te ayudamos con la hipoteca.',
+               f'{total} pisos, áticos y casas en venta en Madrid, con fotos, ficha técnica y precio. Te los enseñamos y te ayudamos con la hipoteca.',
                '/inmuebles/', robots='index, follow, max-image-preview:large' if indexar else 'noindex, follow', datos=[lista, migas(mig)])
     h += cabecera(d, 'inmuebles')
     h += f'''<main id="contenido">
@@ -449,8 +449,8 @@ def blog():
     blogld = {'@context': 'https://schema.org', '@type': 'Blog', '@id': WEB + '/blog/#blog', 'name': 'Blog de Propitae', 'url': WEB + '/blog/',
               'inLanguage': 'es-ES', 'publisher': {'@id': WEB + '/#organizacion'},
               'blogPost': [{'@type': 'BlogPosting', 'headline': a['titulo'], 'url': f"{WEB}/blog/{a['slug']}/", 'datePublished': a['fecha']} for a in arts]}
-    h = cabeza(d, 'Blog inmobiliario de Torrejón y el Corredor del Henares | Propitae',
-               'Guías claras para vender, comprar, financiar e invertir en vivienda en Torrejón de Ardoz, el Corredor del Henares y Madrid, con datos y fuentes.',
+    h = cabeza(d, 'Blog inmobiliario de Madrid | Propitae',
+               'Guías claras para vender, comprar, financiar e invertir en vivienda en Madrid, con datos y fuentes.',
                '/blog/', datos=[blogld, migas(mig)])
     h += cabecera(d, 'blog')
     chips = '<ul class="chips" aria-label="Categorías"><li><a href="#" data-filtro="" aria-current="true">Todos</a></li>' + ''.join(f'<li><a href="#" data-filtro="{slug(c)}">{E(c)}</a></li>' for c in cats) + '</ul>'
@@ -460,7 +460,7 @@ def blog():
 {migas_html(mig, d)}
 <p class="eyebrow">Blog</p>
 <h1>Guías para decidir <span class="serif">con datos.</span></h1>
-<p class="lead">Vender, comprar, hipotecas e inversión en Torrejón, el Corredor del Henares y Madrid. Respuestas claras, con cifras y fuentes.</p>
+<p class="lead">Vender, comprar, hipotecas e inversión en Madrid. Respuestas claras, con cifras y fuentes.</p>
 </div>
 </section>
 <section class="wrap seccion" style="display:flex;flex-direction:column;gap:32px">

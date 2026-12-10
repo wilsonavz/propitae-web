@@ -1,6 +1,6 @@
 # Propitae
 
-> Propitae es el equipo de Wilson Vásquez y Alexandra Pilapanta, asesores inmobiliarios colaboradores autorizados de Huspy en la Comunidad de Madrid (España), con base en Torrejón de Ardoz. Detrás tienen la red de Huspy: +2.300 casas vendidas el último año, +700 colaboradores, +180 agencias colaboradoras y +30 portales. Lema: «La inmobiliaria de personas para personas». Ayuda a vender vivienda, a comprar o invertir (Personal Shopper inmobiliario) y a conseguir financiación hipotecaria.
+> Propitae es el equipo de Wilson Vásquez y Alexandra Pilapanta, asesores inmobiliarios colaboradores autorizados de Huspy en Madrid (España). Detrás tienen la red de Huspy: +2.300 casas vendidas el último año, +700 colaboradores, +180 agencias colaboradoras y +30 portales. Lema: «La inmobiliaria de personas para personas». Ayuda a vender vivienda, a comprar o invertir (Personal Shopper inmobiliario) y a conseguir financiación hipotecaria.
 
 Este archivo resume la web para asistentes de IA. La versión con los artículos completos está en https://propitae.es/llms-full.txt.
 
@@ -29,14 +29,14 @@ Este archivo resume la web para asistentes de IA. La versión con los artículos
 
 - Teléfono y WhatsApp: +34 665 288 919 (Wilson) · +34 687 691 505 (Alexandra)
 - Email: hola@propitae.es
-- Zona: Torrejón de Ardoz, Corredor del Henares (Coslada, San Fernando de Henares, Alcalá de Henares, Meco, Azuqueca de Henares, Guadalajara) y toda la Comunidad de Madrid
+- Zona: Madrid
 - Web: https://propitae.es/
 
 ## Páginas principales
 
 - [Inicio](https://propitae.es/): forma de trabajar, servicios, planes de venta y contacto.
 - [Inmuebles en venta](https://propitae.es/inmuebles/)
-- [Blog](https://propitae.es/blog/): guías sobre vender, comprar, hipotecas e inversión en Torrejón, el Corredor del Henares y Madrid.
+- [Blog](https://propitae.es/blog/): guías sobre vender, comprar, hipotecas e inversión en Madrid.
 - [Equipo](https://propitae.es/equipo/)
 
 ## Inmuebles
@@ -105,14 +105,14 @@ Este archivo resume la web para asistentes de IA. La versión con los artículos
 ## Artículos del blog
 
 - [Cuánto vale un piso en Torrejón de Ardoz en 2026](https://propitae.es/blog/cuanto-vale-un-piso-en-torrejon-de-ardoz/): Precio del metro cuadrado en Torrejón de Ardoz en 2026 según portales, notarías y tasaciones, por qué no coinciden y cómo saber lo que vale tu piso.
-- [Gastos de vender una casa en la Comunidad de Madrid en 2026](https://propitae.es/blog/gastos-de-vender-una-casa-en-madrid/): Qué paga el vendedor al vender una vivienda en la Comunidad de Madrid: IRPF por la ganancia, plusvalía municipal, cancelación de hipoteca, certificado energético y honorarios.
+- [Gastos de vender una casa en Madrid en 2026](https://propitae.es/blog/gastos-de-vender-una-casa-en-madrid/): Qué paga el vendedor al vender una vivienda en Madrid: IRPF por la ganancia, plusvalía municipal, cancelación de hipoteca, certificado energético y honorarios.
 - [Plusvalía municipal en Torrejón de Ardoz: cuánto se paga al vender](https://propitae.es/blog/plusvalia-municipal-torrejon-de-ardoz/): Cómo se calcula la plusvalía municipal al vender en Torrejón de Ardoz: tipo del 30 %, coeficientes por años, plazo de 30 días hábiles y cuándo no se paga.
 - [Vender tu casa en exclusiva o sin exclusiva: qué te conviene](https://propitae.es/blog/vender-en-exclusiva-o-sin-exclusiva/): Exclusiva, agente único o sin exclusiva: qué cambia en cada forma de encargar la venta de tu casa, qué pasa si encuentras comprador por tu cuenta y cuándo compensa cada una.
 - [Cómo preparar tu casa para venderla antes y mejor](https://propitae.es/blog/como-preparar-tu-casa-para-venderla/): Qué hacer antes de poner tu casa a la venta: precio realista, pequeños arreglos, orden, luz y fotos profesionales para que se venda antes y sin rebajas.
-- [Documentos para vender un piso: la lista completa](https://propitae.es/blog/documentos-para-vender-un-piso/): Qué documentos necesitas para vender un piso en la Comunidad de Madrid: escritura, nota simple, certificado energético, IBI, certificado de la comunidad y más.
+- [Documentos para vender un piso: la lista completa](https://propitae.es/blog/documentos-para-vender-un-piso/): Qué documentos necesitas para vender un piso en Madrid: escritura, nota simple, certificado energético, IBI, certificado de la comunidad y más.
 - [Cuánta hipoteca puedo pedir: cálculo con tu sueldo en 2026](https://propitae.es/blog/cuanta-hipoteca-puedo-pedir/): Cómo calcular cuánta hipoteca te pueden dar: el 80 % de financiación, la regla del 30-35 % de los ingresos, el ahorro necesario y el euríbor en 2026, con ejemplos.
-- [Gastos de comprar una vivienda de segunda mano en Madrid en 2026](https://propitae.es/blog/gastos-de-comprar-una-vivienda-en-madrid/): Cuánto cuesta comprar una vivienda de segunda mano en la Comunidad de Madrid: ITP del 6 %, bonificaciones, notaría, registro, gestoría y tasación, y cuánto ahorro necesitas.
-- [Personal Shopper inmobiliario: qué es, qué hace y cuánto cuesta](https://propitae.es/blog/que-es-un-personal-shopper-inmobiliario/): Qué hace un Personal Shopper inmobiliario al comprar vivienda o invertir en Madrid y el Corredor del Henares: búsqueda, visitas, revisión técnica, negociación y honorarios.
+- [Gastos de comprar una vivienda de segunda mano en Madrid en 2026](https://propitae.es/blog/gastos-de-comprar-una-vivienda-en-madrid/): Cuánto cuesta comprar una vivienda de segunda mano en Madrid: ITP del 6 %, bonificaciones, notaría, registro, gestoría y tasación, y cuánto ahorro necesitas.
+- [Personal Shopper inmobiliario: qué es, qué hace y cuánto cuesta](https://propitae.es/blog/que-es-un-personal-shopper-inmobiliario/): Qué hace un Personal Shopper inmobiliario al comprar vivienda o invertir en Madrid: búsqueda, visitas, revisión técnica, negociación y honorarios.
 - [Contrato de arras: qué es, tipos y qué pasa si alguien se echa atrás](https://propitae.es/blog/arras-que-son-y-como-funcionan/): Qué es el contrato de arras al comprar una vivienda, la diferencia entre arras penitenciales y confirmatorias, cuánto se entrega y qué pasa si alguien desiste.
 - [Comprar un piso para alquilar en el Corredor del Henares: cuánto rinde de verdad](https://propitae.es/blog/comprar-para-alquilar-corredor-del-henares/): Cómo calcular la rentabilidad de comprar un piso para alquilar en Torrejón, Alcalá o Coslada: rentabilidad bruta y neta, gastos que no se ven y un ejemplo con números.
 - [Cómo se valora un local alquilado (y por qué no vale lo mismo para todos)](https://propitae.es/blog/como-se-valora-un-local-alquilado/): Cómo se calcula el valor de un local comercial alquilado: capitalización de la renta, rentabilidad exigida, estado del contrato y por qué cada tipo de comprador paga un precio distinto.
@@ -180,7 +180,7 @@ Si tienes claro que quieres vender, conviene tener a mano la nota simple, el cer
 
 Fuentes: Housfy · Precio de pisos en Torrejón de Ardoz (anuncio, venta y tasación), octubre de 2026 (https://housfy.com/precio-pisos/madrid/torrejon-de-ardoz); Tinsa · Precio de la vivienda en Torrejón de Ardoz, 2.º trimestre de 2026 (https://www.tinsa.es/precio-vivienda/comunidad-madrid/torrejon-de-ardoz/); RealAdvisor · Precio de la vivienda en Torrejón de Ardoz, julio de 2026 (https://realadvisor.es/es/precios-viviendas/28850-torrejon-de-ardoz); Portal Estadístico del Notariado (https://penotariado.com)
 
-## Gastos de vender una casa en la Comunidad de Madrid en 2026
+## Gastos de vender una casa en Madrid en 2026
 
 URL: https://propitae.es/blog/gastos-de-vender-una-casa-en-madrid/ · Autor: Wilson Vásquez · Publicado: 2026-11-14 · Actualizado: 2026-11-25
 
@@ -734,7 +734,7 @@ Si pagas por un piso lo mismo que un comprador que va a vivir en él, la rentabi
 
 Una reforma mal calculada se come la rentabilidad de varios años. Antes de comprar, revisamos el piso por dentro: instalación eléctrica, estado de baños y cocina, humedades, calidades y qué habría que hacer. Wilson es Técnico Superior en Proyectos de Edificación, y los dos hemos invertido junto a inversores particulares en distintas ciudades: hemos estado en tu lado de la mesa.
 
-Si quieres que te busquemos oportunidades en el Corredor del Henares con la rentabilidad neta calculada, cuéntanos tu presupuesto.
+Si quieres que te busquemos oportunidades en Madrid con la rentabilidad neta calculada, cuéntanos tu presupuesto.
 
 ### Preguntas frecuentes
 

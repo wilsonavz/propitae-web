@@ -2,7 +2,7 @@
   "orden": 6,
   "titulo": "Documentos para vender un piso: la lista completa",
   "titulo_seo": "Documentos para vender un piso en Madrid: lista completa 2026",
-  "descripcion": "Qué documentos necesitas para vender un piso en la Comunidad de Madrid: escritura, nota simple, certificado energético, IBI, certificado de la comunidad y más.",
+  "descripcion": "Qué documentos necesitas para vender un piso en Madrid: escritura, nota simple, certificado energético, IBI, certificado de la comunidad y más.",
   "entradilla": "Tenerlos preparados antes de poner el piso a la venta ahorra semanas y da confianza al comprador. Esta es la lista, ordenada por momentos.",
   "categoria": "Vender",
   "autor": "alexandra",
