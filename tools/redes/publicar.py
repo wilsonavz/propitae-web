@@ -7,6 +7,8 @@ llegado y que aún no está publicado. Así nunca salen varios de golpe.
 
   python3 tools/redes/publicar.py            publica lo que toque
   python3 tools/redes/publicar.py comprobar  solo mira que la llave funciona
+  python3 tools/redes/publicar.py historias  sube a las historias de Instagram las
+        portadas de los destacados (assets/redes/destacados/) que aún no estén subidas
   python3 tools/redes/publicar.py calendario SALIDA/lote-NN AAAA-MM-DD
         añade un lote al calendario a partir de ese día (5 al día) y copia
         las fotos del carrusel a assets/redes/ para que Meta pueda leerlas.
@@ -135,6 +137,26 @@ def facebook(it, pag):
     return llamar(f'/{pag["id"]}/feed', datos, tok)['id']
 
 
+DESTACADOS = ['inmuebles', 'vender', 'comprar', 'financiar', 'nosotros', 'opiniones']
+
+
+def historias(token):
+    pag, ig = cuentas(token)
+    hecho = leer(HECHO, {})
+    ya = hecho.setdefault('_historias', {})
+    for k in DESTACADOS:
+        if k in ya:
+            continue
+        c = llamar(f'/{ig}/media', {'media_type': 'STORIES',
+                                     'image_url': f'{WEB}/assets/redes/destacados/{k}.jpg'}, token)['id']
+        esperar(c, token)
+        ya[k] = llamar(f'/{ig}/media_publish', {'creation_id': c}, token)['id']
+        guardar(HECHO, hecho)
+        print(f'Historia {k} publicada')
+        time.sleep(20)
+    return 0
+
+
 def publicar(solo_comprobar=False):
     token = os.environ.get('META_TOKEN', '').strip()
     if not token:
@@ -142,6 +164,8 @@ def publicar(solo_comprobar=False):
         return 0
     pag, ig = cuentas(token)
     print(f'Página: {pag["name"]} · Instagram conectado')
+    if solo_comprobar == 'historias':
+        return historias(token)
     if solo_comprobar:
         return 0
     cal, hecho = leer(CAL, []), leer(HECHO, {})
@@ -174,4 +198,4 @@ if __name__ == '__main__':
     if a and a[0] == 'calendario':
         calendario(a[1], a[2])
     else:
-        sys.exit(publicar(bool(a and a[0] == 'comprobar')))
+        sys.exit(publicar('historias' if a and a[0] == 'historias' else bool(a and a[0] == 'comprobar')))
