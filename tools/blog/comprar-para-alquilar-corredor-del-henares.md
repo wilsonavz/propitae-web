@@ -66,4 +66,4 @@ Si pagas por un piso lo mismo que un comprador que va a vivir en él, la rentabi
 
 Una reforma mal calculada se come la rentabilidad de varios años. Antes de comprar, revisamos el piso por dentro: instalación eléctrica, estado de baños y cocina, humedades, calidades y qué habría que hacer. Wilson es Técnico Superior en Proyectos de Edificación, y los dos hemos invertido junto a inversores particulares en distintas ciudades: hemos estado en tu lado de la mesa.
 
-Si quieres que te busquemos oportunidades en el Corredor del Henares con la rentabilidad neta calculada, cuéntanos tu presupuesto.
+Si quieres que te busquemos oportunidades en Madrid con la rentabilidad neta calculada, cuéntanos tu presupuesto.

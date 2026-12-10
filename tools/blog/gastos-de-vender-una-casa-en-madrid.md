@@ -1,8 +1,8 @@
 {
   "orden": 2,
-  "titulo": "Gastos de vender una casa en la Comunidad de Madrid en 2026",
+  "titulo": "Gastos de vender una casa en Madrid en 2026",
   "titulo_seo": "Gastos e impuestos de vender una casa en Madrid en 2026",
-  "descripcion": "Qué paga el vendedor al vender una vivienda en la Comunidad de Madrid: IRPF por la ganancia, plusvalía municipal, cancelación de hipoteca, certificado energético y honorarios.",
+  "descripcion": "Qué paga el vendedor al vender una vivienda en Madrid: IRPF por la ganancia, plusvalía municipal, cancelación de hipoteca, certificado energético y honorarios.",
   "entradilla": "Antes de fijar el precio, conviene saber cuánto te va a quedar limpio. Estos son los gastos del vendedor, con cifras de 2026.",
   "categoria": "Vender",
   "autor": "wilson",

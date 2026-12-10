@@ -1,6 +1,6 @@
 # Propitae
 
-> Propitae es el equipo de Wilson Vásquez y Alexandra Pilapanta, asesores inmobiliarios colaboradores autorizados de Huspy en la Comunidad de Madrid (España), con base en Torrejón de Ardoz. Detrás tienen la red de Huspy: +2.300 casas vendidas el último año, +700 colaboradores, +180 agencias colaboradoras y +30 portales. Lema: «La inmobiliaria de personas para personas». Ayuda a vender vivienda, a comprar o invertir (Personal Shopper inmobiliario) y a conseguir financiación hipotecaria.
+> Propitae es el equipo de Wilson Vásquez y Alexandra Pilapanta, asesores inmobiliarios colaboradores autorizados de Huspy en Madrid (España). Detrás tienen la red de Huspy: +2.300 casas vendidas el último año, +700 colaboradores, +180 agencias colaboradoras y +30 portales. Lema: «La inmobiliaria de personas para personas». Ayuda a vender vivienda, a comprar o invertir (Personal Shopper inmobiliario) y a conseguir financiación hipotecaria.
 
 Este archivo resume la web para asistentes de IA. La versión con los artículos completos está en https://propitae.es/llms-full.txt.
 
@@ -29,14 +29,14 @@ Este archivo resume la web para asistentes de IA. La versión con los artículos
 
 - Teléfono y WhatsApp: +34 665 288 919 (Wilson) · +34 687 691 505 (Alexandra)
 - Email: hola@propitae.es
-- Zona: Torrejón de Ardoz, Corredor del Henares (Coslada, San Fernando de Henares, Alcalá de Henares, Meco, Azuqueca de Henares, Guadalajara) y toda la Comunidad de Madrid
+- Zona: Madrid
 - Web: https://propitae.es/
 
 ## Páginas principales
 
 - [Inicio](https://propitae.es/): forma de trabajar, servicios, planes de venta y contacto.
 - [Inmuebles en venta](https://propitae.es/inmuebles/)
-- [Blog](https://propitae.es/blog/): guías sobre vender, comprar, hipotecas e inversión en Torrejón, el Corredor del Henares y Madrid.
+- [Blog](https://propitae.es/blog/): guías sobre vender, comprar, hipotecas e inversión en Madrid.
 - [Equipo](https://propitae.es/equipo/)
 
 ## Inmuebles

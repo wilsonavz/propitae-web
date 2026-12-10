@@ -2,7 +2,7 @@
   "orden": 8,
   "titulo": "Gastos de comprar una vivienda de segunda mano en Madrid en 2026",
   "titulo_seo": "Gastos de comprar vivienda usada en Madrid 2026: ITP y notaría",
-  "descripcion": "Cuánto cuesta comprar una vivienda de segunda mano en la Comunidad de Madrid: ITP del 6 %, bonificaciones, notaría, registro, gestoría y tasación, y cuánto ahorro necesitas.",
+  "descripcion": "Cuánto cuesta comprar una vivienda de segunda mano en Madrid: ITP del 6 %, bonificaciones, notaría, registro, gestoría y tasación, y cuánto ahorro necesitas.",
   "entradilla": "Además del precio, hay que contar impuestos y gastos que el banco no financia. Te los explicamos para que llegues a la notaría sin sorpresas.",
   "categoria": "Comprar",
   "autor": "alexandra",
