@@ -20,6 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # lo último de main, no el commit del momento en que se lanzó (si no, repite publicaciones)
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
@@ -33,4 +35,10 @@ jobs:
           git config user.name "propitae-bot"
           git config user.email "hola@propitae.es"
           git add tools/redes/publicado-meta.json 2>/dev/null || true
-          git diff --cached --quiet || (git commit -m "Redes: publicado" && git pull --rebase -q && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "Redes: publicado"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q && git push && exit 0
+            sleep $((i * 10))
+          done
+          echo "No se pudo guardar lo publicado: apúntalo a mano en tools/redes/publicado-meta.json" && exit 1
