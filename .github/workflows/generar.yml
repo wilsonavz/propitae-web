@@ -9,6 +9,7 @@ on:
       - 'tools/red.py'
       - 'tools/blog/**'
       - 'tools/generar.py'
+      - 'tools/dosier.py'
       - 'tools/llms-base.md'
   workflow_dispatch:
 permissions:
@@ -24,6 +25,8 @@ jobs:
       - run: pip install markdown Pillow
       - name: Fotos de los inmuebles de la red (solo las que falten)
         run: python3 tools/red.py fotos
+      - name: Dosieres en PDF (solo los nuevos o cambiados)
+        run: python3 tools/dosier.py
       - run: python3 tools/generar.py
       - name: Guardar las páginas generadas
         run: |
