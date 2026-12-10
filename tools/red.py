@@ -5,7 +5,7 @@ Una sola fuente: inmuebles/red.json. Cada entrada es un inmueble con sus datos
 tal y como salen de Huspy (sin propietario, sin número de portal, sin coordenadas).
 Este módulo hace dos cosas, siempre solo con lo necesario:
 
-  python3 tools/red.py fotos   → descarga las fotos que falten (6 por inmueble),
+  python3 tools/red.py fotos   → descarga las fotos que falten (hasta 20 por inmueble),
                                   las deja en webp ligero y crea la imagen para
                                   compartir; borra las carpetas de los que se quitan.
   red.fichas()                 → convierte cada entrada en la ficha completa que

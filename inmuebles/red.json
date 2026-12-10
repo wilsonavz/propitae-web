@@ -1,5 +1,5 @@
 {
- "_ayuda": "Inmuebles de la red Huspy que comercializa Propitae. Se publican con la plantilla de tools/generar.py (vía tools/red.py). Nunca: propietario, número de portal, coordenadas, referencia de Huspy ni compañero. La calle solo si el anuncio ya la enseña. Para quitar uno vendido, se borra su bloque. Para añadir, se añade un bloque con una ref nueva.",
+ "_ayuda": "Inmuebles de la red Huspy que comercializa Propitae. Se publican con la plantilla de tools/generar.py (vía tools/red.py). Nunca: propietario, número de portal, coordenadas, referencia de Huspy ni compañero. La calle solo si el anuncio ya la enseña. Para quitar uno vendido, se borra su bloque. Para añadir, se añade un bloque con una ref nueva. «pies»: qué estancia sale en cada foto, en el orden de «fotos» (Salón, Cocina, Dormitorio principal, Baño, Terraza…); con eso el dosier cuenta la visita por estancias.",
  "inmuebles": [
   {
    "ref": "PT-MAD-01",
@@ -59,7 +59,29 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Terraza",
+    "Terraza, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Salón comedor",
+    "Salón comedor, otra vista",
+    "Salón comedor, otra vista",
+    "Recibidor",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Dormitorio principal, otra vista",
+    "Dormitorio principal, otra vista",
+    "Dormitorio principal, otra vista",
+    "Recibidor, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-02",
@@ -115,7 +137,24 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Salón comedor",
+    "Recibidor",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Baño",
+    "Fachada",
+    "Entorno",
+    "Entorno, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-03",
@@ -179,6 +218,28 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Recibidor",
+    "Armarios",
+    "Recibidor, otra vista",
+    "Baño",
+    "Baño, otra vista"
    ]
   },
   {
@@ -243,7 +304,29 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Terraza",
+    "Terraza, otra vista",
+    "Terraza, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Baño",
+    "Recibidor",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Dormitorio principal",
+    "Baño, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Baño, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Salón comedor"
+   ]
   },
   {
    "ref": "PT-MAD-05",
@@ -305,7 +388,29 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón comedor",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Recibidor",
+    "Baño",
+    "Baño, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista"
+   ]
   },
   {
    "ref": "PT-ALC-02",
@@ -367,6 +472,28 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Salón",
+    "Recibidor",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Recibidor, otra vista",
+    "Recibidor, otra vista",
+    "Baño",
+    "Zonas comunes",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Jardín",
+    "Garaje",
+    "Garaje, otra vista",
+    "Entorno"
    ]
   },
   {
@@ -425,6 +552,28 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Cocina",
+    "Recibidor",
+    "Recibidor, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Entorno",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista"
    ]
   },
   {
@@ -479,7 +628,24 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón comedor",
+    "Cocina",
+    "Cocina, otra vista",
+    "Salón, otra vista",
+    "Dormitorio",
+    "Fachada",
+    "Zonas comunes",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista"
+   ]
   },
   {
    "ref": "PT-SSR-02",
@@ -535,7 +701,25 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Cocina",
+    "Cocina, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Dormitorio",
+    "Baño",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Zonas comunes",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista"
+   ]
   },
   {
    "ref": "PT-SSR-03",
@@ -588,7 +772,24 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón comedor",
+    "Cocina",
+    "Cocina, otra vista",
+    "Salón, otra vista",
+    "Dormitorio",
+    "Zonas comunes",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista"
+   ]
   },
   {
    "ref": "PT-SSR-04",
@@ -642,7 +843,24 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Salón, otra vista",
+    "Dormitorio",
+    "Baño",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Fachada",
+    "Zonas comunes",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-07",
@@ -700,7 +918,29 @@
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Recibidor",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Comedor",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-08",
@@ -754,6 +994,28 @@
     "01M344B57KK4YWRSP0BFZ6JKG0",
     "01M344B57A1YFN4NXBCB54CGSP",
     "01M344B57AMFQKWC77GQCFDE72"
+   ],
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Dormitorio principal",
+    "Dormitorio",
+    "Cocina",
+    "Cocina, otra vista",
+    "Salón comedor",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Terraza",
+    "Terraza, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista"
    ]
   },
   {
@@ -808,7 +1070,25 @@
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón comedor",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Baño",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Pasillo",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Armarios",
+    "Zonas comunes",
+    "Zonas comunes, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-10",
@@ -848,6 +1128,13 @@
     "01M2G7SKJH6KJ7NJ52DGNTQTWT",
     "01M2G7SKJHFJ7HBBF53ZZM1AW0",
     "01M2G7SKJH512YGZQNGAWRAA0N"
+   ],
+   "pies": [
+    "Salón",
+    "Dormitorio principal",
+    "Baño",
+    "Pasillo",
+    "Plano"
    ]
   },
   {
@@ -915,6 +1202,28 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Salón",
+    "Salón comedor",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Comedor",
+    "Despacho",
+    "Recibidor",
+    "Despacho, otra vista",
+    "Comedor, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Despacho, otra vista",
+    "Pasillo"
    ]
   },
   {
@@ -977,7 +1286,29 @@
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "ELECTRIC"
-   }
+   },
+   "pies": [
+    "Balcón",
+    "Balcón, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Baño",
+    "Baño, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-13",
@@ -1033,6 +1364,23 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio principal",
+    "Baño",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Plano",
+    "Plano, otra vista",
+    "Vistas",
+    "Vistas, otra vista",
+    "Vistas, otra vista",
+    "Vistas, otra vista"
    ]
   },
   {
@@ -1087,6 +1435,28 @@
    ],
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Piscina",
+    "Piscina, otra vista",
+    "Salón",
+    "Comedor",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón comedor",
+    "Comedor, otra vista",
+    "Salón comedor, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Dormitorio principal",
+    "Baño",
+    "Baño, otra vista",
+    "Armarios",
+    "Baño, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Baño, otra vista"
    ]
   },
   {
@@ -1142,7 +1512,29 @@
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón comedor",
+    "Salón",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio",
+    "Baño",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Sótano",
+    "Sótano, otra vista",
+    "Sótano, otra vista",
+    "Baño, otra vista",
+    "Jardín",
+    "Jardín, otra vista",
+    "Jardín, otra vista",
+    "Jardín, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-14",
@@ -1208,6 +1600,28 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Comedor",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista"
    ]
   },
   {
@@ -1270,6 +1684,28 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Comedor",
+    "Comedor, otra vista",
+    "Salón, otra vista",
+    "Porche",
+    "Porche, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Recibidor",
+    "Baño"
    ]
   },
   {
@@ -1310,7 +1746,16 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "ELECTRIC"
-   }
+   },
+   "pies": [
+    "Cocina",
+    "Dormitorio",
+    "Salón",
+    "Baño",
+    "Entorno",
+    "Entorno, otra vista",
+    "Fachada"
+   ]
   },
   {
    "ref": "PT-MAD-16",
@@ -1349,7 +1794,15 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Cocina",
+    "Cocina, otra vista",
+    "Pasillo",
+    "Fachada",
+    "Fachada, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-17",
@@ -1388,7 +1841,14 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "ELECTRIC"
-   }
+   },
+   "pies": [
+    "Cocina",
+    "Baño",
+    "Pasillo",
+    "Fachada",
+    "Fachada, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-18",
@@ -1449,7 +1909,29 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón comedor",
+    "Salón comedor, otra vista",
+    "Comedor",
+    "Balcón",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-19",
@@ -1488,7 +1970,14 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "ELECTRIC"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Salón, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-20",
@@ -1526,7 +2015,14 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Cocina",
+    "Baño",
+    "Recibidor",
+    "Salón, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-21",
@@ -1563,7 +2059,14 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Cocina",
+    "Cocina, otra vista",
+    "Baño",
+    "Detalle"
+   ]
   },
   {
    "ref": "PT-MAD-22",
@@ -1600,7 +2103,14 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "ELECTRIC"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Cocina",
+    "Baño",
+    "Pasillo"
+   ]
   },
   {
    "ref": "PT-MAD-23",
@@ -1659,6 +2169,28 @@
     "01KX5TJRENRH727HRT9JN93SY1",
     "01KX5TJRENS816MYBXVHCCPJ6Z",
     "01KX5TJRENH841P95WTN1ZGNK8"
+   ],
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Comedor",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Recibidor",
+    "Recibidor, otra vista",
+    "Lavadero"
    ]
   },
   {
@@ -1716,6 +2248,27 @@
     "01KX5S7A2N4ND7QW5HJ53WB3GP",
     "01KX5S7A2NS7SFBPF1H9T6KPZY",
     "01KX5S7A2NQ2EQQMD46DHAECG8"
+   ],
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Comedor",
+    "Cocina",
+    "Cocina, otra vista",
+    "Recibidor",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Dormitorio principal, otra vista",
+    "Dormitorio principal, otra vista",
+    "Baño",
+    "Lavadero",
+    "Baño, otra vista",
+    "Fachada",
+    "Fachada, otra vista",
+    "Fachada, otra vista",
+    "Zonas comunes",
+    "Zonas comunes, otra vista"
    ]
   },
   {
@@ -1775,7 +2328,25 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Cocina",
+    "Comedor",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Comedor, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Recibidor",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Recibidor, otra vista",
+    "Fachada"
+   ]
   },
   {
    "ref": "PT-MAD-26",
@@ -1836,7 +2407,29 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Terraza",
+    "Vistas",
+    "Vistas, otra vista",
+    "Vistas, otra vista",
+    "Terraza, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Pasillo",
+    "Pasillo, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-27",
@@ -1905,6 +2498,26 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Terraza",
+    "Terraza, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Comedor",
+    "Cocina",
+    "Pasillo",
+    "Dormitorio",
+    "Dormitorio principal",
+    "Dormitorio, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Trastero",
+    "Piscina comunitaria",
+    "Jardín comunitario",
+    "Gimnasio",
+    "Plano",
+    "Plano, otra vista"
    ]
   },
   {
@@ -1954,6 +2567,20 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina",
+    "Salón, otra vista",
+    "Dormitorio",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Baño",
+    "Patio",
+    "Patio, otra vista",
+    "Detalle"
    ]
   },
   {
@@ -2011,7 +2638,29 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "ELECTRIC"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Balcón",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Detalle",
+    "Detalle, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Zonas comunes"
+   ]
   },
   {
    "ref": "PT-MAD-29",
@@ -2070,7 +2719,29 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina, otra vista",
+    "Detalle",
+    "Detalle, otra vista",
+    "Detalle, otra vista",
+    "Detalle, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Terraza",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Dormitorio principal, otra vista",
+    "Dormitorio principal, otra vista"
+   ]
   },
   {
    "ref": "PT-SLE-02",
@@ -2130,7 +2801,29 @@
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Vista aérea",
+    "Fachada",
+    "Salón",
+    "Salón, otra vista",
+    "Comedor",
+    "Recibidor",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Recibidor, otra vista",
+    "Recibidor, otra vista",
+    "Recibidor, otra vista",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-30",
@@ -2181,7 +2874,18 @@
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Comedor",
+    "Cocina",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Baño"
+   ]
   },
   {
    "ref": "PT-MAD-31",
@@ -2243,7 +2947,29 @@
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina",
+    "Salón, otra vista",
+    "Cocina, otra vista",
+    "Salón, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Baño"
+   ]
   },
   {
    "ref": "PT-MAD-32",
@@ -2302,7 +3028,29 @@
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Comedor",
+    "Salón comedor",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Cocina",
+    "Comedor, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Dormitorio",
+    "Baño",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista"
+   ]
   },
   {
    "ref": "PT-SLE-03",
@@ -2353,6 +3101,28 @@
     "01KR39XP4YCDRGS4688FE6N94C",
     "01KR39XP4YMY41JM3M9VWENFKW",
     "01KR39XP4WZ1V8FM61NR8N14TM"
+   ],
+   "pies": [
+    "Porche",
+    "Porche, otra vista",
+    "Jardín",
+    "Porche, otra vista",
+    "Porche, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Recibidor",
+    "Pasillo",
+    "Baño",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Lavadero",
+    "Cocina, otra vista",
+    "Baño, otra vista"
    ]
   },
   {
@@ -2398,7 +3168,14 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Jardín",
+    "Jardín, otra vista",
+    "Plano"
+   ]
   },
   {
    "ref": "PT-VCA-02",
@@ -2443,6 +3220,13 @@
     "01KPZPP1EKSFZQYEHRSQFF30Q4",
     "01KPZPP1EKM9HJ66VR98WT2CSN",
     "01KPZPJ1HWPAS7WNS6AM86GC0S"
+   ],
+   "pies": [
+    "Fachada",
+    "Salón",
+    "Fachada, otra vista",
+    "Salón, otra vista",
+    "Plano"
    ]
   },
   {
@@ -2492,6 +3276,28 @@
     "01KR3NXE5RPA9D4HS4VS7NX3GT",
     "01KR3NXE5R3NA0NGH3DVM3MHFV",
     "01KR3NXE5RAVWSAKSYSCBFNZM6"
+   ],
+   "pies": [
+    "Salón",
+    "Despacho",
+    "Despacho, otra vista",
+    "Baño",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Salón, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Pasillo",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Pasillo, otra vista",
+    "Entorno",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista"
    ]
   },
   {
@@ -2541,6 +3347,28 @@
     "01KR3NG97M1BHXZJ7HJADP51AN",
     "01KR3NG97M41KM7436E6TBE0F9",
     "01KR3NG97M8ZWS9FGQ2EMM57DY"
+   ],
+   "pies": [
+    "Salón",
+    "Despacho",
+    "Baño",
+    "Cocina",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Entorno",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista"
    ]
   },
   {
@@ -2605,6 +3433,28 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Balcón",
+    "Balcón, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Recibidor",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Comedor",
+    "Comedor, otra vista",
+    "Comedor, otra vista"
    ]
   },
   {
@@ -2665,7 +3515,29 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Comedor",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Armarios",
+    "Baño, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-35",
@@ -2729,7 +3601,29 @@
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Zonas comunes",
+    "Vista aérea",
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Dormitorio",
+    "Comedor",
+    "Recibidor",
+    "Recibidor, otra vista",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Recibidor, otra vista",
+    "Recibidor, otra vista"
+   ]
   },
   {
    "ref": "PT-TRC-03",
@@ -2780,6 +3674,28 @@
     "01KR3MT547S5THES3Q0MHV7ZVF",
     "01KR3MT547SYZTPAWM5EC27MZF",
     "01KR3MT547G69H3K4T1EJN58XR"
+   ],
+   "pies": [
+    "Salón",
+    "Despacho",
+    "Dormitorio",
+    "Despacho, otra vista",
+    "Baño",
+    "Cocina",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Salón, otra vista",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Entorno",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista"
    ]
   },
   {
@@ -2821,7 +3737,14 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Cocina",
+    "Baño",
+    "Plano"
+   ]
   },
   {
    "ref": "PT-MAD-36",
@@ -2880,6 +3803,28 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Salón comedor",
+    "Salón comedor, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón comedor, otra vista",
+    "Recibidor",
+    "Patio",
+    "Patio, otra vista",
+    "Patio, otra vista",
+    "Lavadero",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón comedor, otra vista",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista"
    ]
   },
   {
@@ -2938,7 +3883,29 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "ELECTRIC"
-   }
+   },
+   "pies": [
+    "Salón comedor",
+    "Salón comedor, otra vista",
+    "Salón",
+    "Cocina",
+    "Cocina, otra vista",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-38",
@@ -2997,7 +3964,29 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Recibidor",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Pasillo",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista"
+   ]
   },
   {
    "ref": "PT-POZ-01",
@@ -3063,6 +4052,28 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Piscina",
+    "Comedor",
+    "Comedor, otra vista",
+    "Salón",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Recibidor",
+    "Recibidor, otra vista",
+    "Recibidor, otra vista",
+    "Recibidor, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista"
    ]
   },
   {
@@ -3124,7 +4135,29 @@
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Comedor",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista"
+   ]
   }
  ]
 }
