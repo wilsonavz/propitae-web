@@ -13,6 +13,7 @@ de cada inmueble, todo lo que hace falta para publicarlo:
 Uso:
   python3 tools/redes/redes.py lote SALIDA [--n 5]      elige los 5 siguientes y genera todo en SALIDA/lote-NN/
   python3 tools/redes/redes.py lote SALIDA --refs PT-MAD-01,PT-COS-01
+  python3 tools/redes/redes.py lote SALIDA --n 20 --privado red-privado.json   por turnos, sin juntar compañeros
   python3 tools/redes/redes.py hecho SALIDA/lote-NN      apunta el lote como publicado (tools/redes/publicados.json)
 
 Reglas: nunca calle ni número, ni ref de Huspy ni compañero. Lo vendido no se genera
@@ -81,12 +82,23 @@ def banda(p):
     return 0 if p < 250_000 else 1 if p < 600_000 else 2 if p < 1_200_000 else 3
 
 
-def elegir(fichas, n, hechos):
-    """Lo nuevo primero; dentro del lote, precios, zonas y tipos distintos."""
+def elegir(fichas, n, hechos, grupos=None):
+    """Lo nuevo primero; dentro del lote, precios, zonas y tipos distintos.
+    Con grupos (ref → compañero, del archivo privado): se va por turnos, un inmueble de cada compañero,
+    para que nunca salgan seguidos ni juntos los de la misma persona."""
     pend = [f for f in fichas if f['ref'] not in hechos]
     if len(pend) < n:  # vuelta completa: empieza otra
         pend = pend + [f for f in sorted(fichas, key=lambda f: hechos.get(f['ref'], '')) if f not in pend]
     pend.sort(key=lambda f: f['fecha'] or '', reverse=True)
+    if grupos:
+        colas = {}
+        for f in pend:
+            colas.setdefault(grupos.get(f['ref'], f['ref']), []).append(f)
+        orden, lote = list(colas.values()), []
+        while len(lote) < n and any(orden):
+            for c in orden:
+                if c and len(lote) < n: lote.append(c.pop(0))
+        return lote
     lote = []
     for estricto in (3, 2, 1, 0):
         for f in pend:
@@ -187,13 +199,16 @@ def video(carpeta):
     subprocess.run(cmd, check=True)
 
 
-def lote(salida, n, refs=None):
+def lote(salida, n, refs=None, privado=None):
     fichas = preparar()
+    grupos = None
+    if privado:  # archivo privado (fuera del repositorio) con el teléfono del compañero de cada ref
+        grupos = {x['ref']: x.get('tel_companero') or x['ref'] for x in json.loads(pathlib.Path(privado).read_text())}
     hechos = json.loads(PUBLICADOS.read_text()) if PUBLICADOS.exists() else {'lotes': [], 'refs': {}}
     if refs:
         elegidos = [f for r in refs for f in fichas if f['ref'] == r]
     else:
-        elegidos = elegir(fichas, n, hechos['refs'])
+        elegidos = elegir(fichas, n, hechos['refs'], grupos)
     num_lote = len(hechos['lotes']) + 1
     dest = pathlib.Path(salida) / f'lote-{num_lote:02d}'
     if dest.exists(): shutil.rmtree(dest)
@@ -227,7 +242,8 @@ if __name__ == '__main__':
     if a and a[0] == 'lote':
         n = int(a[a.index('--n') + 1]) if '--n' in a else 5
         refs = a[a.index('--refs') + 1].split(',') if '--refs' in a else None
-        lote(a[1], n, refs)
+        privado = a[a.index('--privado') + 1] if '--privado' in a else None
+        lote(a[1], n, refs, privado)
     elif a and a[0] == 'hecho':
         # hecho CARPETA_DEL_LOTE  → apunta sus refs como publicadas hoy
         refs = (pathlib.Path(a[1]) / '.refs').read_text().split(',')
