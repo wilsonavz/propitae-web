@@ -1,0 +1,36 @@
+# Publica en Instagram y Facebook de Propitae lo que toca según tools/redes/calendario.json.
+# Cada vuelta publica como mucho un inmueble. La llave va en el secreto META_TOKEN.
+name: Publicar en redes
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+    inputs:
+      solo_comprobar:
+        description: 'Solo comprobar la llave (no publica)'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: redes
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Publicar
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: python3 tools/redes/publicar.py ${{ inputs.solo_comprobar && 'comprobar' || '' }}
+      - name: Apuntar lo publicado
+        if: always()
+        run: |
+          git config user.name "propitae-bot"
+          git config user.email "hola@propitae.es"
+          git add tools/redes/publicado-meta.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Redes: publicado" && git pull --rebase -q && git push)
