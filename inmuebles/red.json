@@ -1,5 +1,5 @@
 {
- "_ayuda": "Inmuebles de la red Huspy que comercializa Propitae. Se publican con la plantilla de tools/generar.py (vía tools/red.py). Nunca: propietario, número de portal, coordenadas, referencia de Huspy ni compañero. La calle solo si el anuncio ya la enseña. Para quitar uno vendido, se borra su bloque. Para añadir, se añade un bloque con una ref nueva.",
+ "_ayuda": "Inmuebles de la red Huspy que comercializa Propitae. Se publican con la plantilla de tools/generar.py (vía tools/red.py). Nunca: propietario, número de portal, coordenadas, referencia de Huspy ni compañero. La calle solo si el anuncio ya la enseña. Para quitar uno vendido, se borra su bloque. Para añadir, se añade un bloque con una ref nueva. «pies»: qué estancia sale en cada foto, en el orden de «fotos» (Salón, Cocina, Dormitorio principal, Baño, Terraza…); con eso el dosier cuenta la visita por estancias.",
  "inmuebles": [
   {
    "ref": "PT-MAD-01",
@@ -40,12 +40,48 @@
     "01M90XSNQ0E939N58QER0CQEFW",
     "01M90XSNQ03PPKVWN8KY7QKEF7",
     "01M90XSNQ09A0ZZVH9PKTA5WPV",
-    "01M90XSNQ0FBD4FD77H5G4EZJB"
+    "01M90XSNQ0FBD4FD77H5G4EZJB",
+    "01M90XSNQ0RW05GKXGH4ZA1YFG",
+    "01M90XSNQ03M4ATH42M99H6DZF",
+    "01M90XSNQ0MYZAXQHJ05EAK38D",
+    "01M90XSNQ01BMW0A1833Q66CHG",
+    "01M90XSNQ0RH1XSD978TK77NE2",
+    "01M90XSNQ0MPEEBXB2K7BFWPDC",
+    "01M90XSNQ00NFADZ82NJQE9BW9",
+    "01M90XSNQ0P7GAV2R0FRAKTE20",
+    "01M90XSNQ0D6YGJF90YJR7MDYH",
+    "01M90XSNQ0VJ19DK7P6R4J71W3",
+    "01M90XSNQ0XS9WAFS8DWMR0HQ6",
+    "01M90XSNQ0S02DZ89AVEHJG6YS",
+    "01M90XSNQ0Y7G8W5SGSSE9A3D0",
+    "01M90XSNQ0B7MM5HKW6MD0KWZT"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Terraza",
+    "Terraza, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Salón comedor",
+    "Salón comedor, otra vista",
+    "Salón comedor, otra vista",
+    "Recibidor",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Dormitorio principal, otra vista",
+    "Dormitorio principal, otra vista",
+    "Dormitorio principal, otra vista",
+    "Recibidor, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-02",
@@ -87,12 +123,38 @@
     "01M90WH6CEA2RMNV0F8S4K4MN8",
     "01M90WH6CEA48Y8A5HVNYE8Z0V",
     "01M90WH6CEDAESNDAFS08QS8RV",
-    "01M90WH6CEVTF6SSPVK6EGJ9VT"
+    "01M90WH6CEVTF6SSPVK6EGJ9VT",
+    "01M90WH6CF4GHT3SQQA0ZPH49P",
+    "01M90WH6CF6AXS897BW83DP5HN",
+    "01M90WH6CFVSH37G8VDFYB5FCQ",
+    "01M90WH6CFXQ0MH63QVYBKJ6BT",
+    "01M90WH6CFZ48GB1B7213XQNHH",
+    "01M90WH6CFT93HP8YGX751H5YD",
+    "01M90XGXH2S7ZQFV730GDSE1YA",
+    "01M90XGXH25E7ESD8JJ4SGFD2V",
+    "01M90XGXH2TY9ZX8T2XAN95SEW"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Salón comedor",
+    "Recibidor",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Baño",
+    "Fachada",
+    "Entorno",
+    "Entorno, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-03",
@@ -134,7 +196,21 @@
     "01M8NZ4RTEGSJAT3PJ509BKXN6",
     "01M8NZ4RTE8XEQ2HF2ZNHT45WG",
     "01M8NZ4RTEVND4CXTQ3EJ6EVX5",
-    "01M8NZ4RTEX4M2TYEMH8SZEYC7"
+    "01M8NZ4RTEX4M2TYEMH8SZEYC7",
+    "01M8NZ4RTEKWWHF5XCKWGVABBD",
+    "01M8NZ4RTEWTCJE724VGQB9H9D",
+    "01M8NZ4RTERBN482528EZHV1MV",
+    "01M8NZ4RTEDTB0ARB3AVTVEZR5",
+    "01M8NZ4RTET2G7QZ08HB1ADSY9",
+    "01M8NZ4RTE8NV57EE71EQFMZ9E",
+    "01M8NZ4RTEWGW2ZHXEA0B22M2B",
+    "01M8NZ4RTE7QKVW7FQH7DHG6GW",
+    "01M8NZ4RTEQBYF7KA7YT22KM4C",
+    "01M8NZ4RTE8G7QVN5WTMR9J61Y",
+    "01M8NZ4RTE4P04RY9BMP19740M",
+    "01M8NZ4RTE5HKZYDVKM2ZNEK0W",
+    "01M8NZ4RTEK94C22M9GC8SZ6KA",
+    "01M8NZ4RTE9965VZXHS1PZ447M"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
@@ -142,6 +218,28 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Recibidor",
+    "Armarios",
+    "Recibidor, otra vista",
+    "Baño",
+    "Baño, otra vista"
    ]
   },
   {
@@ -187,12 +285,48 @@
     "01M64GDE05JF57CEZXVQW8VXTS",
     "01M64GDE056R8T0YQ263N1JF67",
     "01M64GDE0543AAMJV83J0FSR03",
-    "01M64GDE05SY54XN39QY6JGECG"
+    "01M64GDE05SY54XN39QY6JGECG",
+    "01M64GDE05RKXFVJNXW92KNAFM",
+    "01M64GDE054VBJ4TZYYBNXXAPJ",
+    "01M64GDE05G7H9XWT9J56M3CKC",
+    "01M64GDE05VCXBEQ7CTJVTCAK4",
+    "01M64GDE05MXRZPN499A5935ST",
+    "01M64GDE05W2B2HPAE6ZGA7MPM",
+    "01M64GDE05T50CF83CDSQNQENB",
+    "01M64GDE05DQ385W6XAB2M7TDC",
+    "01M64GDE05BD7285SVE9ATK8QR",
+    "01M64GDE05TG3VA1BTQ66ATVDB",
+    "01M64GDE055CX13F9SKVPJF91E",
+    "01M64GDE05D84REQKDCJ6KS457",
+    "01M64GDE059TT079ZAT0PVQWAG",
+    "01M64GDE055FGFH8F4H8PQSXWX"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Terraza",
+    "Terraza, otra vista",
+    "Terraza, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Baño",
+    "Recibidor",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Dormitorio principal",
+    "Baño, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Baño, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Salón comedor"
+   ]
   },
   {
    "ref": "PT-MAD-05",
@@ -235,12 +369,48 @@
     "01M64NVCFZXYWRF1EBFPTW2YSH",
     "01M64NVCFZ4V20YRGC8SDNARQN",
     "01M64NVCFZVBZGM39KSWZS0ABV",
-    "01M64NVCFZWCG7NHW79ZC32CXW"
+    "01M64NVCFZWCG7NHW79ZC32CXW",
+    "01M64NVCFZX6ZV0HM92QCY4HNW",
+    "01M64NVCFZ2ZT15XW5P8S786ZY",
+    "01M64NVCFZ6MTD3FKJGFKGXPVJ",
+    "01M64NVCFZYF056DB6WEZ3RGEF",
+    "01M64NVCFZ7Q48K2GKYWXW563B",
+    "01M64NVCFZT6YF5NF6DVBZGKPP",
+    "01M64NVCFZ16VZ7ACZ1SDQRPBR",
+    "01M64NVCFYCM91T2H7DD1VZXF2",
+    "01M64NVCFY6NWP4YDPP5N7NV97",
+    "01M64NVCFYAD2YG0VDQZY9K922",
+    "01M64NVCFYRM352QCBE05Y3PCH",
+    "01M64NVCFYY0VNGSQE0KYGN6PJ",
+    "01M64NVCFYHHCCRXM6N1T7QSRD",
+    "01M64NVCFYY5GVD2MTC6G64QVV"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón comedor",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Recibidor",
+    "Baño",
+    "Baño, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista"
+   ]
   },
   {
    "ref": "PT-ALC-02",
@@ -280,7 +450,21 @@
     "01M5VW16F6Z1DEXSYDFFXPNSF2",
     "01M5VW16F6RZCV87GAR7XHMRZE",
     "01M5VW16F613HGWZXVZMDM267F",
-    "01M5VW16F6A9PQCSND0WMG1KF2"
+    "01M5VW16F6A9PQCSND0WMG1KF2",
+    "01M5VW16F6HFH4KRPCK23VH33Z",
+    "01M5JT5T80DT2AZCQPDFTR4AST",
+    "01M5JT5T80WHN3M6WB1VQCQQ5K",
+    "01M5JT5T80T7X9M49Z4DSNEZAX",
+    "01M5VW16F6ZPWQKY7VTMGK032M",
+    "01M5VW16F6G3NA2HSVSXXH9FG9",
+    "01M5VW16F6BJ80R1XKXE8QKQ8W",
+    "01M5JT5T80Q8EYGFEWHP36A41C",
+    "01M5JT5T80E65G957A01M0JQGA",
+    "01M5VW16F67JZJNAYQZZWQEY1B",
+    "01M5JT5T808YWRNHDYXY9FSGQA",
+    "01M5JT5T80BM0VGJTKXXGETJG3",
+    "01M5VW16F62Z530S6GT95T2PY9",
+    "01M5VW16F54MS37T0V482EN3G4"
    ],
    "cal": {
     "heatingType": "CENTRALISED",
@@ -288,6 +472,28 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Salón",
+    "Recibidor",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Recibidor, otra vista",
+    "Recibidor, otra vista",
+    "Baño",
+    "Zonas comunes",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Jardín",
+    "Garaje",
+    "Garaje, otra vista",
+    "Entorno"
    ]
   },
   {
@@ -324,7 +530,21 @@
     "01M7A1EE6HWAHQ6G321FYHKETG",
     "01M7A1EE6HDRSBT6YKQYZ5NEPV",
     "01M7A1EE6HSWQVXPVP0FSFDZWA",
-    "01M7A1EE6H9761MS3BX3NBEZX6"
+    "01M7A1EE6H9761MS3BX3NBEZX6",
+    "01M7A1EE6HGEWC1H1A6HNH4Z56",
+    "01M7A1EE6HMPTW7YMWTXCAT2B1",
+    "01M7A1EE6HPVGXY44R95YC7P1Q",
+    "01M7A1EE6HRW4N13Q1645YT6GE",
+    "01M7A1EE6HZYAH99FHVY8QRV6B",
+    "01M7A1EE6HDPBXENVP5YXFPZCJ",
+    "01M7A1EE6H6F8QS0G8577S5TAK",
+    "01M7A1EE6H2S61E7YB06Y8K22T",
+    "01M7A1EE6HQFC660DDJNAY74KY",
+    "01M7A1EE6HX38CPR2FXB4DPSF1",
+    "01M7A1EE6JNG1B3Q0RDFXHXJY9",
+    "01M7A1EE6JX0SWKCR02GKFM74Z",
+    "01M7A1EE6J3YFGZS7D0Q5NX5JS",
+    "01M7A1EE6J6SVVJCQ408SE80B8"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
@@ -332,6 +552,28 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Cocina",
+    "Recibidor",
+    "Recibidor, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Entorno",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista"
    ]
   },
   {
@@ -372,12 +614,38 @@
     "01M52QKTH4CWTX580840T7EW53",
     "01M52QKTH493SRN4Q5W0JS3AJ4",
     "01M52QKTH4G0J7E59GJ563041F",
-    "01M52QKTH4BASKYAX2VPB903Z5"
+    "01M52QKTH4BASKYAX2VPB903Z5",
+    "01M52QKTH48KQK7KGG93WG5EJY",
+    "01M52RGJ20C58T9F2PBBGQNEDQ",
+    "01M52RGJ20SR3SCHJ34DJ8RMG6",
+    "01M52RGJ20CCP49XK4B6SJQ9AQ",
+    "01M52RGJ20Y17WFFSZ6K0DSJ2Z",
+    "01M52RGJ202FMHDMY8ARYDPD2F",
+    "01M52RGJ20EACS7HZWWF9QQ84J",
+    "01M52RGJ20F2K6J75CHD7C37RC",
+    "01M52RGJ20SCT4A20E7E5CYWD0"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón comedor",
+    "Cocina",
+    "Cocina, otra vista",
+    "Salón, otra vista",
+    "Dormitorio",
+    "Fachada",
+    "Zonas comunes",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista"
+   ]
   },
   {
    "ref": "PT-SSR-02",
@@ -418,12 +686,40 @@
     "01M52SJZNEBKMDZ7BJ2YQ3YZ8Y",
     "01M52SJZNEM3QCQEKFPHS0VVWA",
     "01M52SJZNESG5W2ZP7DQEZYKF2",
-    "01M52SJZNE8SFBS0TCPYNMNGER"
+    "01M52SJZNE8SFBS0TCPYNMNGER",
+    "01M52SJZNEG1ZQ3SGQTV5KPQQ2",
+    "01M52SMDCRBQ4DCS0FZ01SD2SB",
+    "01M52SMDCRQC6MRZ0W5B6JNEH7",
+    "01M52SMDCR9S0YEBZDRF9T43TN",
+    "01M52SMDCR4MYDGC44XJPNR6CS",
+    "01M52SMDCR38SGGRHJQ5KYZTKZ",
+    "01M52SMDCRDP1C253D7TFFM3DT",
+    "01M52SMDCR0WWW47CS8SYZBDHD",
+    "01M52SMDCRG14Y69VXPPZKNM87",
+    "01M52SMDCREHYRCC7NWF4YN2PM"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Cocina",
+    "Cocina, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Dormitorio",
+    "Baño",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Zonas comunes",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista"
+   ]
   },
   {
    "ref": "PT-SSR-03",
@@ -462,12 +758,38 @@
     "01M52RKYQH1GJBSDSE845J5Q6E",
     "01M52RKYQH5F6XNY6P9YPV0CKK",
     "01M52RKYQHGS224BC1TDCJZKZB",
-    "01M52RKYQH261YD7GCQVCCCKJA"
+    "01M52RKYQH261YD7GCQVCCCKJA",
+    "01M52RKYQHE58TTSQ982BTXQ63",
+    "01M52RNNA0DM561G3AP2N2Z2W9",
+    "01M52RNNA10DG2J7FZPP17QQPM",
+    "01M52RNNA151QY4WHSC009QC69",
+    "01M52RNNA1W90VCM514R322PK4",
+    "01M52RNNA1XKTCX8Q8PPZQEE0H",
+    "01M52RNNA1R7M3X9JW4JXPYQX0",
+    "01M52RNNA1QT71FYBB2XKD75VQ",
+    "01M52RNNA124WSPS6ZE2YJ69FA"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón comedor",
+    "Cocina",
+    "Cocina, otra vista",
+    "Salón, otra vista",
+    "Dormitorio",
+    "Zonas comunes",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista"
+   ]
   },
   {
    "ref": "PT-SSR-04",
@@ -507,12 +829,38 @@
     "01M52S19NJVZ3NPKWSWRSE0488",
     "01M52S19NJQ89CNBJMCWW8PAN7",
     "01M52S19NJX97PE39KC9M4CA7Z",
-    "01M52S19NJ41T62T92G0C7B0YC"
+    "01M52S19NJ41T62T92G0C7B0YC",
+    "01M52S19NJPPSXDN9QQA7JM4CR",
+    "01M52S2JH2YZJBBEFQ3C1GNMW7",
+    "01M52S2JH23KDBJXMQXSCHCTXK",
+    "01M52S2JH2H6JN60S6STWDA5QB",
+    "01M52S2JH2946PNQT9GMQTGQNP",
+    "01M52S2JH29B700WY4DM6MHQ5F",
+    "01M52S2JH2J36AAR38M24KG0P5",
+    "01M52S2JH2XJA8AXRE6H91MC07",
+    "01M52S2JH295AJJSNX2NQQAKCM"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Salón, otra vista",
+    "Dormitorio",
+    "Baño",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Fachada",
+    "Zonas comunes",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista",
+    "Zonas comunes, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-07",
@@ -551,12 +899,48 @@
     "01M45FRSECHKRZWR1M5T7HFB1B",
     "01M45FRSECK3MF8MRQDKBD2FAC",
     "01M45FRSECENJHWSNQVPXDVGCF",
-    "01M45FRSEC5XWS1WFZMZKHVRW8"
+    "01M45FRSEC5XWS1WFZMZKHVRW8",
+    "01M45FRSECBVBKTZ5F9FJX5YV0",
+    "01M45FRSECEM8ENSDVS1EB8K9T",
+    "01M45FRSECEG7NZ279RK0DJ2DA",
+    "01M45FRSECBHDHE348A9YXVTH6",
+    "01M45FRSEC9DT5SVM7XNPVGBKX",
+    "01M45FRSECM8T0J40PVZFS33AX",
+    "01M45FRSECZVBMFXAJX24SNZBB",
+    "01M45FRSECYCRZT1TB4EJZJTSB",
+    "01M45FRSECZ6K76MQ4ZNS9T3EK",
+    "01M45FRSEC853FT5B80C06D159",
+    "01M45FRSECA2VXT9AEPG28XASD",
+    "01M45FRSEC8P8YEQYST4WH0ZYF",
+    "01M45FRSEC5MVSHB62FSD2B662",
+    "01M45FRSECAZVPN2FD6H8KQ2SR"
    ],
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Recibidor",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Comedor",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-08",
@@ -595,7 +979,43 @@
     "01M36SJJ2NXRX07QVS2F9EXTAA",
     "01M344B5773E03VT5JDRBJ7CKR",
     "01M36SJJ2NBV277QREB9M5S6TR",
-    "01M344B57G6H2NK09EN4G0PVZ8"
+    "01M344B57G6H2NK09EN4G0PVZ8",
+    "01M36SJJ2NYDJEXCW7H6ME2QJ0",
+    "01M344B57FMF7P57QKSB1RG5CJ",
+    "01M344B578PBQA1E6VQ3FFT4DJ",
+    "01M344B579JKQCH8FD90Y09SB6",
+    "01M344B579BVEXR01JYSQHK2SS",
+    "01M344B57ANJN42JQ5E1EET18Q",
+    "01M344B57GD5Z9BMSV621WPA30",
+    "01M344B57JJW0TZG6ZXRY0MTA4",
+    "01M344B57J29G2S3W511DYZQ7Y",
+    "01M344B57KM8YXDZ9ERX9MYDJ8",
+    "01M344B57K5AE5PCCWWATC0RTP",
+    "01M344B57KK4YWRSP0BFZ6JKG0",
+    "01M344B57A1YFN4NXBCB54CGSP",
+    "01M344B57AMFQKWC77GQCFDE72"
+   ],
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Dormitorio principal",
+    "Dormitorio",
+    "Cocina",
+    "Cocina, otra vista",
+    "Salón comedor",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Terraza",
+    "Terraza, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista"
    ]
   },
   {
@@ -635,12 +1055,40 @@
     "01M2GGN72K3EBB8PZ02RRV2Z5R",
     "01M2GGN72K3H49TC55K1XAQQJG",
     "01M2GGN72KFD7EF8TYNM9RTE1Q",
-    "01M2GGN72K19FN1AW1NX7D41F3"
+    "01M2GGN72K19FN1AW1NX7D41F3",
+    "01M2GGN72K0XDRAXR1EG6D71XZ",
+    "01M2GGN72KNYDMNAB2T88NVY3T",
+    "01M2GGN72KEFJQDA7SQ5Y9W1SY",
+    "01M2GGN72KPY1BMYYSHVFZ51QN",
+    "01M2GGN72KSZTKCCDJ8R3Z2HM7",
+    "01M2GGN72KHKYPT2EX055KJMP3",
+    "01M2GGN72KRKDCV1YWCBDXYHM0",
+    "01M2GGN72KG0ATW28PX513546E",
+    "01M2GGN72KKQBV8F1FQFHGJ47Z",
+    "01M2GGN72KKXBAEDQCDWS7RGCJ"
    ],
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón comedor",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Baño",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Pasillo",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Armarios",
+    "Zonas comunes",
+    "Zonas comunes, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-10",
@@ -680,6 +1128,13 @@
     "01M2G7SKJH6KJ7NJ52DGNTQTWT",
     "01M2G7SKJHFJ7HBBF53ZZM1AW0",
     "01M2G7SKJH512YGZQNGAWRAA0N"
+   ],
+   "pies": [
+    "Salón",
+    "Dormitorio principal",
+    "Baño",
+    "Pasillo",
+    "Plano"
    ]
   },
   {
@@ -725,7 +1180,21 @@
     "01M2N4CH4W3CQ7CAATF6SCDFT9",
     "01M2N4CH4WFRW7AK1H0ZMT23G7",
     "01M2N4CH4WQ508SEFXXND0CCBV",
-    "01M2N4CH4WXE8J6WGH0XT9WK8D"
+    "01M2N4CH4WXE8J6WGH0XT9WK8D",
+    "01M2N4CH4WF49AND78K1JNG1N9",
+    "01M2N4CH4WARHX69P2N8JMG55H",
+    "01M2N4CH4W8JPHVNNA4W5B69Q0",
+    "01M2N4CH4WE1YY6Z3DWW3228AS",
+    "01M2N4CH4WJ7SF6FHC1P9VT3Z6",
+    "01M2N4CH4WK2CS6V9CTV5C2GP7",
+    "01M2N4CH4W8FN9DJ6BYYHD55YN",
+    "01M2N4CH4W6929FVF3GAP60FCJ",
+    "01M2N4CH4WW8NYJM7QTH60QSHP",
+    "01M2N4CH4W3730MWH8S6623G5G",
+    "01M2N4CH4XWB1SVG03VC6M39H5",
+    "01M2N4CH4X10Q2FH2T5ZWJ86Z2",
+    "01M2N4CH4W80E6MHT94EPSEJHP",
+    "01M2N4CH4WY6YZRYWK2GCNPZ75"
    ],
    "cal": {
     "heatingType": "CENTRALISED",
@@ -733,6 +1202,28 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Salón",
+    "Salón comedor",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Comedor",
+    "Despacho",
+    "Recibidor",
+    "Despacho, otra vista",
+    "Comedor, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Despacho, otra vista",
+    "Pasillo"
    ]
   },
   {
@@ -776,12 +1267,48 @@
     "01M3BQX2DA2A34QGMNC1N8V870",
     "01M3BQX2DAKSKKG54ZWFM5DAZP",
     "01M3BQX2DA9AJ5NDCM9W4D8NZ5",
-    "01M3BQX2DAV66V99V2ZJY3ZY58"
+    "01M3BQX2DAV66V99V2ZJY3ZY58",
+    "01M3BQX2DAEDKT5J2Q4TERRDDR",
+    "01M3BQX2DAW3NDF7Z59EYA878Y",
+    "01M3BQX2DAD91259AEW4PSRHB2",
+    "01M3BQX2DARSMHC7N9YEJTM5JC",
+    "01M3BQX2DA7AH821265V7W37FE",
+    "01M3BQX2DAE5ANHM4B1DMWG2TN",
+    "01M3BQX2DATE3AXTT69ZQN0BVS",
+    "01M3BQX2DAFTV09HQKCJQ6ZJS9",
+    "01M3BQX2DA815FXGRKQGHY5AEQ",
+    "01M3BQX2DABP5TYRCXA9PFSQHV",
+    "01M3BQX2DAXSWEJWKES1MV6YNK",
+    "01M3BQX2DAY9EXD8JC8EC4RWHT",
+    "01M3BQX2DAZ9MM5A61PTSXBSB1",
+    "01M3BQX2DAGPE0AYW077R60TFA"
    ],
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "ELECTRIC"
-   }
+   },
+   "pies": [
+    "Balcón",
+    "Balcón, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Baño",
+    "Baño, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-13",
@@ -820,7 +1347,16 @@
     "01M5MHN64D364XTNXFC6XW7SCE",
     "01M5MHN63S1F25C77VVCN7ZM8P",
     "01M5MHN64DN6AEPH4ZNEB5V5SK",
-    "01M5MHN6499Y3QDS165RJXWMYS"
+    "01M5MHN6499Y3QDS165RJXWMYS",
+    "01M5MHN65PNKJ4DGEKZ94EFVB6",
+    "01M5MHN64HPW9TXGYVBZQ22PFD",
+    "01M5MHN65QYQYDR2XJ2Y1PZEBQ",
+    "01M5MHN64JTDTETQ2VKH6ZSG83",
+    "01M5MHN65AZDB276T3X0AJZ2XF",
+    "01M5MHN6CPBGECYM173KZ5E39Q",
+    "01M31P9BMAY29K215A1D1C0MDY",
+    "01M31P9BM9YMR2EJNQ7VGK23WH",
+    "01M31P9BM9REQ9YFAVN4FGE1J9"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
@@ -828,6 +1364,23 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio principal",
+    "Baño",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Plano",
+    "Plano, otra vista",
+    "Vistas",
+    "Vistas, otra vista",
+    "Vistas, otra vista",
+    "Vistas, otra vista"
    ]
   },
   {
@@ -864,10 +1417,46 @@
     "01M43FQXWTKQNNFFXRFJFNC5RX",
     "01M43FQXWT2EVAC6GVWG5JGDRW",
     "01M43FQXWTP505TB29XHRP4M5V",
-    "01M43FV9PP0VK4YMWXEFW96HC1"
+    "01M43FV9PP0VK4YMWXEFW96HC1",
+    "01M43FQXWTRZN18N31F975C5D2",
+    "01M43FQXWTME9NJMWG1AWWS1AD",
+    "01M09VX9XXHAQ1YD8YGB79J5FQ",
+    "01M43FQXWTG7FPE199QQPAEERK",
+    "01M43FQXWTG2NM4DT23F34YD06",
+    "01M43FQXWT1FHX718QY0CQ4DGN",
+    "01M43FQXWTVK0E6P2HX2V50874",
+    "01M43FV9PPM4PAKKVCR0G9HW6M",
+    "01M43FQXWT5K4YA61377JY6A71",
+    "01M43FQXWT9PEQ2YFBNX7QEA9X",
+    "01M43FQXWTPDPJSXGA2NN9NVYC",
+    "01M43FQXWT2WYHT7HHAC8C31D2",
+    "01M43FQXWTRRME6TXWCZR2WT07",
+    "01M43FQXWTNSDNRWQQ65JZXQDF"
    ],
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Piscina",
+    "Piscina, otra vista",
+    "Salón",
+    "Comedor",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón comedor",
+    "Comedor, otra vista",
+    "Salón comedor, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Dormitorio principal",
+    "Baño",
+    "Baño, otra vista",
+    "Armarios",
+    "Baño, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Baño, otra vista"
    ]
   },
   {
@@ -904,12 +1493,48 @@
     "01KZB8HQRR2B0J6SSV3W5EDPJ9",
     "01KZB8HQRS0CDH1JKPHMRGX91V",
     "01KZB8HQRSPPJGW9V9T31TE3RP",
-    "01KZB8HQRSFH5YBF5JN0499BF7"
+    "01KZB8HQRSFH5YBF5JN0499BF7",
+    "01KZB8HQRSN7ZAMMK5ZE3CZNZ5",
+    "01KZB8HQRSTMKD8GN80D0EET1F",
+    "01KZB8HQRS5MFM35R1HHQ37C1V",
+    "01KZB8HQRSYR4C1TENVHGD3H24",
+    "01KZB8HQRSG2C0N0BMX1J5F8J2",
+    "01KZB8HQRS5XKHXT97SK2TX94K",
+    "01KZB8HQRSS1V6P01P9E3FE6AW",
+    "01KZB8HQRS94BGCS9KZ07586M5",
+    "01KZB8HQRSWF2ZP80ZGJG7QVT7",
+    "01KZB8HQRSSPA87KT1SS85ZAXP",
+    "01KZB8HQRR2588VPRRNNCVGJXT",
+    "01KZB8HQRRTNB8T50XTPYCZ1SB",
+    "01KZB8HQRRYJBZE2PPWZ2P69NN",
+    "01KZB8HQRR81Q8MWCT3XZ4SEHN"
    ],
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón comedor",
+    "Salón",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio",
+    "Baño",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Sótano",
+    "Sótano, otra vista",
+    "Sótano, otra vista",
+    "Baño, otra vista",
+    "Jardín",
+    "Jardín, otra vista",
+    "Jardín, otra vista",
+    "Jardín, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-14",
@@ -953,7 +1578,21 @@
     "01KY4BS5TFPFKB6ES0PWNCKESX",
     "01KY4BS5TF7Z3R8FJ6C7ZE00CZ",
     "01KY4BS5TFS4CSBMZ3XHFTMSY0",
-    "01KY4BS5TFKN8H1GWZ8V2RSRMM"
+    "01KY4BS5TFKN8H1GWZ8V2RSRMM",
+    "01KY4BS5TFYH6SF6RXBHMQZ8MB",
+    "01KY4BS5TF02ZE34HYT4GKQ0JW",
+    "01KY4BS5TFZD52QQWJT5DW0S8W",
+    "01KY4BS5TFVGZPN4Q7YTXCPGZ7",
+    "01KY4BS5TFZQC1NVCAZRHB6PK8",
+    "01KY4BS5TFZWZP1YT5GFVZ7BR3",
+    "01KY4BS5TFZSY2BXEFDSZM616X",
+    "01KY4BS5TF0CB3XBHDQ32DX3J2",
+    "01KY4BS5TFBB6M9GN12DKZZPNW",
+    "01KY4BS5TFSAP8C5XR6F6KEC8J",
+    "01KY4BS5TFM5P3KBJBJJ9746RY",
+    "01KY4BS5TF4KJE1910H09DJMSA",
+    "01KY4BS5TF6DJYMY5J5T03T1DQ",
+    "01KY4BS5TFVGTH2A48MMNG5HA6"
    ],
    "cal": {
     "heatingType": "CENTRALISED",
@@ -961,6 +1600,28 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Comedor",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista"
    ]
   },
   {
@@ -1001,7 +1662,21 @@
     "01KY4HEFT93BGWSPRNZ4SSA2Z5",
     "01KY4HEFT999W115JKD3A9XSNW",
     "01KY4HEFT9CHWY2Z28VTMZG4ZE",
-    "01KY4HEFT94VAQSPPT5ZDZ18RX"
+    "01KY4HEFT94VAQSPPT5ZDZ18RX",
+    "01KY4HEFT9TAFYEKRXD14ED53P",
+    "01KY4HEFT93Y8QW10ZDR6JE5FF",
+    "01KY4HEFT9AQBF41WB810F5746",
+    "01KY4HEFT9MPA79SBM3DP4FPC7",
+    "01KY4HEFT8AS1QEAW6QP36AF9R",
+    "01KY4HEFT89YZVEWPA13N20ZSG",
+    "01KY4HEFT8DKY4FE495SRJXE0W",
+    "01KY4HEFT8389HH3VRACTQMHFF",
+    "01KY4HEFT8PG5RFFX46K2YP264",
+    "01KY4HEFT874B3JQA5MTC2F4N8",
+    "01KY4HEFT8N08M798KX1SWV11N",
+    "01KY4HEFT8H61ZS17AJK4467BK",
+    "01KY4HEFT94Y85J04KG18WZP6R",
+    "01KY4HEFT7ZJDYWYEQJKARDGT1"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
@@ -1009,6 +1684,28 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Comedor",
+    "Comedor, otra vista",
+    "Salón, otra vista",
+    "Porche",
+    "Porche, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Recibidor",
+    "Baño"
    ]
   },
   {
@@ -1043,12 +1740,22 @@
     "01KXGEWFQAV8W84VSJ5S16QJ54",
     "01KXGEWFQA348FNXWWN7DDAHTZ",
     "01KXGEWFQA4848NJG9FV4DZVX4",
-    "01KXGEWFQATVAF2YNJC7410NDP"
+    "01KXGEWFQATVAF2YNJC7410NDP",
+    "01KXGEWFQAQA94ZSP1JWCRYRZW"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "ELECTRIC"
-   }
+   },
+   "pies": [
+    "Cocina",
+    "Dormitorio",
+    "Salón",
+    "Baño",
+    "Entorno",
+    "Entorno, otra vista",
+    "Fachada"
+   ]
   },
   {
    "ref": "PT-MAD-16",
@@ -1087,7 +1794,15 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Cocina",
+    "Cocina, otra vista",
+    "Pasillo",
+    "Fachada",
+    "Fachada, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-17",
@@ -1126,7 +1841,14 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "ELECTRIC"
-   }
+   },
+   "pies": [
+    "Cocina",
+    "Baño",
+    "Pasillo",
+    "Fachada",
+    "Fachada, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-18",
@@ -1168,12 +1890,48 @@
     "01KXFYR76YPS0RGZJP802VF9VN",
     "01KXFYR76YPZG1YY00Q99J6N1N",
     "01KXFYR76Y6K9FG21H40GS57GQ",
-    "01KXFYR76Y7BCYR4N835BZ3G30"
+    "01KXFYR76Y7BCYR4N835BZ3G30",
+    "01KXFYR76YPHQ0J48Q7Y1VD318",
+    "01KXFYR76YV2HDYHKH76KGYP98",
+    "01KXFYR76Y80CRE1R9FCF90263",
+    "01KXFYR76Y6EYENKF9XW7P98QT",
+    "01KXFYR76YNER2VXYZVTB91NXF",
+    "01KXFYR76Y4R2Z79QN3KYVTHR7",
+    "01KXFYR76Y7BZDE30NMX03EWWW",
+    "01KXFYR76YF6F9RA4CNPWVEDKK",
+    "01KXFYR76YKZSH685B5M8DH6XC",
+    "01KXFYR76YDMN20V68ZTM4PX06",
+    "01KXFYR76Y15X8QDJVXYZNDBZV",
+    "01KXFYR76YHVH0A5N3JKTQAKR3",
+    "01KXFYR76Y7582BJATG1ESJJTT",
+    "01KXFYR76YE2NAF4XREX2RN7D7"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón comedor",
+    "Salón comedor, otra vista",
+    "Comedor",
+    "Balcón",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-19",
@@ -1212,7 +1970,14 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "ELECTRIC"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Salón, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-20",
@@ -1250,7 +2015,14 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Cocina",
+    "Baño",
+    "Recibidor",
+    "Salón, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-21",
@@ -1287,7 +2059,14 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Cocina",
+    "Cocina, otra vista",
+    "Baño",
+    "Detalle"
+   ]
   },
   {
    "ref": "PT-MAD-22",
@@ -1324,7 +2103,14 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "ELECTRIC"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Cocina",
+    "Baño",
+    "Pasillo"
+   ]
   },
   {
    "ref": "PT-MAD-23",
@@ -1368,7 +2154,43 @@
     "01KX5TJRENC44H2FC08G0QFW2W",
     "01KX5TJREN7SV8QJ64TJW54NE4",
     "01KX5TJRENW10MVVGJE15XZF9R",
-    "01KX5TJRENAE9E3HWXS2XM76WY"
+    "01KX5TJRENAE9E3HWXS2XM76WY",
+    "01KX5TJREN09Q9TPP6A264S56S",
+    "01KX5TJREN33NFT5ZZWF5TWCTB",
+    "01KX5TJRENW3HNQHNZNH367VN4",
+    "01KX5TJRENZ5N8R1V4HZPHJGB2",
+    "01KX5TJRENAAZGCC7JS2RAR9R7",
+    "01KX5TJREN7R87MBV8HW0TJNJ5",
+    "01KX5TJRENGAG236HR9SK1E0J2",
+    "01KX5TJREMF70H1H4N9WZJNDW3",
+    "01KX5TJRENNVQK53NHVK9A8CX5",
+    "01KX5TJREMB5ATRS7PPFC0XPGQ",
+    "01KX5TJRENND9TCVBNV0SH5VDM",
+    "01KX5TJRENRH727HRT9JN93SY1",
+    "01KX5TJRENS816MYBXVHCCPJ6Z",
+    "01KX5TJRENH841P95WTN1ZGNK8"
+   ],
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Comedor",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Recibidor",
+    "Recibidor, otra vista",
+    "Lavadero"
    ]
   },
   {
@@ -1412,7 +2234,41 @@
     "01KX5S7A2N07E7V1TBRKN5GTAJ",
     "01KX5S7A2N9XYES32KE7WXBJ60",
     "01KX5S7A2NBC12Z4H71Y72ZSM8",
-    "01KX5S7A2NREW3PCM68YZQ90TD"
+    "01KX5S7A2NREW3PCM68YZQ90TD",
+    "01KX5S7A2NQVW7MXCSR9EJW2JG",
+    "01KX5S7A2NGWD1Y5GWVBPGP1G0",
+    "01KX5S7A2NPWM20KRZ5GKSEF3N",
+    "01KX5S7A2NTHD6DWGW0ZZB7XD1",
+    "01KX5S7A2N5ESAKAXJDMJ46B65",
+    "01KX5S7A2NAE7YVS6YWEQ38F7Z",
+    "01KX5S7A2NTVXFXAWDFC8SW6Y3",
+    "01KX5S7A2N13F7180GVQ1S6W24",
+    "01KX5S7A2NM0P24WNPDCEJHMK2",
+    "01KX5S7A2NCEJ7VB9M52R7WAC2",
+    "01KX5S7A2N4ND7QW5HJ53WB3GP",
+    "01KX5S7A2NS7SFBPF1H9T6KPZY",
+    "01KX5S7A2NQ2EQQMD46DHAECG8"
+   ],
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Comedor",
+    "Cocina",
+    "Cocina, otra vista",
+    "Recibidor",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Dormitorio principal, otra vista",
+    "Dormitorio principal, otra vista",
+    "Baño",
+    "Lavadero",
+    "Baño, otra vista",
+    "Fachada",
+    "Fachada, otra vista",
+    "Fachada, otra vista",
+    "Zonas comunes",
+    "Zonas comunes, otra vista"
    ]
   },
   {
@@ -1457,12 +2313,40 @@
     "01KX5QJBNESSY8V3QH7Z6822X5",
     "01KX5QJBNE75EMDRM8FTYSWQAJ",
     "01KX5QJBNEH8MAJZXQE7H08WZQ",
-    "01KX5QJBNENDDX0PKP2D147AZY"
+    "01KX5QJBNENDDX0PKP2D147AZY",
+    "01KX5QJBNEGYZPMTFHR6MB96A5",
+    "01KX5QJBNEEDEAH4WAMA1WA9TS",
+    "01KX5QJBNE6AV9KBKYD0PF7V2W",
+    "01KX5QJBNENVK8EZPQWQB3WAMW",
+    "01KX5QJBNE05VGZP67MFM5Z13F",
+    "01KX5QJBNEPXDY4HYG0S7M8RBR",
+    "01KX5QJBNEVJVFPA6X68NC02KK",
+    "01KX5QJBNEWF2Y4K6WEVD3D7A5",
+    "01KX5QJBNE3SQBT8Q0TD4KDADC",
+    "01KX5QJBNEWDGF93TFEN9GARJ5"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Cocina",
+    "Comedor",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Comedor, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Recibidor",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Recibidor, otra vista",
+    "Fachada"
+   ]
   },
   {
    "ref": "PT-MAD-26",
@@ -1504,12 +2388,48 @@
     "01KXDZPXCC32JWSKJTXFE40Y8R",
     "01KXDZPXCC82SHV4QV3TB2T77V",
     "01KXDZPXCC8MKQ4H94TJQCEACK",
-    "01KXDZPXCCMK92HYBDTA90DEG3"
+    "01KXDZPXCCMK92HYBDTA90DEG3",
+    "01KXDZPXCC0PNT48JWP0EV1RNR",
+    "01KXDZPXCCB3XD1QMP9G8B40VX",
+    "01KXDZPXCCTC2BQYAVAZAE577F",
+    "01KXDZPXCCVYQ0PGBFAZG8B3EX",
+    "01KXDZPXCCC4WKZWBY7ZGQBA7M",
+    "01KXDZPXCCYTDR4C0DSH8722CH",
+    "01KXDZPXCDQ7G3Z63XMCD826G1",
+    "01KXDZPXCDFVJHMK3AWBB9VNS6",
+    "01KXDZPXCDE83VN7225ZQ9X1B2",
+    "01KXDZPXCD2VRGCR0A7270VR1E",
+    "01KXDZPXCDAD3857QCV7MQTJZD",
+    "01KXDZPXCDQG0WVKHS9WA6N9S7",
+    "01KXDZPXCC68BSY1Y93V7993B9",
+    "01KXDZPXCCAMTPBN8XJPJYZ624"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Terraza",
+    "Vistas",
+    "Vistas, otra vista",
+    "Vistas, otra vista",
+    "Terraza, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Pasillo",
+    "Pasillo, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-27",
@@ -1558,7 +2478,19 @@
     "01KYQ74RJQS9NZEHARP8GEH0R1",
     "01M8VBB3MWCWBJ22V24VBKXWG5",
     "01KYQ74RJQXNF8QRZV8NXGFE2D",
-    "01M8VBB3MWF3SMVVEV7PY9PQH8"
+    "01M8VBB3MWF3SMVVEV7PY9PQH8",
+    "01KYQ74RJQGB7ZK5THVANF1APK",
+    "01KYQ74RJQEGGE4RXJ1YM2TQE9",
+    "01KYQ74RJRDWYA29FAPPVTX4NT",
+    "01KYQ74RJRAMWG3ESBTDPAAZ46",
+    "01KYQ74RJRY3S98QFS75Q36RAH",
+    "01KYQ74RJQ287YEN8FYF5ZZ0Q1",
+    "01KZ8SVGFK03KZGXRNWQ8CZ8Z0",
+    "01KZ8SVGHFQMJD62YFEVXRBKG0",
+    "01KZ8SVGHA2KR11B4E44VFSP2T",
+    "01KZ8SVGJ3NV5PMHFGFVB3BCZZ",
+    "01KZ8SVGHJXMXFPNF88456D5FD",
+    "01KZ8T4DFVJXG545HATAETZH2K"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
@@ -1566,6 +2498,26 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Terraza",
+    "Terraza, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Comedor",
+    "Cocina",
+    "Pasillo",
+    "Dormitorio",
+    "Dormitorio principal",
+    "Dormitorio, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Trastero",
+    "Piscina comunitaria",
+    "Jardín comunitario",
+    "Gimnasio",
+    "Plano",
+    "Plano, otra vista"
    ]
   },
   {
@@ -1601,7 +2553,13 @@
     "01KTYBHY7BTDJPEB2V1HX2SHBR",
     "01KTYBHY7BTBA16M1KQDF3YZMN",
     "01KTYBHY7BYMN1GXS1AJ5RHMGA",
-    "01KV57QE555BV0K1WZX7ME9620"
+    "01KV57QE555BV0K1WZX7ME9620",
+    "01KTYBHY7BG3NHV6WWYXAYH7PA",
+    "01KTYBHY7B0Z667QWHDWV1EEAC",
+    "01KV57RT9C3FZCQNX12TJ9GXK1",
+    "01KV57X0X752MYEZX9V3Y7CSR6",
+    "01KV57ZCZATQ837YDRRVVJF7R6",
+    "01KV581TP8X04K0N8N7G6J08BW"
    ],
    "cal": {
     "heatingType": "CENTRALISED",
@@ -1609,6 +2567,20 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina",
+    "Salón, otra vista",
+    "Dormitorio",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Baño",
+    "Patio",
+    "Patio, otra vista",
+    "Detalle"
    ]
   },
   {
@@ -1647,12 +2619,48 @@
     "01KS2584ZW24RSB39D0RKTYPVQ",
     "01KS2584ZZKWDG2AKES14A901Q",
     "01KS2585433X3K90364JXAKRZ6",
-    "01KS2584YYCCZM2T5Z4RQR74F4"
+    "01KS2584YYCCZM2T5Z4RQR74F4",
+    "01KS2584YSPXJ3GDDM5TREBT92",
+    "01KS25854QAB7SZKJ7ZBDK2Y0D",
+    "01KS258541DJEEDSYC06MG7MWW",
+    "01KS2585429CSGF0B6WFZ7B2Z6",
+    "01KS2584YXERN5CR732DJ50VQ5",
+    "01KS2584X0AG8WVK6HV8M8Z9TM",
+    "01KS2584X3WN3KCBAWF1VH5EDM",
+    "01KS2584YRG4BHDBD7GSG84ZSX",
+    "01KS2584X99VNQ3FM3TT7VCFCF",
+    "01KS258545CCWV0MJNCFPP3YSA",
+    "01KS2585468PX6AB38X02DZZ35",
+    "01KS25854CYMWYENKYAKZ05BAH",
+    "01KS25854PK04JNKRC6N8ZFXA8",
+    "01KS258554RYJB3B2SDCE5C4EC"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "ELECTRIC"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Balcón",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Detalle",
+    "Detalle, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Zonas comunes"
+   ]
   },
   {
    "ref": "PT-MAD-29",
@@ -1692,12 +2700,48 @@
     "01KS21M874P1WPJH4NH0K0JQZY",
     "01KS21M874Q3ARR58PDJPAZKWV",
     "01KS21M874N0ATG8D4T5CXBY37",
-    "01KS21M874Z7RN843C99QYMJYY"
+    "01KS21M874Z7RN843C99QYMJYY",
+    "01KS21M8748V9P0Q4CMHAM56NN",
+    "01KS21M874ZC3Y0H2AXFGGNACQ",
+    "01KS21M87468BJ2PC758N2DSMG",
+    "01KS21M8744QNNTBEZWQG9RQZ8",
+    "01KS21M8744E9RBWAJCRZ40X2J",
+    "01KS21M874KRNYGAAA6C74N8W9",
+    "01KS21M875NNPANA75MQAKF38Z",
+    "01KS21M875TDN3A42340N4JM6J",
+    "01KS21M8750EV8BM9FQJQ3176G",
+    "01KS21M8755ZC5JZTXBADQNAC9",
+    "01KS21M87586M4A49F0YEKZG4X",
+    "01KS21M875FSMY951ZB1V95PH6",
+    "01KS21M8751EZ97G3CBA1KWPJK",
+    "01KS21M875ND2BNFKCQ0RFKZN9"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina, otra vista",
+    "Detalle",
+    "Detalle, otra vista",
+    "Detalle, otra vista",
+    "Detalle, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Terraza",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Dormitorio principal, otra vista",
+    "Dormitorio principal, otra vista"
+   ]
   },
   {
    "ref": "PT-SLE-02",
@@ -1738,12 +2782,48 @@
     "01KSFG2QYBC30E5HKS19A3JZT2",
     "01KSFG2QYBS8WXQ5REQWF6D8SQ",
     "01KSFG2QYBS1HSH5RFNWMMJ8FT",
-    "01KSFG2QYB214N16QMXZV0352B"
+    "01KSFG2QYB214N16QMXZV0352B",
+    "01KSFG2QYBRQPX7CB1AJ63G8AH",
+    "01KSFG2QYBJM0687CS1PXA6W19",
+    "01KSFG2QYBMNV072ZVB49E9J2C",
+    "01KSFG2QYB4VSZ2RGYW9MWWNTH",
+    "01KSFG2QYBV0P6RNEQE8VW2Q8M",
+    "01KSFG2QYBQFM5NZXJHTAJ6QXB",
+    "01KSFG2QYB53BH8JZT1QA2Q288",
+    "01KSFG2QYBRK3DETTYNJBZYFJY",
+    "01KSFG2QYBR4P4CNZS8Z1F5WG3",
+    "01KSFG2QYBTBXPDXDB5REE1SA0",
+    "01KSFG2QYBD0YNH9893ZEZ45KA",
+    "01KSFG2QYBEE8ZD11E37ZNZYX3",
+    "01KSFG2QYBERS9XFTTRR74M3DW",
+    "01KSFG2QYB0ZTTBQH0GV8CRX0T"
    ],
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Vista aérea",
+    "Fachada",
+    "Salón",
+    "Salón, otra vista",
+    "Comedor",
+    "Recibidor",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Recibidor, otra vista",
+    "Recibidor, otra vista",
+    "Recibidor, otra vista",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-30",
@@ -1786,12 +2866,26 @@
     "01KRXQRF840QMMEQEVJCRZVX5H",
     "01KRXQRF84FBP9QRGV6972VEK2",
     "01KRXQRF84A7Q3ZZXPAAMCAZ6H",
-    "01KRXQRF84NBSWG7BS9AMMNX45"
+    "01KRXQRF84NBSWG7BS9AMMNX45",
+    "01KRXQRF847BTFNVD2FJ4BYAV8",
+    "01KRXQRF8433K0GHCYBJWVCXSQ",
+    "01KRXQW0CHX1XPPVCA2ZQWZKQA"
    ],
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Comedor",
+    "Cocina",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Baño"
+   ]
   },
   {
    "ref": "PT-MAD-31",
@@ -1834,12 +2928,48 @@
     "01KRGSYXRZDA7CZ8JJ5SY4YR0P",
     "01KRGSYXRYV962VBV65T2MS5GH",
     "01KRGSYXRYCZCZ7E5H2MCXME2C",
-    "01KRGSYXRY7DBG05EXW8YF9RNX"
+    "01KRGSYXRY7DBG05EXW8YF9RNX",
+    "01KRGSYXRYNFJ0SQ4AHPYE302D",
+    "01KRGSYXRZ7E41SHHVWQRZ4FG0",
+    "01KRGSYXRZ8PH1175KJSCS77QZ",
+    "01KRGSYXS0HP1QQBBF6TTY6RVC",
+    "01KRGSYXS0GKC8A1159V22VVC9",
+    "01KRGSYXRY72311JQ22WRDNSES",
+    "01KRGSYXRYDVXHJEZNYGD1YS0V",
+    "01KRGSYXRYSBXDWR82Z0KWT0EY",
+    "01KRGSYXRYC522MZ825QG9V6S7",
+    "01KRGSYXRYHEGTYFZGCTECPY1X",
+    "01KRGSYXRZSA147MJAMB1GY0YG",
+    "01KRGSYXRZ4108WQM6DS1V2JVQ",
+    "01KRGSYXRZ0ZVQSERRPYZNM51F",
+    "01KRGSYXRZK99NAB01A6M3D4EG"
    ],
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina",
+    "Salón, otra vista",
+    "Cocina, otra vista",
+    "Salón, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Baño"
+   ]
   },
   {
    "ref": "PT-MAD-32",
@@ -1879,12 +3009,48 @@
     "01KQVVP3ARGHVRMSKTE3KE6W16",
     "01KQVVP3AR7K78SR6Y7ZZEP882",
     "01KQVVP3AR7JRH2SMDMVXGHFAP",
-    "01KQVVP3AR3QA2RV8DST2XJ0WZ"
+    "01KQVVP3AR3QA2RV8DST2XJ0WZ",
+    "01KQVVP3ARJHYKD3H3WZY03J1D",
+    "01KQVVP3ARW7ZWPH6CZYG5WN4F",
+    "01KQVVP3ARMMXSRVF7VZSKD8ZK",
+    "01KQVVP3ARVPW121FFHG24JY1X",
+    "01KQVVP3ARV42EZVBA72H03EP5",
+    "01KQVVP3AR14YYVZEVE34Z1VH0",
+    "01KQVVP3ARXC021FRAX3KTXE20",
+    "01KQVVP3ARFEW1BDMHJ9CH75TT",
+    "01KQVVP3ARENB26B6ETGZPAKKT",
+    "01KQVVP3ARRR9ACGQ6ZPXVQKG6",
+    "01KQVVP3ARRSRB2Y0GXHFX12M4",
+    "01KQVVP3AR4ST2P1PPJ3Y2Z50S",
+    "01KQVVP3AR9E5XKC6WKN1V0DYG",
+    "01KQVVP3AR7M0T1SVZ7NGPHBZW"
    ],
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Comedor",
+    "Salón comedor",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Cocina",
+    "Comedor, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Dormitorio",
+    "Baño",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista"
+   ]
   },
   {
    "ref": "PT-SLE-03",
@@ -1920,7 +3086,43 @@
     "01KR39XP52FFD6HXQ14Z3PP07Y",
     "01KR39XP4ZXGCFKH5HQQW0CWGJ",
     "01KR39XP4ZGSD2126EBYHF52FP",
-    "01KR39XP5025KGXDJ853X2AX5E"
+    "01KR39XP5025KGXDJ853X2AX5E",
+    "01KR39XP50G213QZADBQ0F733H",
+    "01KR39XP509VF0X3TZCYFW666H",
+    "01KR39XP50EFPBPJ85XGBCCHMP",
+    "01KR39XP505Y33KPMAM3F12XR7",
+    "01KR39XP50ZQ5NA7YAKTZPE2YF",
+    "01KR39XP4WYRDG4SAJ9R9MFBGD",
+    "01KR39XP4WG6VWK0CNVRZYJKME",
+    "01KR39XP4WTFNV4NKT86JF1YMM",
+    "01KR39XP4XFVY27CQAF9BGH7QK",
+    "01KR39XP4YCDHGTH1FS7KM1E7V",
+    "01KR39XP4Y8V4HXXE2QJEGS8AX",
+    "01KR39XP4YCDRGS4688FE6N94C",
+    "01KR39XP4YMY41JM3M9VWENFKW",
+    "01KR39XP4WZ1V8FM61NR8N14TM"
+   ],
+   "pies": [
+    "Porche",
+    "Porche, otra vista",
+    "Jardín",
+    "Porche, otra vista",
+    "Porche, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Recibidor",
+    "Pasillo",
+    "Baño",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Lavadero",
+    "Cocina, otra vista",
+    "Baño, otra vista"
    ]
   },
   {
@@ -1966,7 +3168,14 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Jardín",
+    "Jardín, otra vista",
+    "Plano"
+   ]
   },
   {
    "ref": "PT-VCA-02",
@@ -2011,6 +3220,13 @@
     "01KPZPP1EKSFZQYEHRSQFF30Q4",
     "01KPZPP1EKM9HJ66VR98WT2CSN",
     "01KPZPJ1HWPAS7WNS6AM86GC0S"
+   ],
+   "pies": [
+    "Fachada",
+    "Salón",
+    "Fachada, otra vista",
+    "Salón, otra vista",
+    "Plano"
    ]
   },
   {
@@ -2045,7 +3261,43 @@
     "01KRNJ34TK4X0F0GRVMBK7CNDC",
     "01KRNJ2AESHYBFCCJYEDGR8KWC",
     "01KR3NXE5RMDMCG3F1VZ3P99TV",
-    "01KR3NXE5RK3BT2MPX2EX3THEJ"
+    "01KR3NXE5RK3BT2MPX2EX3THEJ",
+    "01KR3NXE5RWA3E84VHZ4B326A3",
+    "01KR3NXE5RK04MXDYWY0PDFTJW",
+    "01KR3NXE5R6AV2ZHSVMQYPXNCA",
+    "01KR3NXE5RXXE74FFNW66FFT1D",
+    "01KR3NXE5RR5RGJW59SD4R01H0",
+    "01KR3NXE5R1Q3KGKX07PXQ6GHR",
+    "01KR3NXE5RQ9RX91W6MJ4KBXXY",
+    "01KR3NXE5RVKYP0PK3ZK95ZH60",
+    "01KR3NXE5R3TYD30HF04THX2DV",
+    "01KR3NXE5RC78NTGKXR7CTTGMX",
+    "01KR3NXE5RC5KFBYZMCJNHA1FK",
+    "01KR3NXE5RPA9D4HS4VS7NX3GT",
+    "01KR3NXE5R3NA0NGH3DVM3MHFV",
+    "01KR3NXE5RAVWSAKSYSCBFNZM6"
+   ],
+   "pies": [
+    "Salón",
+    "Despacho",
+    "Despacho, otra vista",
+    "Baño",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Salón, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Pasillo",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Pasillo, otra vista",
+    "Entorno",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista"
    ]
   },
   {
@@ -2080,7 +3332,43 @@
     "01KRNJ61PEK0SW5KZXBAJV4FKE",
     "01KR3NG97M2WCQK62HRWAVR8WR",
     "01KR3NG97MJYNSV2Z9J80JWHWQ",
-    "01KR3NG97MC8Q73T86K5EB1V07"
+    "01KR3NG97MC8Q73T86K5EB1V07",
+    "01KR3NG97MXJZ9ZA767Z7QKRD6",
+    "01KR3NG97M2SQNF015Q0G1YB9M",
+    "01KR3NG97M88MDJR2TSWZJ12AC",
+    "01KR3NG97MGMKYZTVZK3NYWJ36",
+    "01KR3NG97M688WYEM2D76YXNWX",
+    "01KR3NG97MP01VS4BSSM64KHYF",
+    "01KR3NG97MBTK00Q553J49BTJF",
+    "01KR3NG97MPCYDVZS1PYHWX8W9",
+    "01KR3NG97M4FFZSZDG8KW2BJGW",
+    "01KR3NG97MHMRZEA8ANNHXECPR",
+    "01KR3NG97MKC23S8EX5SJSB2R2",
+    "01KR3NG97M1BHXZJ7HJADP51AN",
+    "01KR3NG97M41KM7436E6TBE0F9",
+    "01KR3NG97M8ZWS9FGQ2EMM57DY"
+   ],
+   "pies": [
+    "Salón",
+    "Despacho",
+    "Baño",
+    "Cocina",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Entorno",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista"
    ]
   },
   {
@@ -2123,7 +3411,21 @@
     "01KPB823MEWHD5DF8N7Q20ZMJ9",
     "01KPB823ME3KN7NKK47EGWX9NE",
     "01KPB823MEQ739V24AMBGHVHTX",
-    "01KPB823MEKZHHNBKHYBJZFGND"
+    "01KPB823MEKZHHNBKHYBJZFGND",
+    "01KPB823MFMBHV7PKASXVSBG2R",
+    "01KPB823MF2HDE1AVYP88XHD7A",
+    "01KPB823MFFKTCX7HREMV5YJ6A",
+    "01KPB823MECZ044XRH6BX4XDFR",
+    "01KPB823MF01VTVYH6SRA2CC4Z",
+    "01KPB823METP1MG2SNT3737DY5",
+    "01KPB823MCSDC08ZJYQ9EN13PZ",
+    "01KPB823MCF66BNXCGP5MEHR3X",
+    "01KPB823MC8ABVVA4EZETG1Z07",
+    "01KPB823MCF1DGRPXTWNWJGNMR",
+    "01KPB823MC8T9MVDR9D3BQFF32",
+    "01KPB823MC44W3KEXYJ9PX09S9",
+    "01KPB823MCJBZ8B4K4WCXJ189C",
+    "01KPB823MCN6Z4JVA64NAJRN11"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
@@ -2131,6 +3433,28 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Balcón",
+    "Balcón, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Recibidor",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Comedor",
+    "Comedor, otra vista",
+    "Comedor, otra vista"
    ]
   },
   {
@@ -2172,12 +3496,48 @@
     "01KGJQA5EJRSFNFWAVEAD7HYT3",
     "01KGJQA5EJG7BM9VNAM867VKJ1",
     "01KGJQA5EJ3EGN52H1VQFG5P8F",
-    "01KGJQA5EJGGWM4SWVVBKPHPBJ"
+    "01KGJQA5EJGGWM4SWVVBKPHPBJ",
+    "01KGJQA5EJYJEMWQ22VRT0ZSJ1",
+    "01KGJQA5EJ9TM4BBFDD9KHJ4M7",
+    "01KGJQA5EJ61917PAGJNA7AMCT",
+    "01KGJQA5EKSJ411YB81BKVX1QR",
+    "01KGJQA5EKR7ZEWKCM245TGFKP",
+    "01KGJQA5EKM7DY2290S16Y2K4X",
+    "01KGJQA5EKHCVH8A966XYYT8T6",
+    "01KGJQA5EKA8ESE4H7RZM50TT3",
+    "01KGJQA5EK2SGC1MGDQVVT8J7Z",
+    "01KGJQA5EKK2H4DCSMVR3G9Y5S",
+    "01KGJQA5EKJN8TMBWE0E6TV07G",
+    "01KGJQA5EKV4XJRZC60BP35RJQ",
+    "01KGJQA5EK0ZD4YCR6R6KA2E7B",
+    "01KGJQA5EKY1PPT42VWHJNJC3D"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Comedor",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Armarios",
+    "Baño, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-35",
@@ -2222,12 +3582,48 @@
     "01KHQZ39BX8CAR082VX6Y6FTCQ",
     "01M3VH93FJ952KM4J8Z1ZBBST9",
     "01KHQZ39BX0S9JCX26J8DW3ZQ2",
-    "01M3VH93FJSRP1X0GQ8MAMZ6YC"
+    "01M3VH93FJSRP1X0GQ8MAMZ6YC",
+    "01KHQZ39BZ4XPG8D8V8N0DNGVC",
+    "01M3VH93FJN5S3XCW6NAZNFA36",
+    "01KHQZ39BYY5711DR9FSYWA220",
+    "01M3VH93FJC39MRMFZW113R5AF",
+    "01KHQZ39BZSBRYNT74TN1NC5RD",
+    "01M3VH93FJECZN9JM2075QZ4XK",
+    "01KHQZ39BZ5Y51NNKGSTN50X2W",
+    "01M3VH93FJJCGVNNP1WTG3SE58",
+    "01KHQZ39BZXMAE5Q5GQ77DD62F",
+    "01M3VHQXMBXAVBANWETHF9H5KM",
+    "01KHQZ39BZFKQCHHYVSFPDYN65",
+    "01M3VH93FJH1SQP1QY67ANCTBQ",
+    "01KHQZ39BZ2GDZYS03MAE69QHA",
+    "01M3VH93FJ4422AX36KG2R206Q"
    ],
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Zonas comunes",
+    "Vista aérea",
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Dormitorio",
+    "Comedor",
+    "Recibidor",
+    "Recibidor, otra vista",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Recibidor, otra vista",
+    "Recibidor, otra vista"
+   ]
   },
   {
    "ref": "PT-TRC-03",
@@ -2263,7 +3659,43 @@
     "01KRNJ9B3JNGCAAEEC8BWFG0PN",
     "01KRNJ8G1VW1EV1VSKKNRE1KJV",
     "01KRNJ9GPTBPC6G436X1W810KP",
-    "01KR3MT547FAV0NP8VS0X7VNJQ"
+    "01KR3MT547FAV0NP8VS0X7VNJQ",
+    "01KR3MT546H8YC1JKEESWZM9GJ",
+    "01KR3MT54776V6MXSE6CR608TW",
+    "01KR3MT547FPD8XB66MQMYCZE4",
+    "01KR3MT547NAVJ3MB9Y3Y5ATHV",
+    "01KR3MT547WENNB2FA7R3SBKER",
+    "01KR3MT54734W6H4PN4JWV2HEA",
+    "01KR3MT547Q1Y2G8DGMBEGHEVP",
+    "01KR3MT54716ZD6CXY03PJTN93",
+    "01KR3MT547APJCCJ0B25F6WZ6X",
+    "01KR3MT54718HYEWSF7PQKBF66",
+    "01KR3MT547NA8SRMENKNYT3WBT",
+    "01KR3MT547S5THES3Q0MHV7ZVF",
+    "01KR3MT547SYZTPAWM5EC27MZF",
+    "01KR3MT547G69H3K4T1EJN58XR"
+   ],
+   "pies": [
+    "Salón",
+    "Despacho",
+    "Dormitorio",
+    "Despacho, otra vista",
+    "Baño",
+    "Cocina",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Salón, otra vista",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Entorno",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista",
+    "Entorno, otra vista"
    ]
   },
   {
@@ -2305,7 +3737,14 @@
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Cocina",
+    "Baño",
+    "Plano"
+   ]
   },
   {
    "ref": "PT-MAD-36",
@@ -2342,7 +3781,21 @@
     "01KB6T8B96Q1X4RJVGW8WWB7F0",
     "01KB6T8BGBR45SYBJ9DRT9KS65",
     "01KB6T8BT9H3WQ9E03P3CJ45AG",
-    "01KB6T8PAJK3852NSAPGT1WKGR"
+    "01KB6T8PAJK3852NSAPGT1WKGR",
+    "01KB6T8PQ60B46R21J7V9X25P9",
+    "01KB6T8PZBZFTP26Z864VNCXNX",
+    "01KB6T8Q5S03AQCEXBJSEKFDYT",
+    "01KB6T8QEAHFC6ZQC7YCQSP1PE",
+    "01KB6T8QSJB2EPJZSA2289QHZD",
+    "01KB6T8R0QE53MXAVJK4EH00X5",
+    "01KB6T92H41VP27RN2X7N2M2TD",
+    "01KB6T92WH415WG42TRK4WYNF7",
+    "01KB6T93791EES3CBP9Z3FH0PX",
+    "01KB6T93J3N517KJW3NZA4G8GK",
+    "01KB6T93V1GQJXMP2JCEB059WP",
+    "01KB6T945KW8B8WGSSRCM0FZS1",
+    "01KB6T94FJ2EN2Q33CF1CCS0WX",
+    "01KB6T9ET71TX28F2DNPK11R42"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
@@ -2350,6 +3803,28 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Salón comedor",
+    "Salón comedor, otra vista",
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón comedor, otra vista",
+    "Recibidor",
+    "Patio",
+    "Patio, otra vista",
+    "Patio, otra vista",
+    "Lavadero",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón comedor, otra vista",
+    "Salón, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista"
    ]
   },
   {
@@ -2389,12 +3864,48 @@
     "01KB62Y984HDNV8WAJERKAZM9T",
     "01KB62Y9DFTHR58NM48MWS87D5",
     "01KB62Y9KVZ4128B57WZ7RDDQV",
-    "01KB62Y9RGYQ9Z5M3F26R39BPQ"
+    "01KB62Y9RGYQ9Z5M3F26R39BPQ",
+    "01KB62YKY1B7ZBBFQMXBG0E84V",
+    "01KB62YM6JE50PV6GWVQBX61FB",
+    "01KB62YMBXVRMSV1M3JQFNP7N6",
+    "01KB62YMGSNQGWM56ANEEGJ36G",
+    "01KB62YMNRHVEPF88WV57TZC10",
+    "01KB62YMSZASB5KX4E126ZC6KW",
+    "01KB62YMYF68MDKA0F9NCCKWSC",
+    "01KB62YZ6TB42T285C3JNR68BQ",
+    "01KB62YZCXE30BNHFJC9ZNB4NH",
+    "01KB62YZM8G98R9Y37FSG1XD4C",
+    "01KB62YZSQ9845M5DAP0WJVHW6",
+    "01KB62YZZ49B74TY92CYYQ5BHJ",
+    "01KB62Z04K2XVMRS62QTYB8MBR",
+    "01KB62Z0AAXEXHGX5XTRHPSX5B"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "ELECTRIC"
-   }
+   },
+   "pies": [
+    "Salón comedor",
+    "Salón comedor, otra vista",
+    "Salón",
+    "Cocina",
+    "Cocina, otra vista",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista"
+   ]
   },
   {
    "ref": "PT-MAD-38",
@@ -2434,12 +3945,48 @@
     "01KB4VVYAGQ484917PJ03X8VGX",
     "01KB4VVYN6EYCT2Q7HEH27W42A",
     "01KB4VVYY9GB6CZ967GWSQGR2S",
-    "01KB4VVZ994ZC505M45D1WNC5C"
+    "01KB4VVZ994ZC505M45D1WNC5C",
+    "01KB4VVZJFPBAGEE6KKGP1P7M2",
+    "01KB4VVZTB2CVXFR0343M29JR5",
+    "01KB4VW08NE0SQ5DJGHA8E1JMR",
+    "01KB4VWAJR6QCYYZ6624PPN55R",
+    "01KB4VWAW2FBB0B5TA208CWN4D",
+    "01KB4VWB281DG1ZP66HGS16YVM",
+    "01KB4VWBDT4F6JR63CMAYEPCV3",
+    "01KB4VWBS8P9P5CRKVP6HK0T5X",
+    "01KB4VWBYK7NTP42A2FZP07JNA",
+    "01KB4VWC93JQHGSJJYZDRCZ5HC",
+    "01KB4VWPGD0PRS432FGT7CJS7H",
+    "01KB4VWPTQEVQ0AX3QP5H8VEXH",
+    "01KB4VWQ0DJZWGMYR2AEB4NTHC",
+    "01KB4VWQ7C3J4JHVNDTPTKZ45J"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
     "heatingFuel": "NATURAL_GAS"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Recibidor",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Pasillo",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista"
+   ]
   },
   {
    "ref": "PT-POZ-01",
@@ -2483,7 +4030,21 @@
     "01KAGH3CDE3P2T98RWT82D30YA",
     "01KAGH3PWPPV1FC4M81XT31RRA",
     "01KAGH3Q4DEA9H6RTQH6SF09FD",
-    "01KAGH3QAGFTF16PF5H6P6N121"
+    "01KAGH3QAGFTF16PF5H6P6N121",
+    "01KAGH3QGE5TV5X14M2CMBRRG2",
+    "01KAGH3QR3AHE2BKGAD6NX1RAT",
+    "01KAGH3QYJ0GRVQ1XS1J334H1S",
+    "01KAGH3R6AKHSHY6JND1DRHV63",
+    "01KAGH3RCCHSTEXBA9WNPAJSX4",
+    "01KAGH3RKZQW9YTC7KR9Z6MQZH",
+    "01KAGH3RV7Q0G43J8SF4ZGDS05",
+    "01KAGH3S15GRRA0XT17Y74RHBD",
+    "01KAGH3S8HFHJFMT67DC957R7Z",
+    "01KAGH3SE92FFGTZ84TJEFQRT8",
+    "01KAGH3SKY5A5Q6BWJ68798QHC",
+    "01KAGH3SWQRHD85KNPQZMKX39F",
+    "01KAGH3T3C99MDEX6YHMXA78V2",
+    "01KAGH3TAKAXFCCN6RMBDCAM0X"
    ],
    "cal": {
     "heatingType": "AUTONOMOUS",
@@ -2491,6 +4052,28 @@
    },
    "tags": [
     "EXCLUSIVE"
+   ],
+   "pies": [
+    "Piscina",
+    "Comedor",
+    "Comedor, otra vista",
+    "Salón",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Recibidor",
+    "Recibidor, otra vista",
+    "Recibidor, otra vista",
+    "Recibidor, otra vista",
+    "Cocina",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista",
+    "Cocina, otra vista"
    ]
   },
   {
@@ -2533,12 +4116,48 @@
     "01KAGJYYCKQS15A8S67EVC4X1E",
     "01KAGJYYJ77GCMJDRKC8FEFMFQ",
     "01KAGJYYS70Y9ZB1AC8DYFHDC8",
-    "01KAGJYZ1AMYB8VWG4048JDC5M"
+    "01KAGJYZ1AMYB8VWG4048JDC5M",
+    "01KAGJYZ6NY73DYFW4AXM7Z12X",
+    "01KAGJYZC8PB1SR2G6TW6H7K3Y",
+    "01KAGJYZJ9PCNVFA162K5MKKWR",
+    "01KAGJYZWR7NGKMRZ2JWCEHMKR",
+    "01KAGJZ02W9SCA88C8JN3YRHC7",
+    "01KAGJZE498YW7W8AC6ZP94JHW",
+    "01KAGJZEB8PAB7SNE68JEBJBVF",
+    "01KAGJZEHHP43FXPH1NF1Z09CW",
+    "01KAGJZEQAVMK5EQ8DNMQ51M6Y",
+    "01KAGJZEXZX2D97V7237ERXK3B",
+    "01KAGJZF64Z4S4VQ273RYNCC8W",
+    "01KAGJZFE7KS0H51N7YJNVK6Y9",
+    "01KAGJZFP3XV9R5HPNSB65XQJQ",
+    "01KAGJZFWJD2DK8P56J60BRD8T"
    ],
    "cal": {
     "heatingType": "CENTRALISED",
     "heatingFuel": "HEAT_PUMP"
-   }
+   },
+   "pies": [
+    "Salón",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Salón, otra vista",
+    "Comedor",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Comedor, otra vista",
+    "Dormitorio principal",
+    "Dormitorio principal, otra vista",
+    "Dormitorio",
+    "Dormitorio, otra vista",
+    "Baño",
+    "Baño, otra vista",
+    "Baño, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista",
+    "Dormitorio, otra vista"
+   ]
   }
  ]
 }

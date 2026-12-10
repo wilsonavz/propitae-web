@@ -5,7 +5,7 @@ Una sola fuente: inmuebles/red.json. Cada entrada es un inmueble con sus datos
 tal y como salen de Huspy (sin propietario, sin número de portal, sin coordenadas).
 Este módulo hace dos cosas, siempre solo con lo necesario:
 
-  python3 tools/red.py fotos   → descarga las fotos que falten (6 por inmueble),
+  python3 tools/red.py fotos   → descarga las fotos que falten (hasta 20 por inmueble),
                                   las deja en webp ligero y crea la imagen para
                                   compartir; borra las carpetas de los que se quitan.
   red.fichas()                 → convierte cada entrada en la ficha completa que
@@ -20,7 +20,7 @@ import io, json, pathlib, re, shutil, sys, unicodedata, urllib.request
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 DATOS = RAIZ / 'inmuebles/red.json'
 CDN = 'https://doc-media-cdn.huspy.net/{}?size=LARGE'
-N_FOTOS = 6
+N_FOTOS = 20  # las suficientes para que el dosier cuente la visita por estancias
 MARCA = '.red'  # archivo que marca las carpetas que gestiona este módulo
 
 # ---------------------------------------------------------------- vocabulario
@@ -238,7 +238,9 @@ def ficha(x, n):
     rasgos.append(['Ubicación', f'{barrio}, {muni}.'])
     rasgos = rasgos[:6]
 
-    fotos = [[f'{k + 1:02d}', f'{nombre} en venta en {barrio}: foto {k + 1}'] for k in range(min(N_FOTOS, len(x.get('fotos') or [])))]
+    pies = x.get('pies') or []  # qué estancia es cada foto (lo usa el dosier para contar la visita)
+    fotos = [[f'{k + 1:02d}', pies[k] if k < len(pies) and pies[k] else f'{nombre} en venta en {barrio}: foto {k + 1}']
+             for k in range(min(N_FOTOS, len(x.get('fotos') or [])))]
     return {
         'slug': x['slug'], 'indexar': x.get('indexar', True), 'estado': x.get('estado', 'En venta'),
         'exclusiva': 'EXCLUSIVE' in (x.get('tags') or []), 'ref': x['ref'], 'tipo': nombre,

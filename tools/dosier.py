@@ -15,7 +15,7 @@ import hashlib, html, json, os, pathlib, shutil, subprocess, sys, tempfile
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / 'tools'))
 E = lambda s: html.escape(str(s if s is not None else ''), quote=True)
-VERSION = '2026-12-10b'  # cambia este valor si cambias la plantilla: se rehacen todos
+VERSION = '2026-12-10c'  # cambia este valor si cambias la plantilla: se rehacen todos
 MAX_FOTOS = 24
 BIB = 'https://biblioteca.clickia.io/v1'
 
@@ -131,9 +131,9 @@ OTRAS = ('otras', (), 'Más fotos', 'Cada rincón, de cerca', False)
 
 def capitulo_de(pie):
     """El capítulo lo marca la palabra que aparece antes en el pie: «Jardín con comedor exterior» es exterior,
-    «Salón con salida al exterior» es salón. «Suite» siempre manda."""
+    «Salón con salida al exterior» es salón. «Suite» y «dormitorio principal» siempre mandan."""
     t = pie.lower()
-    if 'suite' in t:
+    if 'suite' in t or 'dormitorio principal' in t:
         return 'suite'
     mejor, pos = 'otras', len(t) + 1
     for clave, palabras, *_ in CAPITULOS:
@@ -145,6 +145,10 @@ def capitulo_de(pie):
 
 
 def mas_de(ante):
+    propios = {'Cocina y recibidor': 'La cocina y la entrada', 'Sala de estar': 'Más rincones para estar', 'Exteriores': 'Más exteriores',
+               'Dormitorio principal': 'Más del dormitorio principal', 'Ocio y garaje': 'Más espacios', 'Más fotos': 'Más rincones'}
+    if ante in propios:
+        return propios[ante]
     a = ante.split(' ', 1)
     return {'El': f'Más del {a[-1]}', 'La': f'Más de la {a[-1]}', 'Los': f'Más {a[-1]}', 'Las': f'Más {a[-1]}'}.get(a[0], f'Más: {ante.lower()}')
 
@@ -157,6 +161,8 @@ def relato(i, usadas):
     for f in i['fotos']:
         if f[0] not in usadas:
             grupos.setdefault(capitulo_de(f[1]), []).append(f)
+    if grupos.get('cocina'):  # la cocina abre su capítulo; el recibidor y el pasillo, después
+        grupos['cocina'].sort(key=lambda f: 'cocina' not in f[1].lower())
     if grupos.get('suite') and grupos.get('banos'):  # el dormitorio principal, con su baño
         grupos['suite'].append(grupos['banos'].pop(0))
     return [(ante, tit, grupos[clave], completa) for clave, _, ante, tit, completa in CAPITULOS + [OTRAS] if grupos.get(clave)]
@@ -257,14 +263,15 @@ def documento(i, solo_portada=False):
     # una foto suelta de un capítulo pequeño se suma a la fila anterior si cabe (el baño, junto al dormitorio).
     plan = []
     for ante, tit, fs, grande in relato(i, usadas):
-        fs = [f for f in fs if f[0] not in usadas][:4 if grande else 3]  # cada estancia, como mucho una página de fotos más
+        fs = [f for f in fs if f[0] not in usadas][:7 if grande else 6]  # cada estancia, como mucho dos páginas de fotos más
         if not fs:
             continue
-        if grande or len(fs) == 1:
+        if grande or len(fs) == 1 or len(fs) >= 5:  # lo que enamora, o una estancia con muchas fotos, abre a toda página
             plan.append(('completa', ante, tit, [fs[0]]))
             fs, tit = fs[1:], mas_de(ante)
-        if fs:
-            plan.append(('fila', ante, tit, fs))
+        trozos = [fs[:2], fs[2:]] if len(fs) == 4 else [fs[k:k + 3] for k in range(0, len(fs), 3)]  # 4 → 2 + 2, 5 → 3 + 2
+        for k, t in enumerate(x for x in trozos if x):
+            plan.append(('fila', ante, tit if k == 0 else mas_de(ante), t))
     hueco = 17 - len(paginas) - 2 - (1 if i.get('potencial') else 0)
     for tipo_, ante, tit, fs in plan[:max(hueco, 0)]:
         usadas.update(f[0] for f in fs)
