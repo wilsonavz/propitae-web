@@ -10,6 +10,10 @@ on:
         description: 'Solo comprobar la llave (no publica)'
         type: boolean
         default: false
+      historias:
+        description: 'Subir las portadas de los destacados a historias'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -28,7 +32,7 @@ jobs:
       - name: Publicar
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
-        run: python3 tools/redes/publicar.py ${{ inputs.solo_comprobar && 'comprobar' || '' }}
+        run: python3 tools/redes/publicar.py ${{ inputs.historias && 'historias' || (inputs.solo_comprobar && 'comprobar' || '') }}
       - name: Apuntar lo publicado
         if: always()
         run: |
