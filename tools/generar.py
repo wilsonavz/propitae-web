@@ -333,7 +333,7 @@ def catalogo():
 {migas_html(mig, d)}
 <p class="eyebrow">Inmuebles</p>
 <h1>Casas en venta <span class="serif">con personas.</span></h1>
-<p class="lead">Pisos y casas en venta en Madrid y alrededores. Te los enseñamos nosotros y te acompañamos hasta la notaría.</p>
+<p class="lead">Pisos y casas en venta en Madrid y alrededores, nuestros y de la red Huspy. Te los enseñamos nosotros y te acompañamos hasta la notaría.</p>
 </div>
 </section>
 <section class="wrap seccion" style="display:flex;flex-direction:column;gap:32px">
