@@ -1,6 +1,9 @@
 # propitae.es
 
-Web estática de Propitae. Se publica con GitHub Pages: no necesita instalar nada ni compilar.
+Web estática de Propitae. Desde el 13/12/2026 la publica Cloudflare (Worker `propitae-web`, solo archivos estáticos, plan gratis): cada push a `main` sale solo (Workers Builds). No necesita instalar nada ni compilar. El repositorio es privado.
+
+- `wrangler.jsonc`: configuración de Cloudflare (404 propio y barras finales como antes).
+- `.assetsignore`: lo que no se publica (`tools/`, `.github/`, este README…).
 
 ## Estructura
 
@@ -24,7 +27,7 @@ Web estática de Propitae. Se publica con GitHub Pages: no necesita instalar nad
 /assets/fonts/             Tipografías Inter Tight e Instrument Serif (licencia OFL)
 /robots.txt  /sitemap.xml  /llms.txt  /site.webmanifest
 /.nojekyll                 Evita que GitHub procese la web con Jekyll
-/CNAME                     Dominio propio para GitHub Pages (propitae.es)
+/CNAME                     Restos de GitHub Pages (no se publica)
 ```
 
 Cada página vive en su carpeta como `index.html`, así las direcciones quedan limpias:
