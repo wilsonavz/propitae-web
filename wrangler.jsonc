@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Web pública propitae.es: solo archivos estáticos, servidos por Cloudflare (plan gratis).
+  // Cloudflare (Workers Builds) publica `main` solo en cada push, como el CRM.
+  "name": "propitae-web",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": ".",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  // Dirección de pruebas (propitae-web.<cuenta>.workers.dev). El dominio propitae.es se conecta en el panel.
+  "workers_dev": true,
+  "preview_urls": false
+}

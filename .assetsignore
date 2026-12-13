@@ -1,0 +1,11 @@
+# Lo que NO se publica en propitae.es (código interno y configuración)
+.git
+.github
+.gitignore
+.assetsignore
+.nojekyll
+CNAME
+README.md
+wrangler.jsonc
+tools
+node_modules
