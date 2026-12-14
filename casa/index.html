@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://biblioteca.clickia.io; img-src 'self' data: https://biblioteca.clickia.io; font-src 'self' https://biblioteca.clickia.io; connect-src 'self' https://formsubmit.co https://alta.propitae.es; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Busco casa | Propitae</title>
+<meta name="description" content="¿Buscas casa en Madrid para alquilar o comprar? Cuéntanos tu caso en 5 minutos y te llamamos. En el alquiler, nuestros honorarios los paga el propietario.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://propitae.es/casa/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Propitae">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Busco casa | Propitae">
+<meta property="og:description" content="¿Buscas casa en Madrid para alquilar o comprar? Cuéntanos tu caso en 5 minutos y te llamamos. En el alquiler, nuestros honorarios los paga el propietario.">
+<meta property="og:url" content="https://propitae.es/casa/">
+<meta property="og:image" content="https://propitae.es/assets/img/compartir-puerta.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/png" sizes="32x32" href="https://biblioteca.clickia.io/v1/marca/iconos/icono-32.png">
+<link rel="apple-touch-icon" href="https://biblioteca.clickia.io/v1/marca/iconos/icono-180.png">
+<link rel="manifest" href="../site.webmanifest">
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/casa.js?v=20261214" defer></script>
+<link rel="stylesheet" href="https://biblioteca.clickia.io/v1/biblioteca.css?v=2">
+<link rel="stylesheet" href="/assets/css/propitae.css?v=20261206b">
+<style>
+.casa-barra{height:4px;border-radius:999px;background:var(--p-graf-4);overflow:hidden}
+.casa-barra span{display:block;height:100%;width:12.5%;background:var(--p-azul);transition:width .3s}
+.casa-paso-num{margin:-6px 0 0;font-size:13px;color:var(--p-texto-2)}
+.casa-titulo{display:block;font-size:24px;line-height:1.15;font-weight:600;letter-spacing:-.01em}
+.casa-paso{gap:14px}
+.casa-paso .sub{margin:-4px 0 0;font-size:15px;color:var(--p-texto-2)}
+.casa-grupo{margin:8px 0 2px;font-size:13px;font-weight:600;color:var(--p-texto-2)}
+.casa-zonas .cap-opcion span{min-height:38px;padding:0 14px;font-size:14px;border-width:1px}
+.casa-persona{border:1px solid var(--p-graf-4);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.casa-persona-cab{display:flex;justify-content:space-between;align-items:center;font-weight:600}
+.casa-quitar{background:none;border:0;color:var(--p-texto-2);font:inherit;font-size:14px;cursor:pointer;text-decoration:underline}
+.casa-botones{display:flex;gap:10px;justify-content:space-between}
+.casa-botones .cap-enviar{flex:1}
+</style>
+</head>
+<body>
+<a class="sr-only" href="#contenido">Saltar al contenido</a>
+<header class="site-header b-barra">
+<div class="b-barra__dentro">
+<a class="b-nombre" href="/">Propitae</a>
+<nav class="site-nav" aria-label="Principal">
+<ul class="b-barra__menu">
+<li><a href="/vender/">Vender</a></li>
+<li><a href="/personal-shopper/">Comprar</a></li>
+<li><a href="/financiacion/">Financiación</a></li>
+<li><a href="/gestiones/">Gestiones</a></li>
+<li><a href="/inmuebles/">Inmuebles</a></li>
+<li><a href="/equipo/">Equipo</a></li>
+<li><a href="/blog/">Blog</a></li>
+</ul>
+<a class="cta" href="/cita/">Contactar</a>
+</nav>
+</div>
+</header>
+<main id="contenido">
+<section class="cap-hero">
+<div class="wrap">
+<div class="cap-texto">
+<nav class="breadcrumbs" aria-label="Migas de pan"><ol><li><a href="../">Inicio</a></li><li aria-current="page">Busco casa</li></ol></nav>
+<p class="eyebrow">Busco casa</p>
+<h1>Te ayudamos a encontrar <span class="serif">tu casa.</span></h1>
+<p class="lead">Para alquilar o para comprar, en Madrid. Cuéntanos tu caso en unos 5 minutos y te llamamos con todo preparado, sin tener que repetirlo.</p>
+<ul class="cap-puntos">
+<li>En el alquiler, nuestros honorarios los paga el propietario, nunca tú.</li>
+<li>Miramos también si comprar te podría salir parecido a un alquiler.</li>
+<li>Rellenarlo no te compromete a nada.</li>
+</ul>
+<div class="cap-firma"><img src="../assets/img/wilson.webp" alt="" width="52" height="52"><img src="../assets/img/alexandra.webp" alt="" width="52" height="52"><span>Wilson y Alexandra, asesores de Huspy</span></div>
+</div>
+
+<div>
+<form id="form-casa" class="cap-form" novalidate>
+<div class="casa-barra" aria-hidden="true"><span></span></div>
+<p class="casa-paso-num" aria-live="polite"></p>
+<div class="campo-trampa" aria-hidden="true"><label>No rellenes este campo<input type="text" name="web" tabindex="-1" autocomplete="off"></label></div>
+
+<fieldset class="casa-paso" data-paso="1">
+<legend><span class="casa-titulo">¿Qué buscas?</span></legend>
+<div class="cap-opciones"><label class="cap-opcion"><input type="radio" name="quiere" value="alquilar" required><span>Alquilar</span></label><label class="cap-opcion"><input type="radio" name="quiere" value="comprar"><span>Comprar</span></label><label class="cap-opcion"><input type="radio" name="quiere" value="nose"><span>No lo sé, quiero ver qué me sale</span></label></div>
+</fieldset>
+
+<fieldset class="casa-paso" data-paso="2" hidden>
+<legend><span class="casa-titulo">¿Dónde hacéis la vida?</span></legend>
+<p class="sub">Así te proponemos zonas que te encajen, no solo la primera que se te ocurra.</p>
+<label class="cap-campo">¿Dónde trabajáis? <small>(barrio o municipio de cada uno)</small><input type="text" name="trabajo" maxlength="200" placeholder="Getafe y Usera"></label>
+<label class="cap-campo">Colegio de los niños <small>(si lo hay)</small><input type="text" name="colegio" maxlength="120" placeholder="Opcional"></label>
+<fieldset><legend>¿Cuánto tiempo de viaje al trabajo aceptáis?</legend><div class="cap-opciones"><label class="cap-opcion"><input type="radio" name="viaje_min" value="30"><span>30 min</span></label><label class="cap-opcion"><input type="radio" name="viaje_min" value="45"><span>45 min</span></label><label class="cap-opcion"><input type="radio" name="viaje_min" value="60"><span>1 hora</span></label><label class="cap-opcion"><input type="radio" name="viaje_min" value="90"><span>Más</span></label></div></fieldset>
+<label class="cap-campo">Zona que prefieres<select name="zona"><option value="">Elige</option><option>Carabanchel</option><option>Usera</option><option>Villaverde</option><option>Latina</option><option>Puente de Vallecas</option><option>Villa de Vallecas</option><option>Getafe</option><option>Leganés</option><option>Alcorcón</option><option>Fuenlabrada</option><option>Parla</option><option>Móstoles</option><option>Pinto</option><option>Ciudad Lineal</option><option>San Blas</option><option>Moratalaz</option><option>Vicálvaro</option><option>Coslada</option><option>San Fernando de Henares</option><option>Torrejón de Ardoz</option><option>Alcalá de Henares</option><option>Rivas-Vaciamadrid</option><option>Centro</option><option>Arganzuela</option><option>Retiro</option><option>Salamanca</option><option>Chamberí</option><option>Tetuán</option><option>Fuencarral</option><option>Hortaleza</option><option>Alcobendas</option><option>San Sebastián de los Reyes</option><option>Moncloa-Aravaca</option><option>Pozuelo de Alarcón</option><option>Majadahonda</option><option>Las Rozas</option><option>Boadilla del Monte</option><option>Otra</option></select></label>
+<fieldset class="casa-zonas"><legend>¿Te valdrían también…? <small>(marca todas las que quieras)</small></legend>
+<p class="casa-grupo">Sur</p><div class="cap-opciones"><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Carabanchel"><span>Carabanchel</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Usera"><span>Usera</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Villaverde"><span>Villaverde</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Latina"><span>Latina</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Puente de Vallecas"><span>Puente de Vallecas</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Villa de Vallecas"><span>Villa de Vallecas</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Getafe"><span>Getafe</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Leganés"><span>Leganés</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Alcorcón"><span>Alcorcón</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Fuenlabrada"><span>Fuenlabrada</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Parla"><span>Parla</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Móstoles"><span>Móstoles</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Pinto"><span>Pinto</span></label></div>
+<p class="casa-grupo">Este</p><div class="cap-opciones"><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Ciudad Lineal"><span>Ciudad Lineal</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="San Blas"><span>San Blas</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Moratalaz"><span>Moratalaz</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Vicálvaro"><span>Vicálvaro</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Coslada"><span>Coslada</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="San Fernando de Henares"><span>San Fernando de Henares</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Torrejón de Ardoz"><span>Torrejón de Ardoz</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Alcalá de Henares"><span>Alcalá de Henares</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Rivas-Vaciamadrid"><span>Rivas-Vaciamadrid</span></label></div>
+<p class="casa-grupo">Centro y norte</p><div class="cap-opciones"><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Centro"><span>Centro</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Arganzuela"><span>Arganzuela</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Retiro"><span>Retiro</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Salamanca"><span>Salamanca</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Chamberí"><span>Chamberí</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Tetuán"><span>Tetuán</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Fuencarral"><span>Fuencarral</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Hortaleza"><span>Hortaleza</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Alcobendas"><span>Alcobendas</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="San Sebastián de los Reyes"><span>San Sebastián de los Reyes</span></label></div>
+<p class="casa-grupo">Oeste</p><div class="cap-opciones"><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Moncloa-Aravaca"><span>Moncloa-Aravaca</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Pozuelo de Alarcón"><span>Pozuelo de Alarcón</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Majadahonda"><span>Majadahonda</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Las Rozas"><span>Las Rozas</span></label><label class="cap-opcion"><input type="checkbox" name="zonas_extra" value="Boadilla del Monte"><span>Boadilla del Monte</span></label></div>
+</fieldset>
+</fieldset>
+
+<fieldset class="casa-paso" data-paso="3" hidden>
+<legend><span class="casa-titulo">La casa</span></legend>
+<div class="cap-fila">
+<label class="cap-campo">Adultos en casa<select name="adultos"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+<label class="cap-campo">Niños<select name="ninos"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+</div>
+<div class="cap-fila">
+<label class="cap-campo">Habitaciones mínimas<select name="hab_min"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+<label class="cap-campo">¿Mascota?<select name="mascotas"><option value="">No</option><option value="1">Sí</option></select></label>
+</div>
+<fieldset><legend>¿Cuándo tenéis que entrar?</legend><div class="cap-opciones"><label class="cap-opcion"><input type="radio" name="fecha_entrada" value="ya"><span>Cuanto antes</span></label><label class="cap-opcion"><input type="radio" name="fecha_entrada" value="1m"><span>En un mes</span></label><label class="cap-opcion"><input type="radio" name="fecha_entrada" value="3m"><span>En unos 3 meses</span></label><label class="cap-opcion"><input type="radio" name="fecha_entrada" value="flexible"><span>Sin prisa</span></label></div></fieldset>
+<div class="cap-fila">
+<label class="cap-campo">Cuota cómoda al mes <small>(€)</small><input type="number" name="cuota_comoda" min="0" max="20000" step="50" inputmode="numeric" placeholder="900"></label>
+<label class="cap-campo">Cuota máxima apretando <small>(€)</small><input type="number" name="cuota_max" min="0" max="20000" step="50" inputmode="numeric" placeholder="1.100"></label>
+</div>
+</fieldset>
+
+<fieldset class="casa-paso" data-paso="4" hidden>
+<legend><span class="casa-titulo">¿Quién aporta ingresos?</span></legend>
+<p class="sub">Todos los que viviréis en la casa y ganáis algo. Para el banco y para el propietario, cada persona suma.</p>
+<div class="casa-personas"></div>
+<button type="button" class="btn btn-borde casa-mas">Añadir otra persona</button>
+</fieldset>
+
+<fieldset class="casa-paso" data-paso="5" hidden>
+<legend><span class="casa-titulo">¿Quién más podría ayudar?</span></legend>
+<fieldset><legend>¿Alguien de la familia podría avalaros o aportar algo?</legend><div class="cap-opciones"><label class="cap-opcion"><input type="radio" name="avalista" value="si"><span>Sí</span></label><label class="cap-opcion"><input type="radio" name="avalista" value="quizas"><span>Quizás</span></label><label class="cap-opcion"><input type="radio" name="avalista" value="no"><span>No</span></label></div></fieldset>
+<label class="cap-campo">Ahorros, más o menos<select name="ahorros"><option value="nada">Ninguno</option><option value="hasta5">Hasta 5.000 €</option><option value="hasta15">De 5.000 a 15.000 €</option><option value="hasta30">De 15.000 a 30.000 €</option><option value="mas30">Más de 30.000 €</option></select></label>
+<div class="cap-fila">
+<label class="cap-campo">Residencia<select name="residencia"><option value="">Elige</option><option value="espanola">Española</option><option value="ue">De la Unión Europea</option><option value="larga">Residencia de larga duración</option><option value="temporal">Residencia temporal</option><option value="tramite">Papeles en trámite</option></select></label>
+<label class="cap-campo">Años viviendo en Madrid<input type="number" name="anos_madrid" min="0" max="80" inputmode="numeric" placeholder="3"></label>
+</div>
+<p class="cap-nota">Lo preguntamos porque las ayudas para comprar piden años de residencia. Nadie más lo ve.</p>
+</fieldset>
+
+<fieldset class="casa-paso" data-paso="6" hidden>
+<legend><span class="casa-titulo">Ahora mismo</span></legend>
+<fieldset><legend>¿Alquiláis ahora?</legend><div class="cap-opciones"><label class="cap-opcion"><input type="radio" name="alquila_ahora" value="1"><span>Sí</span></label><label class="cap-opcion"><input type="radio" name="alquila_ahora" value=""><span>No</span></label></div></fieldset>
+<label class="cap-campo casa-si-alquila" hidden>¿Cuánto pagáis al mes? <small>(€)</small><input type="number" name="alquiler_actual" min="0" max="20000" step="10" inputmode="numeric"></label>
+<label class="cap-campo">¿Por qué os mudáis? <small>(opcional)</small><input type="text" name="motivo" maxlength="300" placeholder="Se acaba el contrato, necesitamos más espacio…"></label>
+<fieldset><legend>¿Pagáis alguna deuda o préstamo?</legend><div class="cap-opciones"><label class="cap-opcion"><input type="radio" name="deudas" value="no"><span>No</span></label><label class="cap-opcion"><input type="radio" name="deudas" value="si"><span>Sí</span></label></div></fieldset>
+<label class="cap-campo casa-si-deudas" hidden>¿Cuánto al mes, más o menos? <small>(€)</small><input type="number" name="deudas_mes" min="0" max="20000" step="10" inputmode="numeric"></label>
+</fieldset>
+
+<fieldset class="casa-paso" data-paso="7" hidden>
+<legend><span class="casa-titulo">Cuéntanos</span></legend>
+<label class="cap-campo">Lo que no cabe en las casillas <small>(opcional)</small><textarea name="cuentanos" maxlength="3000" rows="6" placeholder="Tu situación con tus palabras: lo que os preocupa, lo que necesitáis, lo que no sabéis cómo hacer."></textarea></label>
+<p class="cap-nota">Si te resulta más fácil, mándanos un audio por WhatsApp al 665 288 919.</p>
+</fieldset>
+
+<fieldset class="casa-paso" data-paso="8" hidden>
+<legend><span class="casa-titulo">¿Dónde te llamamos?</span></legend>
+<div class="cap-fila">
+<label class="cap-campo">Nombre<input type="text" name="nombre" required maxlength="120" autocomplete="name" placeholder="Tu nombre"></label>
+<label class="cap-campo">Teléfono<input type="tel" name="tel" required maxlength="20" autocomplete="tel" inputmode="tel" placeholder="600 000 000"></label>
+</div>
+<label class="cap-campo">Email <small>(opcional)</small><input type="email" name="email" maxlength="160" autocomplete="email" placeholder="tu@email.com"></label>
+<div class="cap-fila">
+<label class="cap-campo">¿Cómo nos conociste?<select name="como"><option value="iglesia">Por la iglesia</option><option value="colmena">COLMENA</option><option value="amigo">Un amigo o familiar</option><option value="redes">Redes sociales</option><option value="web">Internet</option><option value="otro">Otro</option></select></label>
+<label class="cap-campo">Mejor hora para llamarte<select name="hora"><option value="cualquiera">Cualquiera</option><option value="manana">Mañana</option><option value="tarde">Tarde</option></select></label>
+</div>
+<label class="cap-check"><input type="checkbox" name="privacidad" required> <span>Acepto que Propitae trate mis datos para ayudarme a encontrar vivienda y estudiar mi financiación, según la <a href="../privacidad/">política de privacidad</a>.</span></label>
+<label class="cap-check"><input type="checkbox" name="financiera"> <span>Si el estudio sale viable, podéis pasar mis datos a la financiera (Alfa Credit o Bayteca) para estudiar mi hipoteca. <small>(Opcional)</small></span></label>
+<label class="cap-check"><input type="checkbox" name="publicar"> <span>Podéis publicar que una familia busca casa, sin mi nombre ni mis datos. <small>(Opcional)</small></span></label>
+<label class="cap-check"><input type="checkbox" name="whatsapp"> <span>Podéis escribirme por WhatsApp. <small>(Opcional)</small></span></label>
+</fieldset>
+
+<p id="casa-estado" class="cap-estado" role="status" aria-atomic="true"></p>
+<div class="casa-botones">
+<button type="button" class="btn btn-borde casa-atras" hidden>Atrás</button>
+<button type="button" class="cap-enviar casa-siguiente">Siguiente</button>
+<button type="submit" class="cap-enviar casa-enviar" hidden>Enviar</button>
+</div>
+<p class="cap-nota">Gratis y sin compromiso. Tus datos solo los vemos Wilson y Alexandra.</p>
+</form>
+
+<div id="casa-hecho" class="cap-hecho" tabindex="-1" hidden>
+<h2 class="casa-hecho-titulo">Gracias.</h2>
+<p class="casa-hecho-frase"></p>
+<div class="cap-acciones"><a class="btn btn-negro casa-reserva" hidden>Elegir hora para la llamada</a><a class="btn btn-wa" href="https://wa.me/34665288919?text=Hola%2C%20acabo%20de%20rellenar%20%C2%ABBusco%20casa%C2%BB%20en%20propitae.es." target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer b-pie">
+<div class="b-pie__dentro">
+<ol class="b-camino" aria-label="Estás en"><li><a class="b-puerta" href="https://wilson.clickia.io/" aria-label="Wilson Vásquez"><svg viewBox="16 4 32 56" aria-hidden="true"><path d="M16 60V20A16 16 0 0 1 34 4.13V60Z"/><path d="M40 6.14A16 16 0 0 1 48 20V60H40Z"/></svg></a></li><li><a href="/">Propitae</a></li><li><a href="/casa/" aria-current="page">Busco casa</a></li></ol>
+<p class="b-pie__nota">Wilson Vásquez y Alexandra Pilapanta son asesores colaboradores de Huspy. Las cifras de la red son de Huspy.</p>
+<nav class="b-pie__mapa" aria-label="Mapa del sitio">
+<div><h4>Vender</h4><ul><li><a href="/vender/">Cómo vendemos</a></li><li><a href="/gestiones/">Gestiones</a></li><li><a href="/dossier/">Dosieres</a></li></ul></div>
+<div><h4>Comprar</h4><ul><li><a href="/inmuebles/">Inmuebles</a></li><li><a href="/personal-shopper/">Personal Shopper</a></li><li><a href="/financiacion/">Financiación</a></li></ul></div>
+<div><h4>Propitae</h4><ul><li><a href="/equipo/">Equipo</a></li><li><a href="/#nosotros">Cómo trabajamos</a></li><li><a href="/blog/">Blog</a></li></ul></div>
+<div><h4>Contacto</h4><ul><li><a href="tel:+34665288919">665 288 919</a></li><li><a href="mailto:hola@propitae.es">hola@propitae.es</a></li><li><a href="/cita/">Pedir una llamada</a></li></ul></div>
+</nav>
+<div class="b-pie__legal"><span>Copyright © 2026 Propitae. Todos los derechos reservados.</span>
+<ul><li><a href="/aviso-legal/">Aviso legal</a></li><li><a href="/privacidad/">Privacidad</a></li><li><a href="/cookies/">Cookies</a></li><li><a href="https://clickia.io/conoce?ref=propitae.es">Diseñada por Clickia</a></li></ul></div>
+</div>
+</footer>
+<a class="wa-float" href="https://wa.me/34665288919?text=Hola%2C%20os%20escribo%20desde%20la%20web%20propitae.es%20y%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp">
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.4L3.5 20.5l1.5-4.5a8.4 8.4 0 1 1 15.5-4.4Z"/><path d="M9 8.6c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.7l-.5.6c.6 1.2 1.6 2.2 2.8 2.8l.6-.5c.2-.2.5-.2.7-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.2.6-.5.8-.6.4-1.4.5-2.1.3-2.5-.8-4.5-2.8-5.3-5.3-.2-.7-.1-1.4.3-2Z"/></svg>
+<span>WhatsApp</span>
+</a>
+<div class="aviso-cookies" role="region" aria-label="Aviso de cookies" hidden>
+<p>Esta web <strong>no usa cookies</strong> de seguimiento ni de publicidad. <a href="../cookies/">Más información</a></p>
+<button type="button" class="aviso-cookies-ok">Entendido</button>
+</div>
+</body>
+</html>
