@@ -120,8 +120,8 @@
   }
   function hecho(r) {
     var caja = document.getElementById('casa-hecho');
-    caja.querySelector('.casa-hecho-titulo').textContent = r.titulo || 'Gracias. Te llamamos.';
-    caja.querySelector('.casa-hecho-frase').textContent = r.frase || 'Hemos recibido tus datos. Te llamamos en cuanto podamos.';
+    caja.querySelector('.casa-hecho-titulo').textContent = r.titulo || 'Recibido. Te llamamos.';
+    caja.querySelector('.casa-hecho-frase').textContent = r.frase || 'Te llamamos en horario de oficina.';
     var b = caja.querySelector('.casa-reserva');
     if (r.reserva) { b.href = r.reserva; b.hidden = false; }
     form.hidden = true; caja.hidden = false; caja.focus();

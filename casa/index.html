@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="https://biblioteca.clickia.io/v1/marca/iconos/icono-180.png">
 <link rel="manifest" href="../site.webmanifest">
 <script src="../assets/js/site.js" defer></script>
-<script src="../assets/js/casa.js?v=20261214" defer></script>
+<script src="../assets/js/casa.js?v=20261215" defer></script>
 <link rel="stylesheet" href="https://biblioteca.clickia.io/v1/biblioteca.css?v=2">
 <link rel="stylesheet" href="/assets/css/propitae.css?v=20261206b">
 <style>
@@ -66,12 +66,12 @@
 <div class="cap-texto">
 <nav class="breadcrumbs" aria-label="Migas de pan"><ol><li><a href="../">Inicio</a></li><li aria-current="page">Busco casa</li></ol></nav>
 <p class="eyebrow">Busco casa</p>
-<h1>Te ayudamos a encontrar <span class="serif">tu casa.</span></h1>
-<p class="lead">Para alquilar o para comprar, en Madrid. Cuéntanos tu caso en unos 5 minutos y te llamamos con todo preparado, sin tener que repetirlo.</p>
+<h1>Tu casa en Madrid, <span class="serif">de alquiler o en propiedad.</span></h1>
+<p class="lead">Rellena el formulario y te llamamos con opciones reales para tu caso. Gratis y sin compromiso.</p>
 <ul class="cap-puntos">
-<li>En el alquiler, nuestros honorarios los paga el propietario, nunca tú.</li>
-<li>Miramos también si comprar te podría salir parecido a un alquiler.</li>
-<li>Rellenarlo no te compromete a nada.</li>
+<li>Alquiler: no te cobramos honorarios.</li>
+<li>Compra: estudiamos tu hipoteca antes de buscar.</li>
+<li>Te decimos si comprar te sale por lo mismo que alquilar.</li>
 </ul>
 <div class="cap-firma"><img src="../assets/img/wilson.webp" alt="" width="52" height="52"><img src="../assets/img/alexandra.webp" alt="" width="52" height="52"><span>Wilson y Alexandra, asesores de Huspy</span></div>
 </div>
@@ -88,8 +88,8 @@
 </fieldset>
 
 <fieldset class="casa-paso" data-paso="2" hidden>
-<legend><span class="casa-titulo">¿Dónde hacéis la vida?</span></legend>
-<p class="sub">Así te proponemos zonas que te encajen, no solo la primera que se te ocurra.</p>
+<legend><span class="casa-titulo">¿Dónde vivís y trabajáis?</span></legend>
+<p class="sub">Con esto te proponemos zonas que encajen.</p>
 <label class="cap-campo">¿Dónde trabajáis? <small>(barrio o municipio de cada uno)</small><input type="text" name="trabajo" maxlength="200" placeholder="Getafe y Usera"></label>
 <label class="cap-campo">Colegio de los niños <small>(si lo hay)</small><input type="text" name="colegio" maxlength="120" placeholder="Opcional"></label>
 <fieldset><legend>¿Cuánto tiempo de viaje al trabajo aceptáis?</legend><div class="cap-opciones"><label class="cap-opcion"><input type="radio" name="viaje_min" value="30"><span>30 min</span></label><label class="cap-opcion"><input type="radio" name="viaje_min" value="45"><span>45 min</span></label><label class="cap-opcion"><input type="radio" name="viaje_min" value="60"><span>1 hora</span></label><label class="cap-opcion"><input type="radio" name="viaje_min" value="90"><span>Más</span></label></div></fieldset>
@@ -114,27 +114,27 @@
 </div>
 <fieldset><legend>¿Cuándo tenéis que entrar?</legend><div class="cap-opciones"><label class="cap-opcion"><input type="radio" name="fecha_entrada" value="ya"><span>Cuanto antes</span></label><label class="cap-opcion"><input type="radio" name="fecha_entrada" value="1m"><span>En un mes</span></label><label class="cap-opcion"><input type="radio" name="fecha_entrada" value="3m"><span>En unos 3 meses</span></label><label class="cap-opcion"><input type="radio" name="fecha_entrada" value="flexible"><span>Sin prisa</span></label></div></fieldset>
 <div class="cap-fila">
-<label class="cap-campo">Cuota cómoda al mes <small>(€)</small><input type="number" name="cuota_comoda" min="0" max="20000" step="50" inputmode="numeric" placeholder="900"></label>
-<label class="cap-campo">Cuota máxima apretando <small>(€)</small><input type="number" name="cuota_max" min="0" max="20000" step="50" inputmode="numeric" placeholder="1.100"></label>
+<label class="cap-campo">Lo que podéis pagar al mes <small>(€)</small><input type="number" name="cuota_comoda" min="0" max="20000" step="50" inputmode="numeric" placeholder="900"></label>
+<label class="cap-campo">Máximo al mes <small>(€)</small><input type="number" name="cuota_max" min="0" max="20000" step="50" inputmode="numeric" placeholder="1.100"></label>
 </div>
 </fieldset>
 
 <fieldset class="casa-paso" data-paso="4" hidden>
 <legend><span class="casa-titulo">¿Quién aporta ingresos?</span></legend>
-<p class="sub">Todos los que viviréis en la casa y ganáis algo. Para el banco y para el propietario, cada persona suma.</p>
+<p class="sub">Todas las personas que vivirán en la casa y tienen ingresos.</p>
 <div class="casa-personas"></div>
 <button type="button" class="btn btn-borde casa-mas">Añadir otra persona</button>
 </fieldset>
 
 <fieldset class="casa-paso" data-paso="5" hidden>
-<legend><span class="casa-titulo">¿Quién más podría ayudar?</span></legend>
-<fieldset><legend>¿Alguien de la familia podría avalaros o aportar algo?</legend><div class="cap-opciones"><label class="cap-opcion"><input type="radio" name="avalista" value="si"><span>Sí</span></label><label class="cap-opcion"><input type="radio" name="avalista" value="quizas"><span>Quizás</span></label><label class="cap-opcion"><input type="radio" name="avalista" value="no"><span>No</span></label></div></fieldset>
+<legend><span class="casa-titulo">Apoyo y ahorros</span></legend>
+<fieldset><legend>¿Alguien podría avalaros?</legend><div class="cap-opciones"><label class="cap-opcion"><input type="radio" name="avalista" value="si"><span>Sí</span></label><label class="cap-opcion"><input type="radio" name="avalista" value="quizas"><span>Quizás</span></label><label class="cap-opcion"><input type="radio" name="avalista" value="no"><span>No</span></label></div></fieldset>
 <label class="cap-campo">Ahorros, más o menos<select name="ahorros"><option value="nada">Ninguno</option><option value="hasta5">Hasta 5.000 €</option><option value="hasta15">De 5.000 a 15.000 €</option><option value="hasta30">De 15.000 a 30.000 €</option><option value="mas30">Más de 30.000 €</option></select></label>
 <div class="cap-fila">
 <label class="cap-campo">Residencia<select name="residencia"><option value="">Elige</option><option value="espanola">Española</option><option value="ue">De la Unión Europea</option><option value="larga">Residencia de larga duración</option><option value="temporal">Residencia temporal</option><option value="tramite">Papeles en trámite</option></select></label>
 <label class="cap-campo">Años viviendo en Madrid<input type="number" name="anos_madrid" min="0" max="80" inputmode="numeric" placeholder="3"></label>
 </div>
-<p class="cap-nota">Lo preguntamos porque las ayudas para comprar piden años de residencia. Nadie más lo ve.</p>
+<p class="cap-nota">Las ayudas a la compra piden años de residencia.</p>
 </fieldset>
 
 <fieldset class="casa-paso" data-paso="6" hidden>
@@ -148,8 +148,8 @@
 
 <fieldset class="casa-paso" data-paso="7" hidden>
 <legend><span class="casa-titulo">Cuéntanos</span></legend>
-<label class="cap-campo">Lo que no cabe en las casillas <small>(opcional)</small><textarea name="cuentanos" maxlength="3000" rows="6" placeholder="Tu situación con tus palabras: lo que os preocupa, lo que necesitáis, lo que no sabéis cómo hacer."></textarea></label>
-<p class="cap-nota">Si te resulta más fácil, mándanos un audio por WhatsApp al 665 288 919.</p>
+<label class="cap-campo">Algo más que debamos saber <small>(opcional)</small><textarea name="cuentanos" maxlength="3000" rows="6" placeholder="Tu situación, en pocas palabras."></textarea></label>
+<p class="cap-nota">También puedes mandarnos un audio por WhatsApp al 665 288 919.</p>
 </fieldset>
 
 <fieldset class="casa-paso" data-paso="8" hidden>
@@ -175,7 +175,7 @@
 <button type="button" class="cap-enviar casa-siguiente">Siguiente</button>
 <button type="submit" class="cap-enviar casa-enviar" hidden>Enviar</button>
 </div>
-<p class="cap-nota">Gratis y sin compromiso. Tus datos solo los vemos Wilson y Alexandra.</p>
+<p class="cap-nota">Gratis y sin compromiso. Tus datos no se comparten sin tu permiso.</p>
 </form>
 
 <div id="casa-hecho" class="cap-hecho" tabindex="-1" hidden>
