@@ -16,12 +16,12 @@ import re
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CABECERA = (RAIZ / 'tools' / 'cabecera.html').read_text(encoding='utf-8').strip()
 PIE = (RAIZ / 'tools' / 'pie.html').read_text(encoding='utf-8').strip()
-BIB = 'https://biblioteca.clickia.io/v1/biblioteca.css?v=2'
+BIB = '/assets/biblioteca/v1/biblioteca.css?v=2'  # copia local de la Biblioteca: no depende de Cloudflare en los partidos
 CSS = '/assets/css/propitae.css?v=20261206b'  # una sola hoja propia (tools/estilos.py)
 # hojas y letras del diseño anterior que ya no carga ninguna página
 RE_VIEJO = re.compile(r'\s*<link rel="(?:stylesheet|preload)" href="[^"]*(?:base|extras|captacion|marco|puente|fonts|propitae)\.css[^"]*">'
                       r'|\s*<link rel="preload" href="[^"]*/fonts/[^"]*"[^>]*>'
-                      r'|\s*<link rel="stylesheet" href="https://biblioteca\.clickia\.io/v1/biblioteca\.css[^"]*">')
+                      r'|\s*<link rel="stylesheet" href="(?:https://biblioteca\.clickia\.io|/assets/biblioteca)/v1/biblioteca\.css[^"]*">')
 RE_EM_TITULAR = re.compile(r'(<h[12][^>]*>)(.*?)(</h[12]>)', re.S)
 
 # qué entrada del menú se marca en cada sección

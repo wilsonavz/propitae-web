@@ -11,6 +11,8 @@ on:
       - 'tools/generar.py'
       - 'tools/dosier.py'
       - 'tools/llms-base.md'
+  schedule:
+    - cron: '30 4 * * 1'   # los lunes, para traer los cambios de la Biblioteca
   workflow_dispatch:
 permissions:
   contents: write
@@ -23,6 +25,14 @@ jobs:
         with:
           python-version: '3.13'
       - run: pip install markdown Pillow
+      - name: Copia local de la Biblioteca (la web no depende de Cloudflare durante los partidos)
+        run: |
+          B=https://biblioteca.clickia.io/v1
+          D=assets/biblioteca/v1
+          for f in biblioteca.css fonts/Inter-latin.woff2 fonts/Inter-latin-ext.woff2 marca/propitae-tinta.svg \
+                   marca/iconos/icono-32.png marca/iconos/icono-180.png marca/iconos/icono-192.png marca/iconos/icono-512.png; do
+            curl -fsSL "$B/$f" -o "$D/$f.nuevo" && mv "$D/$f.nuevo" "$D/$f" || rm -f "$D/$f.nuevo"
+          done
       - name: Fotos de los inmuebles de la red (solo las que falten)
         run: python3 tools/red.py fotos
       - name: Dosieres en PDF (solo los nuevos o cambiados)
