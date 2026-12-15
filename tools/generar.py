@@ -90,8 +90,8 @@ def cabeza(depth, titulo, desc, url, imagen='/assets/img/compartir-puerta.png', 
 <meta property="og:image" content="{WEB}{imagen}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#FFFFFF">
-<link rel="icon" type="image/png" sizes="32x32" href="https://biblioteca.clickia.io/v1/marca/iconos/icono-32.png">
-<link rel="apple-touch-icon" href="https://biblioteca.clickia.io/v1/marca/iconos/icono-180.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/biblioteca/v1/marca/iconos/icono-32.png">
+<link rel="apple-touch-icon" href="/assets/biblioteca/v1/marca/iconos/icono-180.png">
 <link rel="manifest" href="{r}site.webmanifest">
 <link rel="alternate" type="text/plain" title="Resumen para asistentes de IA" href="/llms.txt">
 <script src="{r}assets/js/site.js" defer></script>{extra}
