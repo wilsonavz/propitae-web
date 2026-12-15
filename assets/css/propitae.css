@@ -349,3 +349,33 @@ h1 em,h2 em,h3 em,.pp em,.serif{font-family:var(--font-sans);font-style:normal!i
 .pp-num{font-family:var(--font-sans);font-style:normal!important;font-weight:600;color:var(--tinta-2)!important;font-size:17px!important}
 .pp-comp .pp-num{color:#86868b!important}
 .page-hero h1{font-size:clamp(40px,5vw,64px)!important;line-height:1.05!important;letter-spacing:-.03em!important}
+.blog-portada{padding-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:clamp(32px,5vw,72px);align-items:start;padding-bottom:var(--p-seccion,96px);}
+.blog-principal{display:flex;flex-direction:column;gap:32px;min-width:0;}
+.blog-lateral{position:sticky;top:96px;}
+.destacado{display:block;text-decoration:none;color:var(--negro);background:var(--fondo-2);border-radius:28px;padding:clamp(28px,4vw,48px);transition:transform .25s;}
+.destacado:hover{transform:translateY(-2px);color:var(--negro);}
+.destacado h2{margin:12px 0 14px;font-size:clamp(30px,3.6vw,46px);line-height:1.06;letter-spacing:-.025em;font-weight:600;}
+.destacado-entradilla{margin:0 0 22px;font-size:clamp(17px,1.5vw,20px);line-height:1.5;color:var(--tinta-2);max-width:640px;}
+.destacado-leer{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--negro);color:#FFF;font-weight:600;font-size:15px;}
+.fila-meta{margin:0;font-size:13px;font-weight:600;letter-spacing:.02em;text-transform:uppercase;color:var(--tinta-2);}
+.lista{display:flex;flex-direction:column;}
+.fila{display:block;text-decoration:none;color:var(--negro);padding:24px 0;border-top:1px solid var(--gris-linea);}
+.fila:last-child{border-bottom:1px solid var(--gris-linea);}
+.fila h3{margin:8px 0 6px;font-size:clamp(20px,1.9vw,24px);line-height:1.2;letter-spacing:-.015em;font-weight:600;}
+.fila:hover h3{color:var(--azul-texto);}
+.fila p{margin:0;color:var(--tinta-2);}
+.fila .fila-autor{margin-top:8px;font-size:14px;color:var(--gris-claro);}
+.suscribir{background:var(--fondo-2);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px;}
+.prose .suscribir{margin-top:28px;}
+.suscribir h2,.suscribir h3{margin:0;font-size:24px;line-height:1.15;letter-spacing:-.015em;font-weight:600;}
+.suscribir p{margin:0;color:var(--tinta-2);}
+.suscribir fieldset{margin:0;padding:0;border:0;display:flex;flex-direction:column;}
+.suscribir label{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--gris-linea);font-weight:500;cursor:pointer;}
+.suscribir label:last-child{border-bottom:1px solid var(--gris-linea);}
+.suscribir input[type="checkbox"]{width:20px;height:20px;margin:0;accent-color:var(--azul-texto);}
+.suscribir input[type="email"]{min-height:52px;border:1px solid var(--gris-linea);border-radius:999px;padding:0 20px;font:inherit;background:#FFF;}
+.suscribir .trampa{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;}
+.suscribir .legal{font-size:13.5px;line-height:1.45;color:var(--gris-claro);}
+.suscribir .estado{font-weight:600;color:var(--negro);}
+.suscribir .estado--error{color:#b3261e;}
+@media (max-width:900px){.blog-portada{grid-template-columns:1fr;}.blog-lateral{position:static;}}

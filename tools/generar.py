@@ -75,7 +75,7 @@ def cabeza(depth, titulo, desc, url, imagen='/assets/img/compartir-puerta.png', 
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://biblioteca.clickia.io; img-src 'self' data: https://biblioteca.clickia.io; font-src 'self' https://biblioteca.clickia.io; connect-src 'self' https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://biblioteca.clickia.io; img-src 'self' data: https://biblioteca.clickia.io; font-src 'self' https://biblioteca.clickia.io; connect-src 'self' https://formsubmit.co https://l.clickia.io; form-action 'self' https://formsubmit.co https://l.clickia.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>{E(titulo)}</title>
 <meta name="description" content="{E(desc)}">
@@ -352,6 +352,34 @@ def catalogo():
 
 
 # ---------------------------------------------------------------- blog
+# Escritos (15/12/2026): la herramienta vive en Clickia (app.clickia.io) y los artículos se publican aquí.
+# Suscripción por temas con doble confirmación: l.clickia.io/e/propitae/suscribir (los temas son las categorías).
+SUSCRIBIR = 'https://l.clickia.io/e/propitae/suscribir'
+TEMAS = [('vender', 'Vender'), ('comprar', 'Comprar'), ('hipotecas', 'Hipotecas'), ('inversion', 'Inversión')]
+# A qué embudo lleva cada tema (el artículo puede traer su propio «cta»: [título, texto, botón] o con un 4.º elemento, el enlace).
+CTA_TEMA = {
+    'vender': ['¿Quieres saber cuánto vale tu casa?', 'Valoración gratuita y sin compromiso, con datos de ventas de tu zona.', 'Pedir valoración', 'vender/'],
+    'comprar': ['¿Buscas casa en Madrid?', 'Te ayudamos a encontrarla y a comprarla. Al comprador no le cobramos nada.', 'Ver inmuebles', 'inmuebles/'],
+    'hipotecas': ['¿Te darán la hipoteca?', 'Estudiamos tu caso gratis y te decimos con claridad qué opciones tienes.', 'Estudiar mi hipoteca', 'financiacion/'],
+    'inversion': ['¿Buscas dónde invertir en Madrid?', 'Inmuebles en venta cada día, con los números a la vista.', 'Ver inmuebles', 'inmuebles/'],
+}
+
+
+def caja_suscripcion(depth, url, marcados=(), titulo='Recibe lo que te interesa', texto='Un correo cuando publiquemos algo de tus temas. Tú eliges cuáles.', nivel=2):
+    casillas = ''.join(f'<label><input type="checkbox" name="temas" value="{t}"{" checked" if t in marcados else ""}> {E(n)}</label>' for t, n in TEMAS)
+    return f'''<form class="suscribir" action="{SUSCRIBIR}" method="post" data-suscribir>
+<h{nivel}>{E(titulo)}</h{nivel}>
+<p>{E(texto)}</p>
+<fieldset><legend class="sr-only">Temas</legend>{casillas}</fieldset>
+<input type="email" name="email" required placeholder="Tu correo" autocomplete="email" aria-label="Tu correo">
+<input type="text" name="web" class="trampa" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="pagina" value="{WEB}{url}">
+<button class="btn btn-negro btn-bloque" type="submit">Suscribirme</button>
+<p class="estado" role="status" hidden></p>
+<p class="legal">Te enviaremos un correo para confirmar. En cada envío puedes cambiar de temas o darte de baja con un clic. <a href="{rel(depth)}privacidad/">Privacidad</a></p>
+</form>'''
+
+
 def leer_articulos():
     arts = []
     for f in sorted((RAIZ / 'tools/blog').glob('*.md')):
@@ -384,7 +412,10 @@ def articulo(a, todos):
     if a.get('fuentes'):
         fuentes = '<section class="fuentes"><h2>Fuentes</h2><ul>' + ''.join(f'<li><a href="{E(u)}" rel="noopener" target="_blank">{E(n)}</a></li>' for n, u in a['fuentes']) + f'</ul><p>Datos consultados el {fecha_larga(a["modificado"])}. Si alguna cifra ha cambiado, avísanos y la actualizamos.</p></section>'
     au = AUTORES[a.get('autor', 'wilson')]
-    cta = a.get('cta', ['¿Quieres saber cuánto vale tu casa?', 'Valoración gratuita y sin compromiso, con datos de ventas de tu zona.', 'Pedir valoración'])
+    tema = slug(a['categoria'])
+    base = CTA_TEMA.get(tema, CTA_TEMA['vender'])
+    cta = list(a.get('cta') or base[:3])
+    if len(cta) < 4: cta.append(base[3])
     rel_arts = [x for x in todos if x['slug'] != a['slug'] and x['categoria'] == a['categoria']][:2] or [x for x in todos if x['slug'] != a['slug']][:2]
     mig = [('Inicio', '/'), ('Blog', '/blog/'), (a['titulo_corto'] if a.get('titulo_corto') else a['titulo'], None)]
     post = {'@context': 'https://schema.org', '@type': 'Article', 'headline': a['titulo'], 'description': a['descripcion'],
@@ -417,7 +448,8 @@ def articulo(a, todos):
 {indice}
 {cuerpo}
 {faq}
-<aside class="cta-bloque"><strong>{E(cta[0])}</strong><span>{E(cta[1])}</span><a class="btn btn-azul" href="{rel(d)}cita/">{E(cta[2])}</a></aside>
+<aside class="cta-bloque"><strong>{E(cta[0])}</strong><span>{E(cta[1])}</span><a class="btn btn-azul" href="{cta[3] if cta[3].startswith('http') else rel(d) + cta[3]}">{E(cta[2])}</a></aside>
+{caja_suscripcion(d, url, (tema,), f"Recibe los próximos artículos de {a['categoria']}", "Un correo cuando publiquemos algo nuevo. Puedes añadir otros temas.")}
 <aside class="autor"><img src="{rel(d)}{au['foto'].lstrip('/')}" alt="" width="72" height="72" loading="lazy"><div><strong>{E(au['nombre'])}</strong><br><span>{E(au['cargo'])} <a href="{rel(d)}{au['url'].lstrip('/')}">Ver perfil</a></span></div></aside>
 {fuentes}
 </div>
@@ -425,7 +457,7 @@ def articulo(a, todos):
 {f"""<section class="wrap" style="padding-bottom:var(--p-seccion)"><h2 style="font-size:clamp(26px,2.6vw,34px);letter-spacing:-.02em;margin:0 0 24px">Sigue leyendo</h2><div class="cards">{''.join(tarjeta_articulo(x, d, nivel=3) for x in rel_arts)}</div></section>""" if rel_arts else ''}
 </main>
 '''
-    h += pie(d)
+    h += pie(d, ['assets/js/suscribir.js'])
     escribir(f"blog/{a['slug']}/index.html", h)
 
 
@@ -454,7 +486,26 @@ def blog():
                'Guías claras para vender, comprar, financiar e invertir en vivienda en Madrid, con datos y fuentes.',
                '/blog/', datos=[blogld, migas(mig)])
     h += cabecera(d, 'blog')
-    chips = '<ul class="chips" aria-label="Categorías"><li><a href="#" data-filtro="" aria-current="true">Todos</a></li>' + ''.join(f'<li><a href="#" data-filtro="{slug(c)}">{E(c)}</a></li>' for c in cats) + '</ul>'
+    chips = '<ul class="chips" aria-label="Temas"><li><a href="#" data-filtro="" aria-current="true">Todos</a></li>' + ''.join(f'<li><a href="#" data-filtro="{slug(c)}">{E(c)}</a></li>' for c in cats) + '</ul>'
+
+    def fila(a):
+        au = AUTORES[a.get('autor', 'wilson')]
+        return f'''<a class="fila" href="{rel(d)}blog/{a['slug']}/" data-cat="{slug(a['categoria'])}">
+<p class="fila-meta">{E(a['categoria'])} · {fecha_larga(a['fecha'])} · {a['minutos']} min</p>
+<h3>{E(a['titulo'])}</h3>
+<p>{E(a['descripcion'])}</p>
+<p class="fila-autor">{E(au['nombre'])}</p>
+</a>'''
+    dest = arts[0] if arts else None
+    destacado = ''
+    if dest:
+        au = AUTORES[dest.get('autor', 'wilson')]
+        destacado = f'''<a class="destacado" href="{rel(d)}blog/{dest['slug']}/">
+<p class="fila-meta">{E(dest['categoria'])} · {fecha_larga(dest['fecha'])} · {E(au['nombre'])}</p>
+<h2>{E(dest['titulo'])}</h2>
+<p class="destacado-entradilla">{E(dest['entradilla'])}</p>
+<span class="destacado-leer">Leer · {dest['minutos']} min</span>
+</a>'''
     h += f'''<main id="contenido">
 <section class="page-hero">
 <div class="wrap">
@@ -464,13 +515,17 @@ def blog():
 <p class="lead">Vender, comprar, hipotecas e inversión en Madrid. Respuestas claras, con cifras y fuentes.</p>
 </div>
 </section>
-<section class="wrap seccion" style="display:flex;flex-direction:column;gap:32px">
+<section class="wrap blog-portada">
+<div class="blog-principal">
+{destacado}
 {chips if arts else ''}
-<div class="cards" data-lista>{''.join(tarjeta_articulo(a, d) for a in arts) or '<div class="card" style="border-style:dashed">Los primeros artículos están en camino.</div>'}</div>
+<div class="lista" data-lista>{''.join(fila(a) for a in arts[1:]) or '<p>Los primeros artículos están en camino.</p>'}</div>
+</div>
+<aside class="blog-lateral">{caja_suscripcion(d, '/blog/')}</aside>
 </section>
 </main>
 '''
-    h += pie(d, ['assets/js/filtro.js'])
+    h += pie(d, ['assets/js/filtro.js', 'assets/js/suscribir.js'])
     escribir('blog/index.html', h)
     return arts
 
