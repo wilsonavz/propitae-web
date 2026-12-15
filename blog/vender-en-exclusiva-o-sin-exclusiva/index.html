@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://biblioteca.clickia.io; img-src 'self' data: https://biblioteca.clickia.io; font-src 'self' https://biblioteca.clickia.io; connect-src 'self' https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://biblioteca.clickia.io; img-src 'self' data: https://biblioteca.clickia.io; font-src 'self' https://biblioteca.clickia.io; connect-src 'self' https://formsubmit.co https://l.clickia.io; form-action 'self' https://formsubmit.co https://l.clickia.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Vender en exclusiva o sin exclusiva: ventajas y qué te conviene | Propitae</title>
 <meta name="description" content="Exclusiva, agente único o sin exclusiva: qué cambia en cada forma de encargar la venta de tu casa, qué pasa si encuentras comprador por tu cuenta y cuándo compensa cada una.">
@@ -120,7 +120,7 @@
 }
 </script>
 <link rel="stylesheet" href="/assets/biblioteca/v1/biblioteca.css?v=2">
-<link rel="stylesheet" href="/assets/css/propitae.css?v=20261206b">
+<link rel="stylesheet" href="/assets/css/propitae.css?v=20261215a">
 </head>
 <body>
 <a class="sr-only" href="#contenido">Saltar al contenido</a>
@@ -220,7 +220,18 @@
 </ul>
 <p>Con nosotros hay algo que no cambia con la modalidad: si no te ayudamos a vender, no te cobramos. Los números te los explicamos en la primera visita, y decides tú.</p>
 <h2 id="preguntas-frecuentes">Preguntas frecuentes</h2><div class="faq"><details><summary>Si firmo en exclusiva, ¿puedo vender yo mi casa?</summary><p>En exclusiva, no: durante el plazo que pactamos, la venta la llevamos solo nosotros. Si quieres dejarte abierta la posibilidad de venderla tú, lo que te encaja es el agente único. No trabajas con otras agencias, pero si el comprador lo encuentras tú, vendes tú y no nos debes nada. Lo vemos en la primera visita y queda por escrito en la nota de encargo.</p></details><details><summary>¿Y si no vendéis mi casa?</summary><p>No pagas nada. Da igual la modalidad que elijas: si no te ayudamos a vender, no te cobramos.</p></details><details><summary>¿Cuánto dura una exclusiva?</summary><p>Depende de lo que firmes. Pregunta siempre el plazo y cómo se termina el encargo antes de firmar.</p></details><details><summary>¿Es más cara la exclusiva?</summary><p>No. Los honorarios se acuerdan con cada propietario y te los explicamos con números en la primera visita. Lo que cambia es lo que invertimos en vender tu casa.</p></details></div>
-<aside class="cta-bloque"><strong>¿Quieres saber cuánto vale tu casa?</strong><span>Valoración gratuita y sin compromiso, con datos de ventas de tu zona.</span><a class="btn btn-azul" href="../../cita/">Pedir valoración</a></aside>
+<aside class="cta-bloque"><strong>¿Quieres saber cuánto vale tu casa?</strong><span>Valoración gratuita y sin compromiso, con datos de ventas de tu zona.</span><a class="btn btn-azul" href="../../vender/">Pedir valoración</a></aside>
+<form class="suscribir" action="https://l.clickia.io/e/propitae/suscribir" method="post" data-suscribir>
+<h2>Recibe los próximos artículos de Vender</h2>
+<p>Un correo cuando publiquemos algo nuevo. Puedes añadir otros temas.</p>
+<fieldset><legend class="sr-only">Temas</legend><label><input type="checkbox" name="temas" value="vender" checked> Vender</label><label><input type="checkbox" name="temas" value="comprar"> Comprar</label><label><input type="checkbox" name="temas" value="hipotecas"> Hipotecas</label><label><input type="checkbox" name="temas" value="inversion"> Inversión</label></fieldset>
+<input type="email" name="email" required placeholder="Tu correo" autocomplete="email" aria-label="Tu correo">
+<input type="text" name="web" class="trampa" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="pagina" value="https://propitae.es/blog/vender-en-exclusiva-o-sin-exclusiva/">
+<button class="btn btn-negro btn-bloque" type="submit">Suscribirme</button>
+<p class="estado" role="status" hidden></p>
+<p class="legal">Te enviaremos un correo para confirmar. En cada envío puedes cambiar de temas o darte de baja con un clic. <a href="../../privacidad/">Privacidad</a></p>
+</form>
 <aside class="autor"><img src="../../assets/img/wilson.webp" alt="" width="72" height="72" loading="lazy"><div><strong>Wilson Vásquez</strong><br><span>Asesor inmobiliario de Huspy en Madrid. Técnico Superior en Proyectos de Edificación. <a href="../../equipo/wilson-vasquez/">Ver perfil</a></span></div></aside>
 
 </div>
@@ -259,5 +270,6 @@
 <p>Esta web <strong>no usa cookies</strong> de seguimiento ni de publicidad. <a href="../../cookies/">Más información</a></p>
 <button type="button" class="aviso-cookies-ok">Entendido</button>
 </div>
+<script src="../../assets/js/suscribir.js" defer></script>
 </body>
 </html>

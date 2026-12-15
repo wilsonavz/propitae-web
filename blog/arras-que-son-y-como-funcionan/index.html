@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://biblioteca.clickia.io; img-src 'self' data: https://biblioteca.clickia.io; font-src 'self' https://biblioteca.clickia.io; connect-src 'self' https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://biblioteca.clickia.io; img-src 'self' data: https://biblioteca.clickia.io; font-src 'self' https://biblioteca.clickia.io; connect-src 'self' https://formsubmit.co https://l.clickia.io; form-action 'self' https://formsubmit.co https://l.clickia.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Contrato de arras: tipos, cuánto se paga y qué pasa si te echas atrás | Propitae</title>
 <meta name="description" content="Qué es el contrato de arras al comprar una vivienda, la diferencia entre arras penitenciales y confirmatorias, cuánto se entrega y qué pasa si alguien desiste.">
@@ -117,7 +117,7 @@
 }
 </script>
 <link rel="stylesheet" href="/assets/biblioteca/v1/biblioteca.css?v=2">
-<link rel="stylesheet" href="/assets/css/propitae.css?v=20261206b">
+<link rel="stylesheet" href="/assets/css/propitae.css?v=20261215a">
 </head>
 <body>
 <a class="sr-only" href="#contenido">Saltar al contenido</a>
@@ -191,7 +191,18 @@
 <h2 id="como-lo-hacemos-nosotros">Cómo lo hacemos nosotros</h2>
 <p>Comprador y vendedor se sientan en la misma mesa antes de firmar, leen juntos las condiciones y se resuelven las dudas. La señal va <strong>a la cuenta del propietario</strong>, con un contrato revisado por los abogados de Huspy. Nosotros no tocamos ese dinero.</p>
 <h2 id="preguntas-frecuentes">Preguntas frecuentes</h2><div class="faq"><details><summary>¿Cuánto se paga de arras?</summary><p>La ley no fija un porcentaje. En la práctica suele pactarse en torno al 10 % del precio, pero se puede acordar otra cantidad.</p></details><details><summary>¿Basta con citar el artículo 1454 en el contrato?</summary><p>No. El Tribunal Supremo ha dicho que la mera mención no basta: el contrato tiene que expresar claramente que las partes pueden desistir perdiendo o devolviendo duplicada la señal.</p></details><details><summary>¿A quién se paga la señal?</summary><p>Con nosotros, a la cuenta del propietario. Si en algún caso conviene que la guarde Huspy como depositaria, solo se hace con su autorización por escrito.</p></details></div>
-<aside class="cta-bloque"><strong>¿Quieres saber cuánto vale tu casa?</strong><span>Valoración gratuita y sin compromiso, con datos de ventas de tu zona.</span><a class="btn btn-azul" href="../../cita/">Pedir valoración</a></aside>
+<aside class="cta-bloque"><strong>¿Buscas casa en Madrid?</strong><span>Te ayudamos a encontrarla y a comprarla. Al comprador no le cobramos nada.</span><a class="btn btn-azul" href="../../inmuebles/">Ver inmuebles</a></aside>
+<form class="suscribir" action="https://l.clickia.io/e/propitae/suscribir" method="post" data-suscribir>
+<h2>Recibe los próximos artículos de Comprar</h2>
+<p>Un correo cuando publiquemos algo nuevo. Puedes añadir otros temas.</p>
+<fieldset><legend class="sr-only">Temas</legend><label><input type="checkbox" name="temas" value="vender"> Vender</label><label><input type="checkbox" name="temas" value="comprar" checked> Comprar</label><label><input type="checkbox" name="temas" value="hipotecas"> Hipotecas</label><label><input type="checkbox" name="temas" value="inversion"> Inversión</label></fieldset>
+<input type="email" name="email" required placeholder="Tu correo" autocomplete="email" aria-label="Tu correo">
+<input type="text" name="web" class="trampa" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="pagina" value="https://propitae.es/blog/arras-que-son-y-como-funcionan/">
+<button class="btn btn-negro btn-bloque" type="submit">Suscribirme</button>
+<p class="estado" role="status" hidden></p>
+<p class="legal">Te enviaremos un correo para confirmar. En cada envío puedes cambiar de temas o darte de baja con un clic. <a href="../../privacidad/">Privacidad</a></p>
+</form>
 <aside class="autor"><img src="../../assets/img/wilson.webp" alt="" width="72" height="72" loading="lazy"><div><strong>Wilson Vásquez</strong><br><span>Asesor inmobiliario de Huspy en Madrid. Técnico Superior en Proyectos de Edificación. <a href="../../equipo/wilson-vasquez/">Ver perfil</a></span></div></aside>
 <section class="fuentes"><h2>Fuentes</h2><ul><li><a href="https://www.legaltoday.com/?p=42987" rel="noopener" target="_blank">Legal Today · Arras penitenciales y artículo 1454 del Código Civil</a></li><li><a href="https://arquitasa.com/contrato-arras-vivienda/penitenciales" rel="noopener" target="_blank">Arquitasa · Contrato de arras penitenciales</a></li><li><a href="https://vlex.es/vid/contrato-arras-412251278" rel="noopener" target="_blank">vLex · Contrato de arras y STS 583/2018</a></li></ul><p>Datos consultados el 14 de noviembre de 2026. Si alguna cifra ha cambiado, avísanos y la actualizamos.</p></section>
 </div>
@@ -230,5 +241,6 @@
 <p>Esta web <strong>no usa cookies</strong> de seguimiento ni de publicidad. <a href="../../cookies/">Más información</a></p>
 <button type="button" class="aviso-cookies-ok">Entendido</button>
 </div>
+<script src="../../assets/js/suscribir.js" defer></script>
 </body>
 </html>

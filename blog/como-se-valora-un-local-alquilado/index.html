@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://biblioteca.clickia.io; img-src 'self' data: https://biblioteca.clickia.io; font-src 'self' https://biblioteca.clickia.io; connect-src 'self' https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://biblioteca.clickia.io; img-src 'self' data: https://biblioteca.clickia.io; font-src 'self' https://biblioteca.clickia.io; connect-src 'self' https://formsubmit.co https://l.clickia.io; form-action 'self' https://formsubmit.co https://l.clickia.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Cómo se valora un local alquilado: método y perfiles de comprador | Propitae</title>
 <meta name="description" content="Cómo se calcula el valor de un local comercial alquilado: capitalización de la renta, rentabilidad exigida, estado del contrato y por qué cada tipo de comprador paga un precio distinto.">
@@ -118,7 +118,7 @@
 }
 </script>
 <link rel="stylesheet" href="/assets/biblioteca/v1/biblioteca.css?v=2">
-<link rel="stylesheet" href="/assets/css/propitae.css?v=20261206b">
+<link rel="stylesheet" href="/assets/css/propitae.css?v=20261215a">
 </head>
 <body>
 <a class="sr-only" href="#contenido">Saltar al contenido</a>
@@ -228,7 +228,18 @@
 <p>Si un local se anuncia sin más, llegan compradores de todo tipo y casi siempre gana el que ofrece menos. La alternativa es valorar el local para cada perfil, ver quién pagaría más y dirigir la venta a ese comprador, muchas veces de forma discreta, sin publicar el inmueble.</p>
 <p>Es lo que hacemos en las valoraciones de casos especiales: las cuentas de cada perfil, a la vista, para que decidas con información. Si tienes un local, alquilado o vacío, cuéntanos y lo estudiamos.</p>
 <h2 id="preguntas-frecuentes">Preguntas frecuentes</h2><div class="faq"><details><summary>¿Qué rentabilidad pide un inversor por un local?</summary><p>Depende de la zona, del inquilino y del contrato. Un local en calle principal con un inquilino solvente y un contrato largo se paga con rentabilidades más bajas (es decir, a más precio) que uno en una calle secundaria o con el contrato a punto de vencer.</p></details><details><summary>¿Vale más un local vacío o alquilado?</summary><p>Depende de quién compre. Para un inversor, uno bien alquilado vale más. Para quien quiere usarlo para su negocio o transformarlo, a veces vale más vacío.</p></details><details><summary>¿Hacéis valoraciones de locales?</summary><p>Sí. Valoramos los inmuebles especiales por perfiles de comprador (usuario, inversor, promotor y transformador), con las cuentas a la vista.</p></details></div>
-<aside class="cta-bloque"><strong>¿Quieres saber cuánto vale tu casa?</strong><span>Valoración gratuita y sin compromiso, con datos de ventas de tu zona.</span><a class="btn btn-azul" href="../../cita/">Pedir valoración</a></aside>
+<aside class="cta-bloque"><strong>¿Buscas dónde invertir en Madrid?</strong><span>Inmuebles en venta cada día, con los números a la vista.</span><a class="btn btn-azul" href="../../inmuebles/">Ver inmuebles</a></aside>
+<form class="suscribir" action="https://l.clickia.io/e/propitae/suscribir" method="post" data-suscribir>
+<h2>Recibe los próximos artículos de Inversión</h2>
+<p>Un correo cuando publiquemos algo nuevo. Puedes añadir otros temas.</p>
+<fieldset><legend class="sr-only">Temas</legend><label><input type="checkbox" name="temas" value="vender"> Vender</label><label><input type="checkbox" name="temas" value="comprar"> Comprar</label><label><input type="checkbox" name="temas" value="hipotecas"> Hipotecas</label><label><input type="checkbox" name="temas" value="inversion" checked> Inversión</label></fieldset>
+<input type="email" name="email" required placeholder="Tu correo" autocomplete="email" aria-label="Tu correo">
+<input type="text" name="web" class="trampa" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="pagina" value="https://propitae.es/blog/como-se-valora-un-local-alquilado/">
+<button class="btn btn-negro btn-bloque" type="submit">Suscribirme</button>
+<p class="estado" role="status" hidden></p>
+<p class="legal">Te enviaremos un correo para confirmar. En cada envío puedes cambiar de temas o darte de baja con un clic. <a href="../../privacidad/">Privacidad</a></p>
+</form>
 <aside class="autor"><img src="../../assets/img/wilson.webp" alt="" width="72" height="72" loading="lazy"><div><strong>Wilson Vásquez</strong><br><span>Asesor inmobiliario de Huspy en Madrid. Técnico Superior en Proyectos de Edificación. <a href="../../equipo/wilson-vasquez/">Ver perfil</a></span></div></aside>
 
 </div>
@@ -262,5 +273,6 @@
 <p>Esta web <strong>no usa cookies</strong> de seguimiento ni de publicidad. <a href="../../cookies/">Más información</a></p>
 <button type="button" class="aviso-cookies-ok">Entendido</button>
 </div>
+<script src="../../assets/js/suscribir.js" defer></script>
 </body>
 </html>
