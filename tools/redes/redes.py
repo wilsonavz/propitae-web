@@ -242,8 +242,8 @@ def rodajes(f, carpeta):
     p = int(f['precio']); ops = sorted({_redondo(p * .82), p, _redondo(p * 1.2)})
     if len(ops) == 3:
         giro = sum(map(ord, f['ref'])) % 3; ops = ops[giro:] + ops[:giro]
-        out.append({'tipo': 'adivinanza', 'salida': str(carpeta / 'video-adivinanza.mp4'), 'portada': 0, 'fotos': _arriba(fotos, 4, 2.6), 'cierre': 10.2, 'total': 10.2 + CIERRE, 'fin': fin,
-                    'quiz': {'opciones': [num(o) + ' €' for o in ops], 'buena': ops.index(p), 't_op': [0, 0, 0], 't_cuenta': 3.6, 't_res': 6.6},
+        out.append({'tipo': 'adivinanza', 'salida': str(carpeta / 'video-adivinanza.mp4'), 'portada': 2.0, 'fotos': _arriba(fotos, 4, 2.6), 'cierre': 10.2, 'total': 10.2 + CIERRE, 'fin': fin,
+                    'quiz': {'opciones': [num(o) + ' €' for o in ops], 'buena': ops.index(p), 't_op': [.3, .5, .7], 't_cuenta': 3.6, 't_res': 6.6},
                     'textos': [{'t0': 0, 't1': 6.6, 'grande': '¿Cuánto cuesta?', 'bajo': f'{f["nombre"]} · ' + ' · '.join(largos)},
                                {'t0': 6.6, 't1': 10.2, 'sobre': f['nombre'], 'grande': precio, 'clase': 'xl' if len(precio) <= 10 else '', 'bajo': '¿Has acertado? Cuéntalo en comentarios'}]})
     # 2 · el recorrido: una sola foto grande cada vez, con calma, y el texto debajo
@@ -252,7 +252,7 @@ def rodajes(f, carpeta):
           {'sobre': 'Y además', 'grande': extra, 'clase': 'l' if len(extra) > 12 else '', 'fichas': puntos[1:4]},
           {**caro, 'dura': 3.4}]
     t = _seguidos(tx); n = max(3, round(t / 2.6))
-    out.append({'tipo': 'recorrido', 'salida': str(carpeta / 'video.mp4'), 'portada': 0, 'fotos': _arriba(fotos, n, round(t / n, 2)), 'cierre': t, 'total': t + CIERRE, 'fin': fin, 'textos': tx})
+    out.append({'tipo': 'recorrido', 'salida': str(carpeta / 'video.mp4'), 'portada': 2.0, 'fotos': _arriba(fotos, n, round(t / n, 2)), 'cierre': t, 'total': t + CIERRE, 'fin': fin, 'textos': tx})
     return out
 
 

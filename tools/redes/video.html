@@ -129,10 +129,12 @@ window.cuadro = t => {
     const sig = planos[v][i + 1], fin = sig ? sig.t0 + .85 : d.total;
     if (t < p.t0 || t > fin) { p.im.style.visibility = 'hidden'; return; }
     p.im.style.visibility = 'visible';
-    const vida = fija((t - Math.max(0, p.t0)) / (fin - Math.max(0, p.t0)));
-    const z = p.k % 2 ? 1.05 - .04 * vida : 1.01 + .04 * vida;        // una acerca, la otra aleja; despacio
+    const vida = fija((t - Math.max(0, p.t0)) / Math.min(4.5, fin - Math.max(0, p.t0)));   // el movimiento se hace en lo que dura la foto, 4,5 s como mucho
+    const z = p.k % 2 ? 1.14 - .12 * vida : 1.02 + .12 * vida;        // una acerca y la otra aleja: un 12 %, que se note
+    const paseo = (z - 1) * 430 * (2 * vida - 1) * p.lado / z;         // y se desplaza un poco, sin enseñar el borde
     const e = p.t0 < 0 ? 1 : entraSale((t - p.t0) / .8);               // entra descubriéndose de lado
-    p.im.style.transform = `scale(${z}) translateX(${(1 - e) * 60 * p.lado}px)`;
+    const golpe = p.t0 < 0 ? 1 + .22 * (1 - sale(t / 1.1)) : 1;        // la primera foto entra de cerca y se abre: desde el primer cuadro se mueve
+    p.im.style.transform = `scale(${z * golpe}) translateX(${(1 - e) * 60 * p.lado + paseo}px)`;
     p.im.style.clipPath = p.lado > 0 ? `inset(0 0 0 ${(1 - e) * 100}%)` : `inset(0 ${(1 - e) * 100}% 0 0)`;
   });
   $('#barra').style.width = fija(t / d.cierre) * 1080 + 'px';
@@ -142,7 +144,7 @@ window.cuadro = t => {
     if (!dentro) continue;
     const fuera = 1 - fija((t - (x.t1 - .25)) / .25);
     b.piezas.forEach((el, j) => {
-      const e = x.t0 <= 0 ? 1 : sale((t - x.t0 - j * .09) / .55);
+      const e = sale((t - x.t0 - j * .09) / .55);
       el.style.opacity = e * fuera; el.style.transform = `translateY(${(1 - e) * 46}px)`;
     });
     if (x.cuenta) b.el.querySelector('.grande').textContent = miles(x.cuenta * (.72 + .28 * sale((t - x.t0) / 1.1))) + ' €';
@@ -151,7 +153,7 @@ window.cuadro = t => {
   $('#cuenta').style.display = 'none';
   if (q) {
     ops.forEach((el, i) => {
-      const e = q.t_op[i] <= 0 ? 1 : sale((t - q.t_op[i]) / .5), dicho = t >= q.t_res;
+      const e = sale((t - q.t_op[i]) / .5), dicho = t >= q.t_res;
       el.style.opacity = e * (dicho && i !== q.buena ? 1 - .65 * sale((t - q.t_res) / .4) : 1);
       el.style.transform = `translateX(${(1 - e) * 80}px) scale(${dicho && i === q.buena ? 1 + .03 * sale((t - q.t_res) / .4) : 1})`;
       el.classList.toggle('si', dicho && i === q.buena);
@@ -162,7 +164,7 @@ window.cuadro = t => {
       $('#cuenta').style.transform = `scale(${1 + .12 * (1 - sale(late / .3))})`;
     }
   }
-  etis.forEach((el, i) => { const e = d.filas[i].t0 <= 0 ? 1 : sale((t - d.filas[i].t0 - .35) / .5); el.style.opacity = e; el.style.transform = `translateY(${(1 - e) * 30}px)`; });
+  etis.forEach((el, i) => { const e = sale((t - d.filas[i].t0 - .35) / .5); el.style.opacity = e; el.style.transform = `translateY(${(1 - e) * 30}px)`; });
   frases.forEach((el, i) => {
     const x = d.relato[i], dentro = t >= x.t0 && t < x.t1;
     el.style.visibility = dentro ? 'visible' : 'hidden';
