@@ -12,16 +12,20 @@ Web estática de Propitae. Desde el 13/12/2026 la publica Cloudflare (Worker `pr
 /equipo/                   Equipo
 /equipo/wilson-vasquez/    Tarjeta digital: index.html, .vcf (guardar contacto), qr.png y qr.svg
 /equipo/alexandra-pilapanta/
-/blog/                     Portada del blog
-/blog/plantilla-articulo/  Plantilla para copiar (no se indexa)
+/blog/                     Blog con suscripción por temas (las altas van a Escritos, l.clickia.io/e/propitae)
+/blog/plantilla-articulo/  Plantilla del artículo (no se indexa)
+/vender/  /cita/           Captación de vendedores y reserva de cita
+/casa/                     «Busco casa»: una pregunta por pantalla (entra en la Planta del CRM)
+/personal-shopper/  /financiacion/  /gestiones/  /ayuda/   Servicios (/ayuda no se indexa)
 /dossier/                  Dosieres PDF de inmuebles (no se indexa; solo dosieres comerciales, NUNCA datos personales)
-/inmuebles/                Catálogo de inmuebles (próximamente, no se indexa todavía)
+/inmuebles/                Catálogo de inmuebles, nuestros y de la red Huspy (tools/red.py)
 /herramientas/             Accesos internos del equipo (no se indexa; NO poner datos de clientes)
 /aviso-legal/  /privacidad/  /cookies/   Páginas legales (borrador)
 /gracias/                  Página tras enviar el formulario (no se indexa)
 /404.html                  Página de error
 /.well-known/security.txt  Contacto para avisar de fallos de seguridad
-/assets/css/               fonts.css (tipografías) y base.css (estilos compartidos)
+/assets/css/               Estilos (copia propia de la Biblioteca, propitae.css y marca.css)
+/tools/                    Generadores: generar.py (catálogo, blog, sitemap, llms), red.py (inmuebles de la red), dosier.py, blog/ (un .md por artículo), cabecera.html y pie.html
 /assets/js/main.js         Formulario de contacto
 /assets/img/               Imágenes, logos e iconos
 /assets/fonts/             Tipografías Inter Tight e Instrument Serif (licencia OFL)
@@ -34,6 +38,8 @@ Cada página vive en su carpeta como `index.html`, así las direcciones quedan l
 `propitae.es/equipo/wilson-vasquez/`.
 
 ## Publicar un artículo
+
+**Desde el 15/12/2026 los artículos se escriben y aprueban en Escritos** (app.clickia.io/escritos, repositorio `clickia-app`): al publicar, Escritos deja `tools/blog/<slug>.md` aquí y `tools/generar.py` rehace el blog. Voz: `propitae-empresa/marca/voz-articulos.md`. Los pasos a mano de abajo quedan como respaldo.
 
 1. Copia `blog/plantilla-articulo/` y renombra la carpeta con la URL (minúsculas, guiones, sin tildes).
 2. Edita título, descripción, URL canónica, fechas y el bloque `application/ld+json`.
@@ -69,3 +75,6 @@ Envía a hola@propitae.es mediante FormSubmit (formsubmit.co), sin servidor prop
 - Sin cookies, sin scripts de terceros, tipografías en local.
 - En GitHub: activa la verificación en dos pasos, marca "Enforce HTTPS" en Settings › Pages y verifica el dominio en Settings › Pages (o en la configuración de tu cuenta) para evitar que otro lo use.
 - No subas nunca contraseñas, claves ni datos de clientes al repositorio: todo lo que hay aquí es público.
+
+## Mapas al día
+Una sección nueva de la web se apunta, en el mismo PR, en «Estructura» de este README, en `propitae-empresa/sistemas/web.md` y en el mapa de webs (`matriz/referencia/mapa-de-webs.md`). Lo comprueba `python3 matriz/eficiencia/mapas.py`.
