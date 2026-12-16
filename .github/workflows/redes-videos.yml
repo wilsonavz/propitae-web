@@ -1,0 +1,61 @@
+# Vídeos del día: tres al día en Instagram y Facebook de Propitae, cada uno una hora antes de una punta
+# de uso (07:30 recorrido, 13:00 «¿Cuál te quedas?», 20:00 adivinanza; hora de Madrid, en tools/redes/videos.json).
+# Cada vuelta mira si toca alguno; solo entonces monta el rodaje, lo rueda con las fotos de la web y lo sube
+# por la API oficial de Meta. Como mucho uno por vuelta. La llave va en el secreto META_TOKEN.
+# Para pararlo: "encendido": false en tools/redes/videos.json.
+name: Vídeos del día
+on:
+  schedule:
+    - cron: '7,27,47 5-21 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: redes-videos
+  cancel-in-progress: false
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: ¿Toca alguno?
+        id: toca
+        run: |
+          set -- $(python3 tools/redes/publicar.py video-toca)
+          echo "tipo=$1" >> "$GITHUB_OUTPUT"
+          echo "fecha=$2" >> "$GITHUB_OUTPUT"
+          echo "Toca: ${1:-nada} $2"
+      - name: Preparar el rodaje
+        if: steps.toca.outputs.tipo != ''
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-inter
+          npm install --no-save --silent playwright
+          npx playwright install --with-deps chromium
+      - name: Rodar
+        if: steps.toca.outputs.tipo != ''
+        run: python3 tools/redes/redes.py video ${{ steps.toca.outputs.tipo }} ${{ steps.toca.outputs.fecha }} "$RUNNER_TEMP/video"
+      - name: Publicar
+        if: steps.toca.outputs.tipo != ''
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: python3 tools/redes/publicar.py video "$RUNNER_TEMP/video"
+      - name: Apuntar lo publicado
+        if: always() && steps.toca.outputs.tipo != ''
+        run: |
+          git config user.name "propitae-bot"
+          git config user.email "hola@propitae.es"
+          git add tools/redes/publicado-meta.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Redes: vídeo publicado"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q && git push && exit 0
+            sleep $((i * 10))
+          done
+          echo "No se pudo guardar lo publicado: apúntalo a mano en tools/redes/publicado-meta.json" && exit 1

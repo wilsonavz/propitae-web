@@ -17,6 +17,7 @@ Uso:
   python3 tools/redes/redes.py lote SALIDA [--n 5]      elige los 5 siguientes y genera todo en SALIDA/lote-NN/
   python3 tools/redes/redes.py lote SALIDA --refs PT-MAD-01,PT-COS-01
   python3 tools/redes/redes.py lote SALIDA --n 20 --privado red-privado.json   por turnos, sin juntar compañeros
+  python3 tools/redes/redes.py video recorrido|cual|adivinanza AAAA-MM-DD SALIDA   el vídeo de esa hora (lo usa la acción «Vídeos del día»)
   python3 tools/redes/redes.py hecho SALIDA/lote-NN      apunta el lote como publicado (tools/redes/publicados.json)
 
 Reglas: nunca calle ni número, ni ref de Huspy ni compañero. Lo vendido no se genera
@@ -280,7 +281,51 @@ def que_compras(fichas, dest, vuelta=0):
     textos = [{'t0': 0, 't1': t, 'sobre': 'Tres casas en Madrid', 'grande': '¿Cuál te quedas?', 'clase': 'l'},
               {'t0': t, 't1': t + 3.6, 'sobre': '¿Cuál te quedas?', 'grande': 'Escribe 1, 2 o 3', 'clase': 'l', 'bajo': 'Te leemos en comentarios'}]
     fin = {'foto': _fotos(casas[0])[0], 'nombre': 'Las tres están en', 'precio': WEB, 'datos': 'Sin comisión para el comprador', 'wa': WHATSAPP, 'web': ''}
-    return {'tipo': 'tres', 'salida': str(dest / 'cual-te-quedas.mp4'), 'portada': t - .6, 'fotos': fotos, 'filas': filas, 'cierre': t + 3.6, 'total': t + 3.6 + CIERRE, 'fin': fin, 'textos': textos}
+    return {'casas': [{'precio': x['precio'], 'texto': x['texto']} for x in filas], 'tipo': 'tres', 'salida': str(dest / 'cual-te-quedas.mp4'), 'portada': t - .6, 'fotos': fotos, 'filas': filas, 'cierre': t + 3.6, 'total': t + 3.6 + CIERRE, 'fin': fin, 'textos': textos}
+
+
+# ---------------------------------------------------------------- el vídeo de cada hora
+def _tags(f):
+    t = ['#' + re.sub(r'[^a-z0-9ñ]', '', red.slug(f['lugar']).replace('-', '')), '#inmobiliaria', '#viviendaenventa']
+    return ' '.join(['#pisosmadrid' if f['municipio'] == 'Madrid' else '#comunidaddemadrid'] + t)
+
+
+def video_del_dia(tipo, fecha, salida):
+    """Rueda UN vídeo para ese día y deja video.json con el archivo, el segundo de la portada y los textos.
+    tipo: recorrido | cual | adivinanza. La casa sale de la fecha: se da la vuelta entera a la red antes de repetir,
+    y la adivinanza va media vuelta por delante del recorrido para que el mismo día no sean la misma casa."""
+    fichas = sorted([f for f in preparar() if len(f['fotos']) >= 4], key=lambda f: f['ref'])
+    n = datetime.date.fromisoformat(fecha).toordinal()
+    dest = pathlib.Path(salida); dest.mkdir(parents=True, exist_ok=True)
+    if tipo == 'cual':
+        r = que_compras(fichas, dest, n)
+        if not r: raise SystemExit('No hay tres casas de precio parecido para «¿Cuál te quedas?»')
+        lineas = [f'{i + 1} · {c["texto"]} · {c["precio"]}' for i, c in enumerate(r['casas'])]
+        ig = '\n'.join(['Tres casas en Madrid. ¿Cuál te quedas?', 'Escribe 1, 2 o 3.', '', *lineas, '',
+                        'Las tres están en propitae.es (enlace en el perfil).', '', '#pisosmadrid #inmobiliaria #viviendaenventa'])
+        fb = '\n'.join(['Tres casas en Madrid. ¿Cuál te quedas?', 'Escribe 1, 2 o 3.', '', *lineas, '', 'Las tres están en https://propitae.es/inmuebles/'])
+        ref = 'tres'
+    else:
+        desde = n + (len(fichas) // 2 if tipo == 'adivinanza' else 0)
+        for k in range(len(fichas)):   # la adivinanza no sale si los tres precios no son distintos: pasa a la siguiente
+            f = fichas[(desde + k) % len(fichas)]
+            r = next((x for x in rodajes(f, dest) if x['tipo'] == tipo), None)
+            if r: break
+        else:
+            raise SystemExit('No hay casa para ' + tipo)
+        tx, ref = textos(f), f['ref']
+        if tipo == 'adivinanza':
+            cab = ['¿Cuánto dirías que cuesta?', '', f['nombre'], ' · '.join(f['datos_largos']), '', 'La respuesta, en el vídeo. ¿Has acertado?']
+            ig = '\n'.join(cab + ['', 'Más fotos y todos los datos en propitae.es (enlace en el perfil).', '', f'Ref. {ref}', '', _tags(f)])
+            fb = '\n'.join(cab + ['', 'Más fotos y todos los datos:', f['url'], '', f'Ref. {ref}'])
+        else:
+            ig, fb = tx['Instagram'], tx['Facebook']
+    (dest / 'rodajes.json').write_text(json.dumps([r], ensure_ascii=False), encoding='utf-8')
+    subprocess.run(['node', str(AQUI / 'rodar.mjs'), str(dest / 'rodajes.json'), str(AQUI / 'video.html')], check=True)
+    (dest / 'rodajes.json').unlink()
+    (dest / 'video.json').write_text(json.dumps({'tipo': tipo, 'fecha': fecha, 'ref': ref, 'mp4': r['salida'], 'portada_s': r.get('portada', 1.5),
+                                                  'instagram': ig, 'facebook': fb}, ensure_ascii=False, indent=1), encoding='utf-8')
+    print(tipo, fecha, ref, r['salida'])
 
 
 def lote(salida, n, refs=None, privado=None):
@@ -334,6 +379,8 @@ if __name__ == '__main__':
         refs = a[a.index('--refs') + 1].split(',') if '--refs' in a else None
         privado = a[a.index('--privado') + 1] if '--privado' in a else None
         lote(a[1], n, refs, privado)
+    elif a and a[0] == 'video':
+        video_del_dia(a[1], a[2], a[3])
     elif a and a[0] == 'hecho':
         # hecho CARPETA_DEL_LOTE  → apunta sus refs como publicadas hoy
         refs = (pathlib.Path(a[1]) / '.refs').read_text().split(',')

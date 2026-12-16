@@ -22,8 +22,10 @@ for (const r of lista) {
     await pagina.evaluate(t => window.cuadro(t), r.portada);
     await pagina.screenshot({ path: r.salida.replace(/\.mp4$/, '-portada.jpg'), type: 'jpeg', quality: 92, clip: { x: 0, y: 0, width: 1080, height: 1920 } });
   }
+  // con una pista de audio en silencio: Instagram y Facebook tratan mejor un vídeo que la trae
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
-    '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-pix_fmt', 'yuv420p', '-color_range', 'tv', '-movflags', '+faststart', r.salida],
+    '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-shortest',
+    '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-pix_fmt', 'yuv420p', '-color_range', 'tv', '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', r.salida],
     { stdio: ['pipe', 'inherit', 'inherit'] });
   const fin = new Promise((ok, mal) => ff.on('close', c => c ? mal(new Error('ffmpeg ' + c)) : ok()));
   const n = Math.round(r.total * FPS);
