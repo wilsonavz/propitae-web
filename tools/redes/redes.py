@@ -7,7 +7,7 @@ de cada inmueble, todo lo que hace falta para publicarlo:
   carrusel/01..07.jpg   4:5 (1080×1350): portada, 5 fotos y cierre      → Instagram, Facebook, TikTok (fotos)
   video-adivinanza.mp4  9:16 (1080×1920), «¿Cuánto cuesta?»: tres precios, cuenta atrás y la respuesta → Reels, TikTok
   video.mp4             el recorrido: una foto grande cada vez y el texto debajo  → estados de WhatsApp, Reels
-  (cada vídeo con su -portada.jpg; y en la carpeta del lote, que-compras.mp4: tres casas de la red
+  (cada vídeo con su -portada.jpg; y en la carpeta del lote, cual-te-quedas.mp4: tres casas de la red
    de precio parecido en pantalla y «¿cuál te quedas?»)
   estado.jpg            9:16, la portada en vertical                     → estado de WhatsApp (si no va el vídeo)
   textos.md             textos de Instagram, Facebook, TikTok, estado y grupos
@@ -257,7 +257,7 @@ def rodajes(f, carpeta):
 
 
 def que_compras(fichas, dest, vuelta=0):
-    """«Qué compras en Madrid por…»: tres casas de la red de precio parecido y barrios distintos, las tres en pantalla,
+    """«¿Cuál te quedas?»: tres casas de la red de precio parecido y barrios distintos, las tres en pantalla,
     y la pregunta «¿cuál te quedas?» para que comenten."""
     for k in range(5):
         tope = (500000, 300000, 200000, 750000, 1000000)[(vuelta + k) % 5]
@@ -276,10 +276,11 @@ def que_compras(fichas, dest, vuelta=0):
         m2 = next((d for d in f['datos'] if 'm²' in d), '')
         filas.append({'t0': t0, 'precio': num(f['precio']) + ' €', 'texto': ' · '.join(x for x in (f['lugar'], m2) if x)})
     t = 3 * 3.0 + .6
-    textos = [{'t0': 0, 't1': t, 'sobre': 'Madrid, hoy', 'grande': f'Qué compras por {num(tope)} €', 'clase': 'l'},
-              {'t0': t, 't1': t + 3.6, 'sobre': f'Por {num(tope)} €', 'grande': '¿Cuál te quedas?', 'clase': 'l', 'bajo': 'Escribe 1, 2 o 3 en comentarios'}]
+    # el título no lleva precio: cada casa enseña el suyo, el de verdad
+    textos = [{'t0': 0, 't1': t, 'sobre': 'Tres casas en Madrid', 'grande': '¿Cuál te quedas?', 'clase': 'l'},
+              {'t0': t, 't1': t + 3.6, 'sobre': '¿Cuál te quedas?', 'grande': 'Escribe 1, 2 o 3', 'clase': 'l', 'bajo': 'Te leemos en comentarios'}]
     fin = {'foto': _fotos(casas[0])[0], 'nombre': 'Las tres están en', 'precio': WEB + '/inmuebles', 'datos': 'Sin comisión para el comprador', 'wa': WHATSAPP, 'web': WEB}
-    return {'tipo': 'tres', 'salida': str(dest / 'que-compras.mp4'), 'portada': t - .6, 'fotos': fotos, 'filas': filas, 'cierre': t + 3.6, 'total': t + 3.6 + CIERRE, 'fin': fin, 'textos': textos}
+    return {'tipo': 'tres', 'salida': str(dest / 'cual-te-quedas.mp4'), 'portada': t - .6, 'fotos': fotos, 'filas': filas, 'cierre': t + 3.6, 'total': t + 3.6 + CIERRE, 'fin': fin, 'textos': textos}
 
 
 def lote(salida, n, refs=None, privado=None):
