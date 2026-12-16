@@ -5,11 +5,10 @@ Lee inmuebles/red.json (la misma fuente que la web), elige el lote del día y sa
 de cada inmueble, todo lo que hace falta para publicarlo:
 
   carrusel/01..07.jpg   4:5 (1080×1350): portada, 5 fotos y cierre      → Instagram, Facebook, TikTok (fotos)
-  video.mp4             9:16 (1080×1920), unos 14 s con transiciones     → Reels, TikTok, estados de WhatsApp
-  video-b.mp4           «Por dentro»: titular, cortes rápidos y un dato por foto (unos 10 s)
-  video-c.mp4           «¿Cuánto cuesta?»: las fotos sin precio y el precio al final (unos 13 s)
-                        Tres versiones de la misma casa (16/12/2026): se publican las tres y la que más
-                        consultas trae es la que se promociona.
+  video-adivinanza.mp4  9:16 (1080×1920), «¿Cuánto cuesta?»: tres precios, cuenta atrás y la respuesta → Reels, TikTok
+  video.mp4             el recorrido: una foto grande cada vez y el texto debajo  → estados de WhatsApp, Reels
+  (cada vídeo con su -portada.jpg; y en la carpeta del lote, que-compras.mp4: tres casas de la red
+   de precio parecido en pantalla y «¿cuál te quedas?»)
   estado.jpg            9:16, la portada en vertical                     → estado de WhatsApp (si no va el vídeo)
   textos.md             textos de Instagram, Facebook, TikTok, estado y grupos
   substack.html         el artículo, listo para pegar
@@ -179,52 +178,108 @@ def piezas(f, carpeta):
             lista.append({**base, 'modo': 'foto', 'formato': formato, 'foto': fotos[k], 'n': k + 1, 'total': 7,
                           'salida': str(carpeta / sufijo.format(k + 1))})
         lista.append({**base, 'modo': 'cierre', 'formato': formato, 'foto': fotos[0], 'salida': str(carpeta / sufijo.format(7))})
-    # Versión B «Por dentro»: titular sobre la segunda mejor foto, un dato por foto, cierre
-    v = lambda sub, k: str(carpeta / sub / f'{k:02d}.jpg')
-    sueltos = (f['datos'] + [p for p in f['puntos'] if p not in f['datos']] + [f['estado_corto']] * 5)[:5]
-    lista.append({**base, 'modo': 'gancho', 'formato': 'v', 'foto': fotos[1], 'titular': f'{f["nombre"]}, por dentro', 'bajo': base['precio'] + ' · ' + f['lugar_largo'], 'salida': v('video-b', 1)})
-    for k in range(5):
-        lista.append({**base, 'modo': 'dato', 'formato': 'v', 'foto': fotos[(k + 2) % 6], 'dato': sueltos[k], 'salida': v('video-b', k + 2)})
-    lista.append({**base, 'modo': 'cierre', 'formato': 'v', 'foto': fotos[0], 'salida': v('video-b', 7)})
-    # Versión C «¿Cuánto cuesta?»: pregunta, fotos sin precio en otro orden, el precio al final
-    lista.append({**base, 'modo': 'gancho', 'formato': 'v', 'foto': fotos[2], 'titular': '¿Cuánto dirías que cuesta?', 'bajo': f'{f["tipo"]} en {f["lugar_largo"]}', 'salida': v('video-c', 1)})
-    for k, i in enumerate((5, 4, 3, 1)):
-        lista.append({**base, 'modo': 'dato', 'formato': 'v', 'foto': fotos[i], 'dato': sueltos[k], 'salida': v('video-c', k + 2)})
-    lista.append({**base, 'modo': 'precio', 'formato': 'v', 'foto': fotos[0], 'salida': v('video-c', 6)})
-    lista.append({**base, 'modo': 'cierre', 'formato': 'v', 'foto': fotos[0], 'salida': v('video-c', 7)})
     return lista
 
 
-# Montaje de cada versión: segundos por imagen, duración y tipo de transición (se alternan), segundos del titular y del final
-MONTAJES = {
-    'video':   {'d': 2.4, 't': 0.5, 'trans': ['fade'], 'primera': 2.4, 'ultima': 3.4},
-    'video-b': {'d': 1.3, 't': 0.3, 'trans': ['slideleft', 'slideup'], 'primera': 2.0, 'ultima': 3.0},
-    'video-c': {'d': 1.7, 't': 0.4, 'trans': ['smoothleft', 'fade'], 'primera': 2.4, 'ultima': 3.0, 'penultima': 2.6},
-}
+# ---------------------------------------------------------------- vídeos
+# Un vídeo por casa, rodado cuadro a cuadro con video.html (rodar.mjs). Las fotos no se estiran: dos ventanas a su
+# tamaño real y los textos en medio. «paso» = segundos entre cambio y cambio de foto.
 
 
-def video(carpeta, sub='video'):
-    """Las 7 imágenes verticales de una versión → vídeo con su montaje: zoom suave y transiciones."""
-    m = MONTAJES[sub]; t = m['t']
-    imgs = [carpeta / sub / f'{k:02d}.jpg' for k in range(1, 8)]
-    durs = [m['primera']] + [m['d']] * 5 + [m['ultima']]
-    if 'penultima' in m: durs[5] = m['penultima']
-    ent, fil = [], []
-    for k, im in enumerate(imgs):
-        dur = durs[k]
-        ent += ['-loop', '1', '-t', f'{dur}', '-i', str(im)]
-        # zoom suave (4 %), alterno: acerca y aleja
-        z = f'1+0.04*t/{dur}' if k % 2 == 0 else f'1.04-0.04*t/{dur}'
-        fil.append(f"[{k}:v]fps=30,scale=w='trunc(1080*({z})/2)*2':h=-2:eval=frame,crop=1080:1920,setsar=1,format=yuv420p[s{k}]")
-    prev, off = 's0', durs[0] - t
-    for k in range(1, len(imgs)):
-        tr = 'fade' if k == len(imgs) - 1 else m['trans'][(k - 1) % len(m['trans'])]
-        fil.append(f'[{prev}][s{k}]xfade=transition={tr}:duration={t}:offset={off:.2f}[x{k}]')
-        prev, off = f'x{k}', off + durs[k] - t
-    cmd = ['ffmpeg', '-y', '-loglevel', 'error', *ent, '-filter_complex', ';'.join(fil), '-map', f'[{prev}]',
-           '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-movflags', '+faststart',
-           str(carpeta / f'{sub}.mp4')]
-    subprocess.run(cmd, check=True)
+def _fotos(f):
+    fotos = [str((RAIZ / 'inmuebles' / f['slug'] / 'fotos' / f'{c}.webp').resolve()) for c, _ in f['fotos']]
+    elegida = PORTADAS.get(f['ref'])
+    if elegida and 1 < elegida <= len(fotos):
+        fotos.insert(0, fotos.pop(elegida - 1))
+    return fotos
+
+
+def _alternas(fotos, n, paso, desde=0):
+    """n fotos repartidas en las dos ventanas: arriba, abajo, arriba… una cada «paso» segundos."""
+    return [{'src': fotos[(desde + k) % len(fotos)], 'v': 'ab'[k % 2], 't0': 0 if k < 2 else (k - 1) * paso} for k in range(n)]
+
+
+def _arriba(fotos, n, paso, desde=0):
+    return [{'src': fotos[(desde + k) % len(fotos)], 'v': 'a', 't0': k * paso} for k in range(n)]
+
+
+def _lee(*textos):
+    """Segundos que un texto necesita en pantalla: uno para que entre y 0,3 por palabra (Wilson, 16/12: ni correr ni
+    alargar; cada cambio, el tiempo justo). Entre 1,8 y 4,5."""
+    n = sum(len(str(t).split()) for t in textos if t)
+    return round(min(4.5, max(1.8, 1.0 + .3 * n)), 1)
+
+
+def _seguidos(bloques, t=0):
+    """Pone t0 y t1 a cada bloque, uno detrás de otro, según lo que se tarda en leerlo."""
+    for b in bloques:
+        d = b.pop('dura', None) or _lee(b.get('sobre'), b.get('grande'), b.get('texto'), b.get('bajo'), *(b.get('fichas') or []))
+        b['t0'], b['t1'] = round(t, 1), round(t + d, 1); t += d
+    return round(t, 1)
+
+
+CIERRE = 3.2   # segundos del final con el WhatsApp
+
+
+def _redondo(x):
+    paso = 5000 if x < 400000 else 10000 if x < 1000000 else 50000
+    return int(round(x / paso) * paso)
+
+
+def rodajes(f, carpeta):
+    """Tres vídeos distintos de la misma casa (Wilson, 16/12/2026): cambia el diseño y lo que cuentan, no solo el texto.
+    Ritmo pausado: cada texto dura lo que se tarda en leerlo dos veces."""
+    fotos = _fotos(f)
+    precio, lugar = num(f['precio']) + ' €', f['lugar_largo']
+    largos, puntos = f['datos_largos'], [p for p in f['puntos'] if p not in f['datos']]
+    metros = next((d for d in largos if 'm²' in d), largos[0] if largos else f['tipo'])
+    resto = [d for d in largos if d != metros]
+    extra = puntos[0] if puntos else (f['estado_corto'] or f['tipo'])
+    fin = {'foto': fotos[0], 'nombre': f['nombre'], 'precio': precio, 'datos': ' · '.join(largos), 'wa': WHATSAPP, 'web': WEB}
+    caro = {'sobre': f['nombre'], 'grande': precio, 'clase': 'xl' if len(precio) <= 10 else '', 'cuenta': f['precio'], 'bajo': 'Sin comisión para el comprador'}
+    out = []
+    # 1 · la adivinanza (la que más comentarios pide): el primer cuadro ya trae la pregunta y los tres precios
+    p = int(f['precio']); ops = sorted({_redondo(p * .82), p, _redondo(p * 1.2)})
+    if len(ops) == 3:
+        giro = sum(map(ord, f['ref'])) % 3; ops = ops[giro:] + ops[:giro]
+        out.append({'tipo': 'adivinanza', 'salida': str(carpeta / 'video-adivinanza.mp4'), 'portada': 0, 'fotos': _arriba(fotos, 4, 2.6), 'cierre': 10.2, 'total': 10.2 + CIERRE, 'fin': fin,
+                    'quiz': {'opciones': [num(o) + ' €' for o in ops], 'buena': ops.index(p), 't_op': [0, 0, 0], 't_cuenta': 3.6, 't_res': 6.6},
+                    'textos': [{'t0': 0, 't1': 6.6, 'grande': '¿Cuánto cuesta?', 'bajo': f'{f["nombre"]} · ' + ' · '.join(largos)},
+                               {'t0': 6.6, 't1': 10.2, 'sobre': f['nombre'], 'grande': precio, 'clase': 'xl' if len(precio) <= 10 else '', 'bajo': '¿Has acertado? Cuéntalo en comentarios'}]})
+    # 2 · el recorrido: una sola foto grande cada vez, con calma, y el texto debajo
+    tx = [{'sobre': 'En venta · ' + lugar, 'grande': f['nombre'], 'clase': 'l', 'fichas': [precio], 'dura': 3.2},
+          {'grande': metros, 'clase': 'xl', 'fichas': resto},
+          {'sobre': 'Y además', 'grande': extra, 'clase': 'l' if len(extra) > 12 else '', 'fichas': puntos[1:4]},
+          {**caro, 'dura': 3.4}]
+    t = _seguidos(tx); n = max(3, round(t / 2.6))
+    out.append({'tipo': 'recorrido', 'salida': str(carpeta / 'video.mp4'), 'portada': 0, 'fotos': _arriba(fotos, n, round(t / n, 2)), 'cierre': t, 'total': t + CIERRE, 'fin': fin, 'textos': tx})
+    return out
+
+
+def que_compras(fichas, dest, vuelta=0):
+    """«Qué compras en Madrid por…»: tres casas de la red de precio parecido y barrios distintos, las tres en pantalla,
+    y la pregunta «¿cuál te quedas?» para que comenten."""
+    for k in range(5):
+        tope = (500000, 300000, 200000, 750000, 1000000)[(vuelta + k) % 5]
+        casas, vistos = [], set()
+        for f in sorted(fichas, key=lambda x: abs(int(x['precio']) - tope * .95)):
+            if tope * .9 <= int(f['precio']) <= tope * 1.04 and f['lugar'] not in vistos and len(f['fotos']) >= 3:
+                casas.append(f); vistos.add(f['lugar'])
+        if len(casas) >= 3: break
+    else:
+        return None
+    casas = sorted(casas[:3], key=lambda x: int(x['precio']))
+    fotos, filas = [], []
+    for i, f in enumerate(casas):
+        t0 = i * 3.0
+        fotos.append({'src': _fotos(f)[0], 'v': f'f{i}', 't0': t0})   # una sola foto por casa, la mejor, y se queda
+        m2 = next((d for d in f['datos'] if 'm²' in d), '')
+        filas.append({'t0': t0, 'precio': num(f['precio']) + ' €', 'texto': ' · '.join(x for x in (f['lugar'], m2) if x)})
+    t = 3 * 3.0 + .6
+    textos = [{'t0': 0, 't1': t, 'sobre': 'Madrid, hoy', 'grande': f'Qué compras por {num(tope)} €', 'clase': 'l'},
+              {'t0': t, 't1': t + 3.6, 'sobre': f'Por {num(tope)} €', 'grande': '¿Cuál te quedas?', 'clase': 'l', 'bajo': 'Escribe 1, 2 o 3 en comentarios'}]
+    fin = {'foto': _fotos(casas[0])[0], 'nombre': 'Las tres están en', 'precio': WEB + '/inmuebles', 'datos': 'Sin comisión para el comprador', 'wa': WHATSAPP, 'web': WEB}
+    return {'tipo': 'tres', 'salida': str(dest / 'que-compras.mp4'), 'portada': t - .6, 'fotos': fotos, 'filas': filas, 'cierre': t + 3.6, 'total': t + 3.6 + CIERRE, 'fin': fin, 'textos': textos}
 
 
 def lote(salida, n, refs=None, privado=None):
@@ -240,12 +295,13 @@ def lote(salida, n, refs=None, privado=None):
     num_lote = len(hechos['lotes']) + 1
     dest = pathlib.Path(salida) / f'lote-{num_lote:02d}'
     if dest.exists(): shutil.rmtree(dest)
-    trabajos, resumen = [], []
+    trabajos, resumen, rodar = [], [], []
     for i, f in enumerate(elegidos, 1):
         c = dest / f'{i}-{f["ref"]}'
         (c / 'carrusel').mkdir(parents=True)
-        for sub in MONTAJES: (c / sub).mkdir()
+        (c / 'video').mkdir()
         trabajos += piezas(f, c)
+        rodar += rodajes(f, c)
         tx = textos(f)
         (c / 'textos.md').write_text(f'# {f["nombre"]} · {num(f["precio"])} € · {f["ref"]}\n\nFicha: {f["url"]}\n\n'
                                      + '\n\n'.join(f'## {k}\n\n```\n{v}\n```' for k, v in tx.items()) + '\n', encoding='utf-8')
@@ -253,10 +309,14 @@ def lote(salida, n, refs=None, privado=None):
         resumen.append((i, f, c))
     (dest / 'trabajos.json').write_text(json.dumps(trabajos, ensure_ascii=False), encoding='utf-8')
     subprocess.run(['node', str(AQUI / 'pintar.mjs'), str(dest / 'trabajos.json'), str(AQUI / 'plantilla.html')], check=True)
+    comparado = que_compras(fichas, dest, num_lote)
+    if comparado: rodar.append(comparado)
+    (dest / 'rodajes.json').write_text(json.dumps(rodar, ensure_ascii=False), encoding='utf-8')
+    subprocess.run(['node', str(AQUI / 'rodar.mjs'), str(dest / 'rodajes.json'), str(AQUI / 'video.html')], check=True)
+    (dest / 'rodajes.json').unlink()
     for i, f, c in resumen:
-        for sub in MONTAJES: video(c, sub)
         shutil.copy(c / 'video' / '01.jpg', c / 'estado.jpg')
-        for sub in MONTAJES: shutil.rmtree(c / sub)
+        shutil.rmtree(c / 'video')
     (dest / 'trabajos.json').unlink()
     horas = ['08:00', '13:30', '17:30', '20:30', '22:00']
     (dest / 'LOTE.md').write_text(f'# Lote {num_lote:02d}\n\n' + '\n'.join(
