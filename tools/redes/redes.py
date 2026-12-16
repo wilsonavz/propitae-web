@@ -5,7 +5,7 @@ Lee inmuebles/red.json (la misma fuente que la web), elige el lote del día y sa
 de cada inmueble, todo lo que hace falta para publicarlo:
 
   carrusel/01..07.jpg   4:5 (1080×1350): portada, 5 fotos y cierre      → Instagram, Facebook, TikTok (fotos)
-  video-adivinanza.mp4  9:16 (1080×1920), «¿Cuánto cuesta?»: tres precios, cuenta atrás y la respuesta → Reels, TikTok
+  video-adivinanza.mp4  9:16 (1080×1920), «¿Cuánto cuesta?»: tres precios, suspense y la respuesta → Reels, TikTok
   video.mp4             el recorrido: una foto grande cada vez y el texto debajo  → estados de WhatsApp, Reels
   (cada vídeo con su -portada.jpg; y en la carpeta del lote, cual-te-quedas.mp4: tres casas de la red
    de precio parecido en pantalla y «¿cuál te quedas?»)
