@@ -5,11 +5,7 @@ Lee inmuebles/red.json (la misma fuente que la web), elige el lote del día y sa
 de cada inmueble, todo lo que hace falta para publicarlo:
 
   carrusel/01..07.jpg   4:5 (1080×1350): portada, 5 fotos y cierre      → Instagram, Facebook, TikTok (fotos)
-  video.mp4             9:16 (1080×1920), unos 14 s con transiciones     → Reels, TikTok, estados de WhatsApp
-  video-b.mp4           «Por dentro»: titular, cortes rápidos y un dato por foto (unos 10 s)
-  video-c.mp4           «¿Cuánto cuesta?»: las fotos sin precio y el precio al final (unos 13 s)
-                        Tres versiones de la misma casa (16/12/2026): se publican las tres y la que más
-                        consultas trae es la que se promociona.
+  video.mp4             9:16 (1080×1920), unos 14 s, rodado cuadro a cuadro → Reels, TikTok, estados de WhatsApp
   estado.jpg            9:16, la portada en vertical                     → estado de WhatsApp (si no va el vídeo)
   textos.md             textos de Instagram, Facebook, TikTok, estado y grupos
   substack.html         el artículo, listo para pegar
@@ -183,7 +179,7 @@ def piezas(f, carpeta):
 
 
 # ---------------------------------------------------------------- vídeos
-# Tres vídeos por casa, rodados cuadro a cuadro con video.html (rodar.mjs). Las fotos no se estiran: dos ventanas a su
+# Un vídeo por casa, rodado cuadro a cuadro con video.html (rodar.mjs). Las fotos no se estiran: dos ventanas a su
 # tamaño real y los textos en medio. «paso» = segundos entre cambio y cambio de foto.
 
 
@@ -200,27 +196,13 @@ def rodajes(f, carpeta):
     extra = puntos[0] if puntos else (f['estado_corto'] or f['tipo'])
     fin = {'foto': fotos[0], 'nombre': f['nombre'], 'precio': precio, 'datos': ' · '.join(largos), 'wa': WHATSAPP, 'web': WEB}
     caro = {'sobre': f['nombre'], 'grande': precio, 'clase': 'xl' if len(precio) <= 10 else '', 'cuenta': f['precio'], 'bajo': 'Sin comisión para el comprador'}
-    sueltos = (largos + puntos + [f['estado_corto']])
-    sueltos = [x for x in sueltos if x][:5]
     out = []
-    # A · el recorrido: nombre, metros, lo mejor, precio
+    # el recorrido: nombre, metros, lo mejor, precio
     out.append({'salida': str(carpeta / 'video.mp4'), 'fotos': dame(8), 'paso': 1.5, 'cierre': 11.0, 'total': 14.2, 'fin': fin, 'textos': [
         {'t0': 0, 't1': 2.8, 'sobre': 'En venta · ' + lugar, 'grande': f['nombre'], 'clase': 'l'},
         {'t0': 2.8, 't1': 5.5, 'grande': metros, 'clase': 'xl', 'fichas': resto},
         {'t0': 5.5, 't1': 8.1, 'sobre': 'Y además', 'grande': extra, 'clase': 'l' if len(extra) > 12 else '', 'fichas': puntos[1:4]},
         {**caro, 't0': 8.1, 't1': 11.0}]})
-    # B · por dentro: rápido, un dato por golpe
-    tx, t = [{'t0': 0, 't1': 2.2, 'sobre': lugar, 'grande': f'{f["nombre"]}, por dentro', 'clase': 'l'}], 2.2
-    for x in sueltos:
-        tx.append({'t0': t, 't1': t + 1.1, 'grande': x, 'clase': 'l' if len(x) > 12 else 'xl'}); t += 1.1
-    tx.append({**caro, 't0': t, 't1': t + 2.2})
-    out.append({'salida': str(carpeta / 'video-b.mp4'), 'fotos': dame(10, 1), 'paso': 0.9, 'cierre': t + 2.2, 'total': t + 5.4, 'fin': fin, 'textos': tx})
-    # C · la pregunta: el precio no sale hasta el final
-    out.append({'salida': str(carpeta / 'video-c.mp4'), 'fotos': dame(8, 2), 'paso': 1.4, 'cierre': 10.6, 'total': 13.8, 'fin': fin, 'textos': [
-        {'t0': 0, 't1': 3.0, 'grande': '¿Cuánto dirías que cuesta?', 'clase': 'l', 'bajo': f'{f["tipo"]} en {lugar}'},
-        {'t0': 3.0, 't1': 5.3, 'grande': metros, 'clase': 'xl', 'fichas': resto},
-        {'t0': 5.3, 't1': 7.5, 'grande': extra, 'clase': 'l' if len(extra) > 12 else '', 'fichas': puntos[1:4]},
-        {**caro, 'sobre': 'Cuesta', 'bajo': f['nombre'], 't0': 7.5, 't1': 10.6}]})
     return out
 
 
