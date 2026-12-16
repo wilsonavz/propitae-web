@@ -1,0 +1,34 @@
+// Rueda los vídeos de las casas: node rodar.mjs rodajes.json video.html
+// Cada rodaje: {salida, fotos, paso, total, cierre, textos, fin}. Pinta video.html cuadro a cuadro (30 por segundo)
+// y se los pasa a ffmpeg por la tubería: sin archivos intermedios.
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { spawn } from 'node:child_process';
+import { createRequire } from 'node:module';
+import { pathToFileURL } from 'node:url';
+const require = createRequire(import.meta.url);
+const { chromium } = require('playwright');
+
+const FPS = 30;
+const [rodajes, plantilla] = process.argv.slice(2);
+const lista = JSON.parse(readFileSync(rodajes, 'utf8'));
+const navegador = await chromium.launch();
+const pagina = await navegador.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
+await pagina.goto(pathToFileURL(resolve(plantilla)).href);
+for (const r of lista) {
+  r.fotos = r.fotos.map(f => pathToFileURL(f).href); r.fin.foto = pathToFileURL(r.fin.foto).href;
+  await pagina.evaluate(d => window.cargar(d), r);
+  const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
+    '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-pix_fmt', 'yuv420p', '-color_range', 'tv', '-movflags', '+faststart', r.salida],
+    { stdio: ['pipe', 'inherit', 'inherit'] });
+  const fin = new Promise((ok, mal) => ff.on('close', c => c ? mal(new Error('ffmpeg ' + c)) : ok()));
+  const n = Math.round(r.total * FPS);
+  for (let k = 0; k < n; k++) {
+    await pagina.evaluate(t => window.cuadro(t), k / FPS);
+    const img = await pagina.screenshot({ type: 'jpeg', quality: 96, clip: { x: 0, y: 0, width: 1080, height: 1920 } });
+    if (!ff.stdin.write(img)) await new Promise(s => ff.stdin.once('drain', s));
+  }
+  ff.stdin.end(); await fin;
+}
+await navegador.close();
+console.log(`${lista.length} vídeos rodados`);
