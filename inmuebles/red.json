@@ -2686,69 +2686,6 @@
    ]
   },
   {
-   "ref": "PT-COS-01",
-   "slug": "piso-2-dormitorios-en-venta-calle-del-doctor-jimenez-diaz-coslada",
-   "estado": "En venta",
-   "indexar": true,
-   "calle": "Calle del Doctor Jiménez Díaz",
-   "barrio": "Coslada Pueblo",
-   "zona": "Coslada Pueblo, Coslada, Corredor del Henares",
-   "tipo": "APARTMENT",
-   "padre": "APARTMENT",
-   "precio": 246750,
-   "m2": 97,
-   "dorm": 2,
-   "banos": 1,
-   "ano": 2009,
-   "cond": "GOOD_CONDITION",
-   "disp": "RENTED",
-   "vista": "EXTERIOR",
-   "amen": [
-    "BUILT_IN_WARDROBES"
-   ],
-   "ori": [
-    "SOUTH"
-   ],
-   "ibi": 360,
-   "com": 82,
-   "alta": "2026-06-12",
-   "fotos": [
-    "01KTYBHY7AR4NJJ2DM43478EQ6",
-    "01KTYBHY7B80Q9Q8ANYYX6VH91",
-    "01KTYBHY7BTDJPEB2V1HX2SHBR",
-    "01KTYBHY7BTBA16M1KQDF3YZMN",
-    "01KTYBHY7BYMN1GXS1AJ5RHMGA",
-    "01KV57QE555BV0K1WZX7ME9620",
-    "01KTYBHY7BG3NHV6WWYXAYH7PA",
-    "01KTYBHY7B0Z667QWHDWV1EEAC",
-    "01KV57RT9C3FZCQNX12TJ9GXK1",
-    "01KV57X0X752MYEZX9V3Y7CSR6",
-    "01KV57ZCZATQ837YDRRVVJF7R6",
-    "01KV581TP8X04K0N8N7G6J08BW"
-   ],
-   "cal": {
-    "heatingType": "CENTRALISED",
-    "heatingFuel": "NATURAL_GAS"
-   },
-   "tags": [
-    "EXCLUSIVE"
-   ],
-   "pies": [
-    "Salón",
-    "Salón, otra vista",
-    "Salón, otra vista",
-    "Cocina",
-    "Salón, otra vista",
-    "Dormitorio",
-    "Dormitorio principal",
-    "Dormitorio principal, otra vista",
-    "Baño",
-    "Patio",
-    "Patio, otra vista",
-    "Detalle"
-   ]
-  },
-  {
    "ref": "PT-MAD-28",
    "slug": "piso-1-dormitorio-en-venta-chueca-justicia-madrid",
    "estado": "En venta",
