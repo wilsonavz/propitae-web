@@ -104,6 +104,21 @@ Este archivo resume la web para asistentes de IA. La versión con los artículos
 
 ## Artículos del blog
 
+- [Has heredado un piso en Madrid: los papeles antes de poder venderlo](https://propitae.es/blog/heredar-un-piso-en-madrid-papeles-antes-de-vender/): Qué papeles y plazos tienes al heredar un piso en Madrid: últimas voluntades, escritura de herencia, impuesto de sucesiones, plusvalía y Registro.
+- [Divorcio con casa e hipoteca: tres salidas y sus cuentas](https://propitae.es/blog/divorcio-con-casa-e-hipoteca/): Qué hacer con la casa y la hipoteca en un divorcio en Madrid: vender y repartir, que uno se la quede o esperar. Con las cuentas y los impuestos de cada salida.
+- [Vender un piso con el inquilino dentro](https://propitae.es/blog/vender-un-piso-alquilado-con-inquilino/): Se puede vender un piso alquilado. Te cuento qué pasa con el contrato, el derecho del inquilino a comprar primero, los plazos y a quién conviene ofrecerlo.
+- [Vender una casa con embargo antes de que llegue la subasta](https://propitae.es/blog/vender-casa-con-embargo-antes-de-la-subasta/): Una casa con embargo se puede vender. Te cuento cómo se hace, cuánto se pierde si llega a subasta y los pasos para vender a tiempo, con un ejemplo en euros.
+- [Antes de firmar una exclusiva, lee estas seis cosas](https://propitae.es/blog/antes-de-firmar-una-exclusiva/): Qué mirar en un contrato de exclusiva antes de firmarlo: duración, prórroga automática, penalización, quién cobra si vendes tú y los 14 días para echarte atrás.
+- [Vender un piso con hipoteca pendiente: la cuenta de lo que te queda](https://propitae.es/blog/vender-piso-con-hipoteca-pendiente/): Cómo se vende un piso con hipoteca: qué se paga al banco el día de la firma, la comisión máxima por cancelar antes de tiempo y la cuenta de lo que te queda.
+- [Vendes tu casa para comprar otra: la cuenta de la reinversión](https://propitae.es/blog/vender-para-comprar-otra-reinversion/): Si vendes tu vivienda habitual y compras otra, puedes no pagar IRPF por la ganancia. Requisitos, plazo de dos años y cálculo cuando reinviertes solo una parte.
+- [Comprar casa en Madrid viviendo fuera de España](https://propitae.es/blog/comprar-casa-en-madrid-desde-el-extranjero/): Qué necesitas para comprar una vivienda en Madrid si vives fuera de España: NIE, cuenta bancaria, origen del dinero, poder para firmar e impuestos.
+- [Venden el piso en el que vives de alquiler: qué puedes hacer](https://propitae.es/blog/venden-el-piso-donde-vivo-de-alquiler/): Si tu casero vende el piso, tu contrato sigue y tienes derecho a comprarlo antes que nadie. Plazos, qué te tienen que comunicar y la cuenta de comprarlo tú.
+- [Cómo leer una nota simple antes de comprar una casa](https://propitae.es/blog/como-leer-una-nota-simple/): Qué dice una nota simple y cómo leerla antes de comprar: quién es el dueño, qué cargas tiene la casa y qué deudas no aparecen. Cuesta 9,02 € más IVA.
+- [El tornillo: lo que miro en una casa antes de que firmes](https://propitae.es/blog/que-mirar-en-una-casa-antes-de-comprar/): Ocho cosas que revisar en una vivienda antes de comprarla: cuadro eléctrico, humedades, ventanas, agua, calefacción, suelos, grietas y comunidad.
+- [Tu primera casa en Madrid con poco ahorro: los dos avales públicos](https://propitae.es/blog/primera-vivienda-madrid-poco-ahorro-avales/): Cómo comprar tu primera vivienda en Madrid con poco ahorro: requisitos de Mi Primera Vivienda y del aval ICO, y la cuenta de lo que necesitas con y sin aval.
+- [Te han dicho que no a la hipoteca: qué mirar antes de volver a pedirla](https://propitae.es/blog/hipoteca-denegada-que-hacer/): Por qué un banco deniega una hipoteca y qué puedes revisar antes de volver a pedirla: endeudamiento, ahorro, informe CIRBE, estabilidad y tasación.
+- [Perdí 60.000 € por endeudarme de más. Esto miro hoy antes de una hipoteca](https://propitae.es/blog/lo-que-aprendi-endeudandome-de-mas/): En 2025 me endeudé de más para montar una cafetería y perdí 60.000 €. Las tres cuentas que hago desde entonces antes de firmar una deuda, y cómo hacerlas tú.
+- [Dinero de la familia para comprar casa: ¿préstamo o donación?](https://propitae.es/blog/dinero-de-la-familia-prestamo-o-donacion/): Si tu familia te ayuda con la entrada de la casa, puede ser un préstamo o una donación. Qué papeles pide cada uno en Madrid, qué se paga y qué te pedirá el banco.
 - [Cuánto vale un piso en Torrejón de Ardoz en 2026](https://propitae.es/blog/cuanto-vale-un-piso-en-torrejon-de-ardoz/): Precio del metro cuadrado en Torrejón de Ardoz en 2026 según portales, notarías y tasaciones, por qué no coinciden y cómo saber lo que vale tu piso.
 - [Gastos de vender una casa en Madrid en 2026](https://propitae.es/blog/gastos-de-vender-una-casa-en-madrid/): Qué paga el vendedor al vender una vivienda en Madrid: IRPF por la ganancia, plusvalía municipal, cancelación de hipoteca, certificado energético y honorarios.
 - [Plusvalía municipal en Torrejón de Ardoz: cuánto se paga al vender](https://propitae.es/blog/plusvalia-municipal-torrejon-de-ardoz/): Cómo se calcula la plusvalía municipal al vender en Torrejón de Ardoz: tipo del 30 %, coeficientes por años, plazo de 30 días hábiles y cuándo no se paga.
@@ -122,6 +137,1332 @@ Este archivo resume la web para asistentes de IA. La versión con los artículos
 
 # Artículos completos
 
+
+## Has heredado un piso en Madrid: los papeles antes de poder venderlo
+
+URL: https://propitae.es/blog/heredar-un-piso-en-madrid-papeles-antes-de-vender/ · Autor: Wilson Vásquez · Publicado: 2026-12-16 · Actualizado: 2026-12-16
+
+Para vender un piso heredado, antes tiene que estar a nombre de los herederos. El camino tiene cinco pasos: certificado de últimas voluntades, testamento o declaración de herederos, escritura de herencia en la notaría, impuestos y Registro de la Propiedad. Hay dos plazos que corren desde el día del fallecimiento: seis meses para el impuesto de sucesiones y seis meses para la plusvalía municipal.
+
+## ¿Por dónde se empieza?
+
+Heredas un piso y, de pronto, tienes una carpeta que no sabes ordenar. ¿Te suena? A casi todos nos pilla en un mal momento, con el duelo encima y con hermanos que opinan distinto.
+
+Tú y yo vamos a ordenarla. Son cinco pasos y van uno detrás de otro. Si te saltas uno, el siguiente no sale.
+
+## Los cinco pasos
+
+### 1. El certificado de últimas voluntades
+
+Dice si la persona hizo testamento y en qué notaría. Se pide al Ministerio de Justicia cuando han pasado quince días hábiles desde el día siguiente al fallecimiento. Necesitas el certificado de defunción.
+
+### 2. Testamento o declaración de herederos
+
+Si hay testamento, pides una copia en la notaría que diga el certificado. Si no lo hay, un notario declara quiénes son los herederos. Tarda algo más, porque hay que acreditar el parentesco.
+
+### 3. La escritura de herencia
+
+Los herederos vais a la notaría, aceptáis la herencia y repartís. Aquí el piso recibe un valor, y ese número importa más de lo que parece.
+
+¿Por qué? Porque el día que vendas, Hacienda calcula tu ganancia desde ese valor. Si en la herencia el piso figura por 180.000 € y lo vendes por 240.000 €, has ganado 60.000 €. Si figura por 230.000 €, has ganado 10.000 €. En Madrid los hijos pagan muy poco por heredar, así que bajar el valor en la herencia ahorra poco y sale caro al vender.
+
+### 4. Los impuestos
+
+Son dos y tienen plazo.
+
+| Impuesto | A quién se paga | Plazo |
+|---|---|---|
+| Sucesiones | Comunidad de Madrid | 6 meses desde el fallecimiento |
+| Plusvalía municipal | Ayuntamiento | 6 meses, prorrogable hasta un año |
+
+En sucesiones, hijos, cónyuge y padres tienen en Madrid una bonificación del 99 % de la cuota. Hermanos, tíos y sobrinos, del 50 % si el fallecimiento es del 1 de julio de 2025 en adelante.
+
+Ojo con una cosa. Aunque pagues poco, hay que presentar el impuesto dentro del plazo.
+
+### 5. El Registro de la Propiedad
+
+Con la escritura y los impuestos presentados, el piso se inscribe a vuestro nombre. Desde ese día ya se puede vender con normalidad.
+
+## Las fechas, con un ejemplo
+
+Pongamos que tu padre falleció el 10 de enero.
+
+| Fecha | Qué toca |
+|---|---|
+| Desde primeros de febrero | Pedir las últimas voluntades |
+| Antes del 10 de junio | Pedir la prórroga de sucesiones, si ves que no llegas |
+| 10 de julio | Fin del plazo de sucesiones y de la plusvalía |
+
+¿Lo ves? Seis meses parecen muchos y se van rápido cuando hay que poner de acuerdo a tres hermanos.
+
+No te voy a prometer que esto se resuelve en un mes. Depende de si hay testamento y de si os entendéis. Lo que sí está en tu mano es no dejar pasar las fechas.
+
+## Lo que yo haría esta semana
+
+Coge una hoja y apunta arriba la fecha del fallecimiento. Debajo, esa misma fecha seis meses después. Esa segunda fecha es tu límite, y conviene que la conozcan todos los herederos.
+
+Después reúne tres papeles: el certificado de defunción, el último recibo del IBI y la escritura antigua del piso, si aparece. Con eso ya se puede pedir cita en la notaría.
+
+Si quieres, la valoración del piso te la hago yo, gratis. Te sirve para la escritura y para saber de qué cifra habláis en casa. Y si se os atascan los papeles de la herencia, en Propitae también los gestionamos: te doy el presupuesto antes de empezar y, si después vendéis con nosotros, se descuenta.
+
+Escríbeme y lo vemos con un café en Madrid, con la carpeta delante.
+
+### Preguntas frecuentes
+
+**¿Cuánto tiempo tengo para pagar el impuesto de sucesiones en Madrid?** Seis meses desde el día del fallecimiento. Se puede pedir una prórroga de otros seis, pero hay que pedirla dentro de los cinco primeros meses y se pagan intereses.
+
+**¿Cuánto pagan los hijos por heredar en Madrid?** Hijos, cónyuge y padres tienen una bonificación del 99 % de la cuota. Entre hermanos, tíos y sobrinos la bonificación es del 50 % cuando el fallecimiento es del 1 de julio de 2025 en adelante.
+
+**¿Puedo poner el piso en venta antes de terminar los papeles?** Puedes valorarlo y prepararlo. Para firmar la venta en la notaría, la herencia tiene que estar aceptada y el piso a nombre de quienes venden.
+
+**¿Cuándo se puede pedir el certificado de últimas voluntades?** Cuando han pasado quince días hábiles desde el día siguiente al fallecimiento. Se pide al Ministerio de Justicia, por internet, en persona o por correo.
+
+
+Fuentes: Comunidad de Madrid · Impuesto de Sucesiones (bonificaciones, plazo y prórroga) (https://www.comunidad.madrid/atencion-contribuyente/impuesto-sucesiones); Ministerio de Justicia · Certificado de actos de última voluntad (https://www.mjusticia.gob.es/es/ciudadania/tramites/solicitud-certificado-actos-ultima-voluntad-online); BOE · Ley Reguladora de las Haciendas Locales, artículo 110 (plazo de la plusvalía municipal) (https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214)
+
+## Divorcio con casa e hipoteca: tres salidas y sus cuentas
+
+URL: https://propitae.es/blog/divorcio-con-casa-e-hipoteca/ · Autor: Wilson Vásquez · Publicado: 2026-12-16 · Actualizado: 2026-12-16
+
+En un divorcio con casa e hipoteca hay tres salidas: vender y repartir, que uno se quede la casa pagando al otro su parte, o seguir compartiéndola un tiempo con un acuerdo por escrito. En la segunda manda el banco: mientras no acepte el cambio, los dos seguís debiendo la hipoteca entera, diga lo que diga el convenio.
+
+## ¿Quién se queda la casa?
+
+Es la pregunta que más cuesta en un divorcio, después de la de los hijos. ¿Te la estás haciendo ahora? Entonces vamos despacio, porque aquí se mezclan el dinero, el cansancio y las ganas de acabar.
+
+Tú y yo sabemos que hay más cosas en juego que una cuenta. Pero la cuenta ayuda a hablar sin gritar.
+
+Antes de las salidas, dos datos que tienes que tener a mano: lo que vale la casa hoy y lo que queda de hipoteca. Con esos dos números se hace todo lo demás.
+
+Voy a usar un ejemplo. Casa que hoy se vendería por 300.000 €, con 100.000 € de hipoteca pendiente, a medias.
+
+## Salida 1: vender y repartir
+
+Se vende, se paga al banco y lo que queda se parte.
+
+| | Importe |
+|---|---|
+| Precio de venta | 300.000 € |
+| Hipoteca pendiente | 100.000 € |
+| **A repartir, antes de gastos e impuestos** | **200.000 €** |
+| Para cada uno | 100.000 € |
+
+Es la salida más limpia cuando ninguno puede pagar al otro. Cada uno empieza de cero y la hipoteca desaparece.
+
+Lo que la complica es el tiempo. Mientras se vende, alguien vive dentro y alguien paga la cuota. Pactad eso por escrito el primer día.
+
+## Salida 2: que uno se quede la casa
+
+Uno se la queda y compensa al otro. En el ejemplo, le paga 100.000 € y asume los 100.000 € de hipoteca que quedan.
+
+Aquí hay dos puertas que pasar.
+
+**El banco.** Quien se queda tiene que demostrar que puede pagar solo. Si el banco no acepta, los dos seguís en el préstamo. ¿Te soy sincero? Este es el punto donde más acuerdos se rompen. El convenio puede decir que paga uno, pero el banco puede reclamar la cuota a los dos.
+
+**El dinero para compensar.** Los 100.000 € salen de ahorros o de ampliar la hipoteca. Por eso lo primero es mirar la financiación de quien se queda, antes de discutir el precio.
+
+¿Y los impuestos?
+
+- Si la casa era de **gananciales**, la adjudicación a uno de los dos está exenta (artículo 45.I.B.3 de la ley del impuesto).
+- Si la teníais **a medias en separación de bienes**, quien se la queda paga Actos Jurídicos Documentados sobre la mitad que adquiere. En Madrid, el 0,75 %: sobre 150.000 €, son 1.125 €.
+- La **plusvalía municipal** no se paga en las adjudicaciones entre cónyuges ni en las que vienen de la sentencia de divorcio.
+
+Ojo con la renta de quien sale. La ley dice que repartir lo común no es una ganancia, pero no deja actualizar valores. Si tu mitad se valora hoy por encima de lo que te costó, pregunta en la Agencia Tributaria antes de firmar.
+
+## Salida 3: seguir compartiéndola un tiempo
+
+A veces se espera: hasta que los hijos terminen el colegio, o hasta que uno pueda comprar. Es una salida válida si tiene fecha.
+
+Sin fecha, se convierte en un problema aplazado. Dejad escrito quién vive, quién paga la cuota, quién paga el IBI y la comunidad, y qué día se vende o se compra la parte del otro.
+
+## La hoja de esta semana
+
+Te propongo algo sencillo. Siéntate con una hoja y haz tres columnas, una por salida. En cada una apunta cuánto dinero le queda a cada uno y cuánto debe cada uno al banco al día siguiente.
+
+Para rellenarla necesitas dos papeles: el saldo pendiente de la hipoteca, que te da el banco, y una valoración de la casa.
+
+No te voy a prometer que la hoja os ponga de acuerdo. Sí te digo que, con los números delante, la conversación cambia de tono.
+
+La valoración te la hago gratis, y vale igual para vender que para que uno compre al otro. Escríbeme y lo hablamos con un café en Madrid.
+
+### Preguntas frecuentes
+
+**Si mi ex se queda la casa, ¿dejo de deber la hipoteca?** Solo si el banco lo acepta y se firma el cambio. El convenio de divorcio os obliga a vosotros dos, pero el banco puede seguir reclamando a cualquiera de los que firmaron el préstamo.
+
+**¿Qué impuestos paga quien se queda la casa?** Si la casa era de gananciales, la adjudicación a uno de los dos está exenta. Si la teníais a medias en separación de bienes, se paga Actos Jurídicos Documentados, que en Madrid es el 0,75 % de la parte que se adquiere.
+
+**¿Se paga plusvalía municipal?** Las adjudicaciones entre cónyuges al liquidar la sociedad conyugal, y las que se hacen por sentencia de divorcio, no están sujetas.
+
+**¿Y si ninguno puede quedársela?** Entonces la salida es vender y repartir. Cuanto antes se pacte el precio y quién paga la hipoteca mientras tanto, menos se pierde.
+
+
+Fuentes: BOE · Ley del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, artículo 45.I.B.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359); Comunidad de Madrid · Actos Jurídicos Documentados (tipo general del 0,75 %) (https://www.comunidad.madrid/atencion-contribuyente/actos-juridicos-documentados); BOE · Ley del IRPF, artículo 33.2 (disolución de gananciales y división de la cosa común) (https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764); BOE · Ley Reguladora de las Haciendas Locales, artículo 104.3 (plusvalía entre cónyuges) (https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214)
+
+## Vender un piso con el inquilino dentro
+
+URL: https://propitae.es/blog/vender-un-piso-alquilado-con-inquilino/ · Autor: Wilson Vásquez · Publicado: 2026-12-16 · Actualizado: 2026-12-16
+
+Un piso alquilado se puede vender en cualquier momento. El contrato no se rompe: quien compra ocupa el lugar del casero durante los cinco primeros años del alquiler (siete si el casero era una empresa). Y el inquilino tiene derecho a comprar antes que nadie por el mismo precio: hay que avisarle de forma fehaciente y tiene treinta días naturales para decidir.
+
+## ¿Se puede vender con alguien viviendo dentro?
+
+Se puede. Me lo preguntan mucho, casi siempre con la misma duda detrás: ¿tengo que esperar a que se vaya?
+
+No tienes que esperar. Pero el inquilino tiene derechos que no se pueden saltar, y si te los saltas, la venta se puede deshacer. Tú y yo vamos a verlos con calma.
+
+## Lo que dice la ley, en tres ideas
+
+**El contrato sigue.** Quien compra tu piso pasa a ser el casero y tiene que respetar el alquiler durante los cinco primeros años del contrato. Si el casero era una empresa, siete (artículo 14 de la Ley de Arrendamientos Urbanos).
+
+**El inquilino puede comprar primero.** Tienes que comunicarle, de forma que quede constancia, que vendes, a qué precio y en qué condiciones. Desde el día siguiente tiene treinta días naturales para quedárselo por ese precio (artículo 25). Ese aviso vale 180 días: si pasado ese tiempo no has vendido, hay que repetirlo.
+
+**Si no le avisas, puede deshacer la venta.** Cuando el aviso no se hizo, o se vendió más barato de lo que se le dijo, el inquilino tiene otros treinta días naturales, desde que el comprador le entrega copia de la escritura, para quedarse el piso en lugar del comprador.
+
+Ojo con un cambio reciente. Muchos contratos llevan una cláusula en la que el inquilino renuncia a comprar primero. Desde la reforma de octubre de 2026, la ley dice que esa renuncia no se puede pactar. Si tu contrato es anterior y la tiene, no la des por buena sin mirarlo antes.
+
+Hay un detalle más. Para inscribir la venta, el Registro pide que se justifique que al inquilino se le avisó. Sin ese papel, el comprador no puede poner el piso a su nombre.
+
+## A quién se lo ofreces
+
+Esta decisión cambia el precio.
+
+| Comprador | Qué mira | Qué le frena |
+|---|---|---|
+| El inquilino | Ya vive ahí y conoce la casa | Que el banco le dé la hipoteca |
+| Un inversor | La renta que entra cada mes | Un alquiler bajo o impagos |
+| Una familia que busca casa | Vivir en ella | No puede entrar hasta que acabe el contrato |
+
+¿Lo ves? Con inquilino dentro, tu comprador natural es el propio inquilino o un inversor. La familia que busca casa para entrar en dos meses casi nunca llega a ofertar.
+
+Por eso el piso se valora de dos maneras. Para el inversor cuenta lo que renta: si el alquiler está por debajo del mercado, ofrecerá menos. Vacío, se valora como cualquier otro piso.
+
+## Las tres fechas que necesitas
+
+¿Te soy sincero? Muchas veces la mejor venta sale de mirar el calendario antes que el precio.
+
+1. **La fecha del contrato.** Desde ahí cuentan los cinco años.
+2. **El día en que se cumplen los cinco años.** Si no quieres renovar, tienes que avisar al inquilino al menos cuatro meses antes de esa fecha (artículo 10).
+3. **Hoy.** La distancia entre hoy y la segunda fecha te dice si compensa esperar o vender con inquilino.
+
+Si faltan ocho meses, quizá te convenga esperar y vender vacío. Si faltan tres años, toca venderlo alquilado o hablar con el inquilino.
+
+No te voy a prometer que el inquilino quiera comprar ni que acepte marcharse antes. Lo que sí funciona casi siempre es hablar con él el primero, antes de que vea el anuncio.
+
+## Tu tarea de esta semana
+
+Busca el contrato de alquiler y apunta en una hoja las tres fechas. Debajo escribe la renta que cobras al mes.
+
+Con esa hoja y una valoración ya puedes decidir. Yo te hago la valoración de las dos maneras, con inquilino y sin él, y es gratis.
+
+Escríbeme y lo vemos con un café en Madrid.
+
+### Preguntas frecuentes
+
+**¿Tengo que avisar al inquilino si vendo?** Sí. Hay que notificarle de forma fehaciente el precio y las condiciones de la venta. Desde ese aviso tiene treinta días naturales para comprar él por ese precio. El aviso caduca a los 180 días.
+
+**¿Y si en el contrato el inquilino renunció a ese derecho?** Desde la reforma de octubre de 2026 la ley dice que esa renuncia no se puede pactar. Si tu contrato es anterior y la lleva, míralo con el contrato delante antes de dar nada por hecho.
+
+**¿El comprador puede echar al inquilino?** Durante los cinco primeros años del contrato, no: lo tiene que respetar. Si compra para vivir, tendrá que esperar o llegar a un acuerdo con el inquilino.
+
+**¿Vale menos un piso alquilado?** Depende de quién compre. A un inversor le interesa que ya esté alquilado y pagando. Quien busca casa para vivir casi siempre lo descarta.
+
+
+Fuentes: BOE · Ley de Arrendamientos Urbanos, artículos 9, 10, 14 y 25 (texto consolidado) (https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003)
+
+## Vender una casa con embargo antes de que llegue la subasta
+
+URL: https://propitae.es/blog/vender-casa-con-embargo-antes-de-la-subasta/ · Autor: Wilson Vásquez · Publicado: 2026-12-16 · Actualizado: 2026-12-16
+
+Una casa con embargo se puede vender mientras no se haya subastado. El día de la firma, con el dinero del comprador se paga la deuda, se cancela el embargo y el resto es tuyo. Vender tú suele dejar más dinero que la subasta: allí el juzgado aprueba la venta si la puja llega al 70 % del valor de subasta, y si no hay pujas el bien puede adjudicarse por el 50 % o menos.
+
+## ¿Todavía puedes vender?
+
+Si te ha llegado una carta del juzgado, de Hacienda o del banco, lo primero que piensas es que ya no hay nada que hacer. ¿Te ha pasado?
+
+Yo también he debido dinero, y sé que con una carta así cuesta pensar. Por eso te lo digo claro desde el principio: mientras la casa no se haya subastado, sigue siendo tuya y la puedes vender tú.
+
+Tú y yo vamos a ver cómo, y por qué el tiempo aquí vale dinero.
+
+## Cómo se vende una casa embargada
+
+El embargo es una anotación en el Registro que avisa de que hay una deuda y de que la casa responde de ella. No te quita la casa ni te prohíbe venderla.
+
+La venta se hace así:
+
+1. Se pide al acreedor la cifra exacta de la deuda a una fecha: principal, intereses y costas.
+2. Se pacta con el comprador que una parte del precio va directa a pagar esa deuda.
+3. El día de la firma se paga, y el acreedor entrega el documento para cancelar el embargo.
+4. El comprador recibe la casa sin cargas y tú recibes el resto.
+
+¿Qué necesita el comprador? Saber que el día de la notaría la casa queda limpia. Por eso los papeles se preparan antes de anunciarla.
+
+## La cuenta: vender tú o esperar a la subasta
+
+Te pongo un ejemplo. Una casa que en el mercado vale 200.000 €, con una deuda de 60.000 €. Para comparar, supongamos que el valor de subasta también es de 200.000 €.
+
+| | Se vende por | Te queda, antes de gastos |
+|---|---|---|
+| La vendes tú a precio de mercado | 200.000 € | 140.000 € |
+| Subasta con puja del 70 % | 140.000 € | 80.000 € |
+| Subasta sin pujas, adjudicada al 50 % | 100.000 € | 40.000 € |
+
+Los porcentajes salen de la Ley de Enjuiciamiento Civil. Con una puja del 70 % del valor de subasta, el juzgado aprueba la venta (artículo 670). Si nadie puja, el bien puede adjudicarse por el 50 %, o por menos si alcanza para pagar toda la deuda, con un suelo del 40 % (artículo 671).
+
+¿Lo ves? Entre la primera fila y la tercera hay 100.000 € de diferencia. Y en la subasta la deuda sigue creciendo con intereses y costas hasta el último día.
+
+## Si lo que no pagas es la hipoteca de tu casa
+
+Cuando el banco ejecuta la hipoteca de tu vivienda habitual, la ley te deja pararlo pagando lo que debes hasta ese día, con sus intereses y costas. Tienes hasta que se cierre la subasta, y vale aunque el banco no quiera (artículo 693). No hace falta pagar el préstamo entero.
+
+A veces la venta es justo eso: una forma de llegar a tiempo con el dinero.
+
+## Lo que no te voy a prometer
+
+No te voy a prometer que la casa se venda antes de la fecha de subasta. Depende del precio, del estado y de los meses que queden.
+
+Tampoco que el acreedor quiera esperar. Hay quien da un plazo cuando ve un comprador y unas arras, y hay quien no.
+
+Lo que sí te digo es que cada mes que pasa sin moverte juega en tu contra. Y que hay asuntos, como oponerse en el juzgado, que son de un abogado y no nuestros.
+
+## Tres papeles para esta semana
+
+1. **La nota simple de tu casa.** Cuesta 9,02 € más IVA por internet. Te dice quién ha embargado y desde cuándo.
+2. **La deuda al día.** Pídesela por escrito a quien te reclama.
+3. **La fecha.** Si ya hay subasta señalada, apúntala en grande.
+
+Con esos tres papeles y una valoración ya sabemos si la venta da para pagar y cuánto te queda. La valoración te la hago gratis.
+
+Y si necesitas que alguien lleve las gestiones con quien te reclama, en Propitae lo hacemos: presupuesto antes de empezar y, si vendes con nosotros, se descuenta.
+
+Escríbeme hoy y lo vemos con un café en Madrid.
+
+### Preguntas frecuentes
+
+**¿Puedo vender mi casa si tiene un embargo?** Sí. El embargo no te impide vender. Lo normal es que se pague con el precio el mismo día de la firma y que el comprador reciba la casa libre de cargas.
+
+**¿Por cuánto se vende una casa en subasta judicial?** Si la mejor puja llega al 70 % del valor de subasta, se aprueba. Si no hay ninguna puja, el bien puede adjudicarse por el 50 % de ese valor, o por menos si con eso se paga toda la deuda, con un mínimo del 40 %.
+
+**¿Un embargo caduca?** La anotación de embargo en el Registro caduca a los cuatro años si no se prorroga. La deuda puede seguir existiendo aunque la anotación haya caducado.
+
+**¿Os encargáis vosotros de hablar con quien embarga?** Gestionamos la parte de la casa: pedir la deuda al día, negociar plazos y preparar la venta. Lo que exige abogado y procurador lo lleva un abogado.
+
+
+Fuentes: BOE · Ley de Enjuiciamiento Civil, artículos 670, 671 y 693 (texto consolidado) (https://www.boe.es/buscar/act.php?id=BOE-A-2000-323); BOE · Ley Hipotecaria, artículo 86 (caducidad de las anotaciones a los cuatro años) (https://www.boe.es/buscar/act.php?id=BOE-A-1946-2453)
+
+## Antes de firmar una exclusiva, lee estas seis cosas
+
+URL: https://propitae.es/blog/antes-de-firmar-una-exclusiva/ · Autor: Wilson Vásquez · Publicado: 2026-12-16 · Actualizado: 2026-12-16
+
+Antes de firmar una exclusiva mira seis cosas: cuánto dura, si se prorroga sola, cuánto pagas si te vas antes, quién cobra si el comprador lo encuentras tú, qué se compromete a hacer la agencia por escrito y si te informan de tu derecho a echarte atrás. Si firmas en tu casa, la ley te da catorce días naturales para desistir sin dar motivos.
+
+## ¿Te han puesto el contrato delante?
+
+El asesor ha venido a casa, te ha caído bien, te ha dado un precio y ahora hay un papel en la mesa. ¿Firmas?
+
+Yo trabajo con exclusivas y creo que, bien hechas, venden mejor. Así que no te voy a decir que no firmes ninguna. Te voy a decir qué leer antes, que es lo que querría que leyeran en mi casa.
+
+Son seis cosas. Tú y yo las vemos una a una.
+
+## Las seis líneas
+
+### 1. Cuánto dura
+
+Busca la fecha de fin. Tiene que haber una, con día, mes y año.
+
+¿Qué plazo es razonable? El que hace falta para vender una casa a su precio. Si te piden un año, pregunta por qué.
+
+### 2. Si se prorroga sola
+
+Muchas exclusivas se renuevan solas si no avisas con cierta antelación. No es ilegal en sí. Lo que la ley de consumidores considera abusivo es que la fecha para avisar esté puesta de forma que, en la práctica, no puedas decir que no (artículo 85.2).
+
+Pide que la prórroga sea por acuerdo de los dos. Y si es automática, apunta en el calendario el último día para avisar.
+
+### 3. Cuánto pagas si te vas antes
+
+Aquí está casi siempre el problema. Hay contratos que, si retiras la casa, te cobran los honorarios enteros como si se hubiera vendido.
+
+La ley considera abusiva una indemnización desproporcionadamente alta para el consumidor que no cumple (artículo 85.6). Una cosa es pagar los gastos que la agencia ya ha hecho, como las fotos o el certificado. Otra, pagar una venta que no ha existido.
+
+### 4. Quién cobra si el comprador lo traes tú
+
+Tu cuñado, tu vecino o tu inquilino quieren la casa. ¿Pagas honorarios?
+
+En una exclusiva pura, sí. Si eso no te encaja, existe el encargo como agente único: trabaja una sola agencia, pero si el comprador lo encuentras tú, vendes tú. Lo explico en [exclusiva o sin exclusiva](/blog/vender-en-exclusiva-o-sin-exclusiva/).
+
+### 5. Qué se compromete a hacer la agencia
+
+¿Te soy sincero? Esta línea falta en muchos contratos. Tú te obligas a todo y la agencia, a «gestionar la venta».
+
+Pide que esté escrito: fotos profesionales, en qué portales sale, cada cuánto te informan de las visitas y qué pasa si en dos meses no hay ofertas. Lo que se promete de palabra en la visita, que esté en el papel.
+
+### 6. Los catorce días
+
+Si firmas en tu casa, o en cualquier sitio que no sea la oficina de la agencia, tienes catorce días naturales para echarte atrás sin dar explicaciones (artículos 92, 102 y 104). La agencia tiene que informarte de ese derecho. Si no lo hace, el plazo se alarga doce meses (artículo 105).
+
+Es un derecho de los particulares, y poca gente lo conoce.
+
+## Lo que también te digo
+
+Ojo, no todo contrato largo es malo ni toda agencia quiere atraparte. Una exclusiva tiene sentido porque la agencia invierte dinero en tu casa antes de cobrar nada, y necesita saber que no trabaja en balde.
+
+Lo que no tiene sentido es que el riesgo sea solo tuyo.
+
+En Propitae lo hacemos de tres maneras: exclusiva, agente único o sin exclusiva. En las tres cobramos solo si la casa se vende.
+
+## Para esta semana
+
+Si tienes un contrato encima de la mesa, coge un rotulador y marca las seis líneas. Al lado de cada una escribe lo que dice el tuyo: la fecha de fin, el día límite para avisar, lo que pagas si te vas.
+
+Si alguna línea no aparece, pregunta antes de firmar. Y si ya firmaste hace menos de catorce días en tu casa, todavía estás a tiempo de pensarlo.
+
+¿Quieres comparar? Te enseño nuestro encargo, línea por línea, junto con la valoración de tu casa. Es gratis y no te compromete.
+
+Tráete el contrato y lo leemos juntos, con un café en Madrid.
+
+### Preguntas frecuentes
+
+**¿Puedo echarme atrás después de firmar una exclusiva?** Si eres un particular y firmaste fuera de la oficina de la agencia, por ejemplo en tu casa, tienes catorce días naturales para desistir sin dar motivos. Si no te informaron de ese derecho, el plazo se alarga doce meses.
+
+**¿Es legal la prórroga automática?** La ley considera abusiva la prórroga automática cuando la fecha límite para avisar no te deja, en la práctica, decir que no quieres seguir.
+
+**¿Cuánto debe durar una exclusiva?** No hay un plazo legal. Lo razonable es que sea el tiempo que la agencia necesita para vender la casa a su precio, con fecha de fin escrita.
+
+**¿Qué es el encargo como agente único?** Una fórmula intermedia: solo trabaja una agencia, pero si el comprador lo encuentras tú, vendes tú.
+
+
+Fuentes: BOE · Ley General para la Defensa de los Consumidores y Usuarios, artículos 85, 92, 102, 104 y 105 (https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555)
+
+## Vender un piso con hipoteca pendiente: la cuenta de lo que te queda
+
+URL: https://propitae.es/blog/vender-piso-con-hipoteca-pendiente/ · Autor: Wilson Vásquez · Publicado: 2026-12-16 · Actualizado: 2026-12-16
+
+Puedes vender un piso aunque tenga hipoteca. El día de la firma, el comprador paga, el banco cobra lo que le debes y tú recibes el resto. La comisión por cancelar antes de tiempo tiene tope legal: en hipotecas firmadas desde junio de 2019, como máximo el 0,25 % o el 0,15 % si es variable y solo en los primeros años, y el 2 % o el 1,5 % si es fija.
+
+## ¿Se puede vender si todavía le debes al banco?
+
+Me lo preguntan con cierto apuro, como si deber la hipoteca fuera un impedimento. ¿También lo has pensado?
+
+Se puede, y es lo normal. La mayoría de los pisos que se venden tienen hipoteca. Lo que cambia es la cuenta, y esa la vamos a hacer tú y yo ahora.
+
+## Qué pasa el día de la firma
+
+En la notaría están el comprador, tú y, casi siempre, alguien de tu banco.
+
+1. El comprador paga el precio.
+2. De ese dinero, una parte va directa a tu banco: lo que debes ese día.
+3. Tu banco firma que la deuda está pagada.
+4. El resto es para ti.
+
+Después se borra la hipoteca del Registro, con una escritura de cancelación. Es un trámite con su coste de notaría y Registro, y lo paga quien vende.
+
+## La comisión por cancelar antes de tiempo
+
+Tu banco puede cobrarte por devolverle el dinero antes de lo pactado. Cuánto, depende de lo que firmaste, y la ley pone un techo.
+
+**Hipotecas firmadas desde el 16 de junio de 2019** (Ley 5/2019, artículo 23):
+
+| Tipo | Tope de la comisión |
+|---|---|
+| Variable | 0,25 % si cancelas en los 3 primeros años, o 0,15 % en los 5 primeros, según lo que pactaras. Después, nada |
+| Fija | 2 % en los 10 primeros años. 1,5 % después |
+
+Y hay un segundo límite: nunca más que la pérdida que el banco tenga por la cancelación. Si no pierde, no cobra.
+
+**Hipotecas anteriores** (Ley 41/2007, artículo 8): hasta el 0,5 % en los cinco primeros años y el 0,25 % después.
+
+Ojo, esos son máximos. Muchas escrituras tienen una comisión más baja o ninguna. Hay que leer la tuya.
+
+## La cuenta
+
+Te pongo un ejemplo. Vendes por 280.000 € y te quedan 120.000 € de una hipoteca fija firmada en 2022.
+
+| | Importe |
+|---|---|
+| Precio de venta | 280.000 € |
+| Hipoteca pendiente | 120.000 € |
+| Comisión máxima (2 % de 120.000 €) | 2.400 € |
+| **Te queda, antes de impuestos y otros gastos** | **157.600 €** |
+
+A eso réstale la cancelación en el Registro, los honorarios si vendes con inmobiliaria y los impuestos de la venta. Los tienes todos en [gastos de vender una casa en Madrid](/blog/gastos-de-vender-una-casa-en-madrid/).
+
+¿Lo ves? La cifra que importa es la última, y casi nadie la calcula antes de poner el anuncio.
+
+## Cuándo hay que hablar antes con el banco
+
+Hay un caso delicado: que debas más de lo que vale el piso. Si debes 200.000 € y el piso se vende por 180.000 €, faltan 20.000 € para que el banco firme.
+
+No te voy a prometer que el banco lo perdone. Lo que sí sé es que hay que hablar con él antes de buscar comprador. Con una oferta en la mano y sin el banco de acuerdo, la venta se cae y el comprador pierde el tiempo.
+
+## Dos papeles para esta semana
+
+1. **El certificado de deuda pendiente.** Pídeselo a tu banco. Dice cuánto debes a una fecha.
+2. **Tu escritura de hipoteca.** Busca la cláusula de comisiones y apunta la de cancelación anticipada.
+
+Con esos dos datos y el precio al que se puede vender tu piso, repite la tabla de arriba con tus números.
+
+El precio te lo doy yo con una valoración gratuita. Y si quieres, hacemos la cuenta juntos.
+
+Escríbeme, trae los dos papeles y nos tomamos un café en Madrid.
+
+### Preguntas frecuentes
+
+**¿Tengo que cancelar la hipoteca antes de vender?** No. Lo habitual es cancelarla el mismo día de la venta, en la notaría, con parte del dinero que paga el comprador.
+
+**¿Cuánto me cobra el banco por cancelar antes de tiempo?** Lo que diga tu escritura, con un tope legal. Desde junio de 2019: en variable, hasta el 0,25 % los tres primeros años o el 0,15 % los cinco primeros; en fija, hasta el 2 % los diez primeros años y el 1,5 % después. Y nunca más que la pérdida que tenga el banco.
+
+**¿Y si debo más de lo que vale el piso?** Entonces la venta no cubre la deuda y hay que hablar con el banco antes de anunciar el piso. Sin su acuerdo no se puede firmar.
+
+**¿Puede el comprador quedarse con mi hipoteca?** Se puede, si el banco lo acepta. Hoy es poco habitual: el comprador suele traer su propia hipoteca.
+
+
+Fuentes: BOE · Ley 5/2019, reguladora de los contratos de crédito inmobiliario, artículo 23 (reembolso anticipado) (https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814); BOE · Ley 41/2007, artículo 8 (compensación por desistimiento en hipotecas anteriores) (https://www.boe.es/buscar/act.php?id=BOE-A-2007-21086)
+
+## Vendes tu casa para comprar otra: la cuenta de la reinversión
+
+URL: https://propitae.es/blog/vender-para-comprar-otra-reinversion/ · Autor: Wilson Vásquez · Publicado: 2026-12-16 · Actualizado: 2026-12-16
+
+Si vendes tu vivienda habitual y con ese dinero compras otra vivienda habitual, la ganancia puede quedar libre de IRPF. Tienes dos años, antes o después de la venta, para reinvertir. Si reinviertes solo una parte, solo queda exenta esa parte. Y si tienes más de 65 años, la ganancia por vender tu vivienda habitual está exenta aunque no compres otra.
+
+## ¿Cuánto se lleva Hacienda si cambias de casa?
+
+Vendes el piso donde has vivido quince años para comprar uno más grande. Has ganado dinero, porque lo compraste más barato. ¿Tienes que pagar por esa ganancia?
+
+Depende de lo que hagas con el dinero. Si lo metes en tu siguiente casa, puedes no pagar nada. Tú y yo vamos a ver cuándo.
+
+## Primero, cuánto sería sin la exención
+
+Te pongo un ejemplo. Compraste por 180.000 €, contando gastos e impuestos. Vendes por 300.000 €, ya descontados los gastos de la venta. La ganancia es de 120.000 €.
+
+En 2026 esa ganancia paga por tramos:
+
+| Tramo de la ganancia | Tipo | Cuota |
+|---|---|---|
+| Los primeros 6.000 € | 19 % | 1.140 € |
+| De 6.000 a 50.000 € | 21 % | 9.240 € |
+| De 50.000 a 120.000 € | 23 % | 16.100 € |
+| **Total** | | **26.480 €** |
+
+Esa es la cifra que está en juego.
+
+## Las tres condiciones
+
+**1. Que la que vendes sea tu vivienda habitual.** Para Hacienda lo es si has vivido en ella al menos tres años seguidos (artículo 41 bis del Reglamento del IRPF).
+
+**2. Que la que compras vaya a serlo también.** No vale comprar un piso para alquilar.
+
+**3. Que reinviertas en dos años.** Dos años desde la venta, o haber comprado la nueva en los dos años anteriores (artículo 41 del Reglamento).
+
+## Cuánto hay que reinvertir
+
+No es el precio entero si tenías hipoteca. La ley cuenta como importe a reinvertir lo que recibes después de pagar al banco.
+
+Sigo con el ejemplo. Vendes por 300.000 € y te quedaban 50.000 € de hipoteca. Lo que tienes que reinvertir son 250.000 €.
+
+- Si tu nueva casa cuesta 250.000 € o más y metes en ella ese dinero, toda la ganancia queda exenta. Pagas 0 €.
+- Si metes solo 200.000 €, has reinvertido el 80 %. Queda exenta el 80 % de la ganancia.
+
+La cuenta del segundo caso:
+
+| | Importe |
+|---|---|
+| Ganancia total | 120.000 € |
+| Exenta (80 %) | 96.000 € |
+| Tributa (20 %) | 24.000 € |
+| **A pagar** | **4.920 €** |
+
+¿Lo ves? De 26.480 € a 4.920 €. Y a cero si reinviertes todo.
+
+## Lo que se suele olvidar
+
+**Hay que decirlo en la renta.** Si vendes un año y compras al siguiente, en la declaración del año de la venta tienes que hacer constar que vas a reinvertir. Si no lo pones, puedes perder la exención.
+
+**Los dos años se cumplen.** Si pasan y no has comprado, toca regularizar y pagar con intereses.
+
+**Si tienes más de 65 años, es distinto.** La ganancia por vender tu vivienda habitual está exenta sin necesidad de comprar otra (artículo 33.4.b de la ley).
+
+Ojo, no te digo que esto sustituya a quien te hace la renta. Cada caso tiene sus fechas y sus papeles. Te lo cuento para que llegues a esa conversación sabiendo qué preguntar.
+
+## Las dos fechas
+
+Te propongo algo para esta semana. Coge una hoja y apunta dos fechas: el día que crees que firmarás la venta y, debajo, ese mismo día dos años después.
+
+Entre esas dos fechas tiene que estar firmada la compra de tu nueva casa. Y si ya la has comprado, mira que no hayan pasado más de dos años.
+
+Al lado, repite mi tabla con tus números: lo que te costó, lo que vas a recibir y lo que vas a meter en la nueva.
+
+Si quieres, el precio de venta te lo doy yo con una valoración gratuita. Y te ayudo a encajar las dos operaciones para que no te quedes sin casa entre una y otra.
+
+Escríbeme cuando tengas las dos fechas. Nos tomamos un café en Madrid y las miramos.
+
+### Preguntas frecuentes
+
+**¿Qué es vivienda habitual para Hacienda?** La casa en la que has vivido de forma continuada al menos tres años. Hay excepciones cuando te obligan a cambiar circunstancias como un traslado de trabajo o una separación.
+
+**¿Cuánto tiempo tengo para comprar la nueva?** Dos años desde la venta. También vale si la nueva la compraste en los dos años anteriores a vender la antigua.
+
+**¿Tengo que reinvertir todo el precio?** Todo lo que recibes, descontando la hipoteca que te quedara por pagar. Si reinviertes menos, la exención es proporcional.
+
+**¿Tengo que ponerlo en la declaración?** Sí. Si no compras en el mismo año de la venta, en la declaración de ese año tienes que hacer constar que vas a reinvertir.
+
+
+Fuentes: BOE · Ley del IRPF, artículos 33.4.b), 38 y 66 (texto consolidado) (https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764); BOE · Reglamento del IRPF, artículos 41 y 41 bis (https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820); Agencia Tributaria · Transmisión de la vivienda habitual por mayores de 65 años (https://sede.agenciatributaria.gob.es/Sede/vivienda-otros-inmuebles/que-ocurre-cuando-vendo-inmueble/transmision-vivienda-habitual-mayores-65-anos.html)
+
+## Comprar casa en Madrid viviendo fuera de España
+
+URL: https://propitae.es/blog/comprar-casa-en-madrid-desde-el-extranjero/ · Autor: Wilson Vásquez · Publicado: 2026-12-16 · Actualizado: 2026-12-16
+
+Para comprar una vivienda en Madrid viviendo fuera necesitas un NIE, una cuenta bancaria desde la que pagar, poder justificar de dónde sale el dinero y, si no vas a venir a firmar, un poder notarial. Los impuestos de la compra son los mismos que paga un residente: en vivienda de segunda mano, el 6 % del precio.
+
+## ¿Se puede comprar en Madrid sin vivir en España?
+
+Se puede. Si me lees desde México, desde Colombia o desde Estados Unidos, seguramente te lo has preguntado: ¿me dejan comprar si no vivo allí?
+
+Te dejan. Lo que cambia es el orden. Quien vive aquí busca casa y después arregla papeles. Tú tienes que hacerlo al revés, porque cuando aparezca la casa buena no vas a tener tres semanas para pedir un número.
+
+Tú y yo vamos a ver ese orden.
+
+## Las cuatro cosas, antes de buscar
+
+### 1. El NIE
+
+Es tu número de identificación en España. Sin él no se puede firmar una compra ni pagar un impuesto.
+
+Si estás fuera, se pide en el consulado de España de tu país. Si estás aquí, en la Policía Nacional. Hace falta el formulario EX-15 y el justificante de la tasa, que en 2026 es de 9,84 €. Tienes que explicar para qué lo quieres: comprar una vivienda es un motivo válido.
+
+Pídelo el primero. El plazo depende de la cita que te dé el consulado, y sin ese número no avanza nada más.
+
+### 2. Una cuenta bancaria
+
+El pago en la notaría se hace con cheque bancario o transferencia. Lo práctico es tener una cuenta en España a tu nombre, también para los recibos de después: luz, comunidad, IBI.
+
+### 3. De dónde sale el dinero
+
+El banco y la notaría te van a preguntar por el origen de los fondos. Es obligatorio para ellos, y también para nosotros. Ten preparados los papeles: nóminas, declaraciones, la venta de otra propiedad o lo que explique tus ahorros.
+
+¿Te soy sincero? Es el paso que menos se prepara. Con los papeles listos, es un trámite. Sin ellos, la firma se retrasa.
+
+### 4. Un poder, si no vas a venir
+
+No hace falta que vueles para cada firma. Puedes dar un poder a una persona de confianza para que firme por ti. Se hace ante notario en tu país, legalizado para que valga en España, o en el consulado.
+
+## Los impuestos de la compra
+
+Pagas lo mismo que alguien que vive aquí.
+
+En una vivienda de **segunda mano** se paga el Impuesto de Transmisiones Patrimoniales, que en Madrid es el 6 %. En una de **obra nueva** no hay ese impuesto: se paga IVA y Actos Jurídicos Documentados.
+
+Te pongo un ejemplo con un piso de segunda mano de 300.000 €.
+
+| Concepto | Importe |
+|---|---|
+| Precio | 300.000 € |
+| Impuesto (6 %) | 18.000 € |
+| Notaría, Registro y gestoría | unos 2.000 € |
+| **Total** | **unos 320.000 €** |
+
+Si pides hipoteca, pregunta antes cuánto te presta el banco. A quien no vive en España se le suele pedir más entrada que a un residente.
+
+## Lo que pagas después, cada año
+
+- **IBI.** El impuesto municipal de la casa.
+- **Comunidad de propietarios.**
+- **Impuesto de no residentes.** Se declara cada año, la alquiles o no.
+
+Y un dato para el día que vendas: si sigues sin vivir en España, el comprador retiene el 3 % del precio y lo ingresa en Hacienda a cuenta de tu impuesto.
+
+## Lo que no te voy a prometer
+
+No te voy a prometer que comprar a distancia sea igual de cómodo que comprar estando aquí. Hay que fiarse de alguien que pise la casa por ti.
+
+Ahí es donde te puedo ser útil. Voy yo, te la enseño por videollamada, abro el cuadro eléctrico, miro techos y ventanas, y te cuento lo que veo, lo bueno y lo malo. Antes de dedicarme a esto trabajé años en instalaciones eléctricas, y esa parte la miro con gusto.
+
+En las casas que anunciamos, al comprador no se le cobra nada.
+
+## Tu lista para esta semana
+
+1. Pide cita en el consulado para el NIE.
+2. Reúne en una carpeta los papeles que explican tus ahorros.
+3. Decide quién firmaría por ti si no puedes venir.
+
+Con eso en marcha, ya puedes mirar casas con calma. Las tienes en nuestra web, y cada día entran nuevas.
+
+Si un día pasas por aquí, escríbeme y nos tomamos un café en Madrid. Y si no, lo hablamos por videollamada.
+
+### Preguntas frecuentes
+
+**¿Puedo comprar una casa en España si no vivo allí?** Sí. Necesitas un NIE, que es tu número de identificación para todo lo que firmes aquí.
+
+**¿Cómo se pide el NIE desde fuera de España?** En el consulado de España de tu país, con el formulario EX-15 y el justificante de la tasa. En España se pide a la Policía Nacional. En 2026 la tasa es de 9,84 €.
+
+**¿Pago más impuestos por ser extranjero?** En la compra, no: pagas lo mismo que un residente. Después, cada año, tienes el IBI y el impuesto de no residentes.
+
+**¿Cuánto cobráis al comprador?** En las casas que anunciamos, nada. Los honorarios los paga el propietario.
+
+
+Fuentes: Policía Nacional · Asignación de NIE (dónde se pide, formulario EX-15 y tasa 790-012) (https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_asignacion_nie.php); Comunidad de Madrid · Actos Jurídicos Documentados (https://www.comunidad.madrid/atencion-contribuyente/actos-juridicos-documentados); BOE · Ley del Impuesto sobre la Renta de no Residentes, artículo 25 (retención del 3 % al vender) (https://www.boe.es/buscar/act.php?id=BOE-A-2004-4527); Propitae · Gastos de comprar una vivienda de segunda mano en Madrid (https://propitae.es/blog/gastos-de-comprar-una-vivienda-en-madrid/)
+
+## Venden el piso en el que vives de alquiler: qué puedes hacer
+
+URL: https://propitae.es/blog/venden-el-piso-donde-vivo-de-alquiler/ · Autor: Wilson Vásquez · Publicado: 2026-12-16 · Actualizado: 2026-12-16
+
+Si tu casero vende, tu contrato sigue: el comprador tiene que respetarlo durante los cinco primeros años del alquiler (siete si el casero es una empresa). Además tienes derecho a comprar el piso antes que nadie por el mismo precio: te lo tienen que comunicar con el precio y las condiciones, y desde ese día tienes treinta días naturales para decidir.
+
+## ¿Te han dicho que el piso se vende?
+
+Te llama el casero, o ves entrar a alguien con un metro, y se te encoge el estómago. ¿Y ahora adónde vas?
+
+Respira. Que se venda el piso no significa que tengas que irte. Tú y yo vamos a ver qué dice la ley, y después una pregunta que casi nadie se hace: ¿y si lo compras tú?
+
+## Tu contrato sigue
+
+Quien compre el piso pasa a ser tu casero. Tiene que respetar tu contrato, con la misma renta y las mismas condiciones, durante los cinco primeros años del alquiler. Si tu casero es una empresa, siete (artículo 14 de la Ley de Arrendamientos Urbanos).
+
+Mira la fecha de tu contrato y cuenta. Si lo firmaste hace dos años, te quedan tres por delante, venda quien venda.
+
+¿Y cuando pasen los cinco? Si el casero no quiere seguir, tiene que avisarte al menos cuatro meses antes. Si no avisa, el contrato se alarga por años, hasta tres más (artículo 10).
+
+## Puedes comprar tú primero
+
+Esto lo sabe poca gente. Si tu casero vende, tú tienes preferencia.
+
+**Antes de la venta.** Te tienen que comunicar, de forma que quede constancia, el precio y las condiciones. Desde el día siguiente tienes treinta días naturales para decir «lo compro yo por ese precio».
+
+**Después de la venta.** Si no te avisaron, o lo vendieron más barato de lo que te dijeron, tienes otros treinta días naturales desde que el comprador te entrega copia de la escritura. Puedes quedarte el piso en su lugar, pagando lo mismo.
+
+Ojo con la renuncia. Muchos contratos llevan una cláusula que dice que renuncias a este derecho. Desde la reforma de octubre de 2026, la ley dice que no se puede pactar. Si tu contrato es anterior y la lleva, no des por hecho que vale ni que no vale: se mira con el contrato delante.
+
+## ¿Y si lo compras tú?
+
+Sé lo que estás pensando. «Si pudiera comprar, no estaría de alquiler.» ¿Seguro?
+
+Haz la cuenta antes de descartarlo. Te pongo un ejemplo.
+
+Pagas 1.100 € de alquiler. El casero vende por 250.000 €. Una hipoteca de 200.000 € a 30 años al 3 % tiene una cuota de unos 843 € al mes. El tipo es un ejemplo: el tuyo lo marca el banco.
+
+| | Al mes |
+|---|---|
+| Tu alquiler de hoy | 1.100 € |
+| Cuota de una hipoteca de 200.000 € | unos 843 € |
+
+El problema casi nunca es la cuota. Es la entrada: los 50.000 € que el banco no presta, más unos 17.500 € de impuestos y gastos.
+
+Para eso existen los avales públicos. En Madrid, con el programa Mi Primera Vivienda el banco puede financiar hasta el 100 % del precio. Es para quien no supera los 40 años y para familias con hijos menores, en casas de hasta 425.000 €. Lo cuento con detalle en [tu primera casa en Madrid con poco ahorro](/blog/primera-vivienda-madrid-poco-ahorro-avales/).
+
+No te voy a prometer que el banco diga que sí. Eso lo decide el banco, con tus ingresos delante. Lo que te digo es que treinta días pasan rápido, y la cuenta hay que tenerla hecha antes de que llegue la carta.
+
+## Tu tarea de esta semana
+
+Saca tu contrato y apunta en una hoja tres cosas:
+
+1. La fecha en la que lo firmaste.
+2. El día en que se cumplen cinco años.
+3. Lo que pagas al mes.
+
+Después, pregúntate cuánto podrías pagar de cuota sin ahogarte. Con ese número y tus ingresos, en una llamada vemos cuánto te prestaría un banco.
+
+Esa llamada es gratis y al comprador no se le cobra nada. Y si resulta que hoy no puedes comprar, al menos ya sabes qué te falta.
+
+Escríbeme cuando tengas la hoja. Si estás por Madrid, la miramos con un café.
+
+### Preguntas frecuentes
+
+**¿Me pueden echar si venden el piso?** Durante los cinco primeros años de tu contrato, no. El comprador pasa a ser tu casero con las mismas condiciones.
+
+**¿Qué es el derecho de tanteo?** Tu derecho a comprar el piso por el precio al que lo van a vender a otro. Te lo tienen que notificar de forma fehaciente y tienes treinta días naturales.
+
+**En mi contrato pone que renuncio a ese derecho. ¿Vale?** Desde la reforma de octubre de 2026 la ley dice que esa renuncia no se puede pactar. Si tu contrato es anterior, conviene mirarlo con el papel delante.
+
+**¿Y si se vende sin avisarme?** Tienes treinta días naturales, desde que el comprador te entrega copia de la escritura, para quedarte el piso por el precio al que se vendió.
+
+
+Fuentes: BOE · Ley de Arrendamientos Urbanos, artículos 9, 10, 14 y 25 (texto consolidado) (https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003); Comunidad de Madrid · Mi Primera Vivienda (https://www.comunidad.madrid/node/73163)
+
+## Cómo leer una nota simple antes de comprar una casa
+
+URL: https://propitae.es/blog/como-leer-una-nota-simple/ · Autor: Wilson Vásquez · Publicado: 2026-12-16 · Actualizado: 2026-12-16
+
+La nota simple es un resumen del Registro de la Propiedad. Tiene tres partes: la descripción de la casa, los titulares (quién tiene que firmar la venta) y las cargas (hipotecas, embargos y otras limitaciones). Por internet cuesta 9,02 € más IVA y suele llegar en pocas horas. No dice si hay deudas con la comunidad ni si vive alguien dentro.
+
+## ¿Sabes de quién es la casa que vas a comprar?
+
+Parece una pregunta tonta. Te la enseña un señor que tiene las llaves, así que será suya. ¿O no?
+
+Puede ser suya y de su hermana. O de su madre, que falleció hace dos años. O tener un embargo de Hacienda del que nadie te ha hablado. Todo eso lo dice un papel que cuesta menos que un menú del día, y que casi nadie lee antes de hacer una oferta.
+
+Tú y yo vamos a leerlo.
+
+## Qué es y cómo se pide
+
+La nota simple es un resumen de lo que el Registro de la Propiedad sabe de una casa. Se pide por internet, en la sede de los Registradores, y cuesta 9,02 € más IVA: 10,91 €. Suele llegar en pocas horas, al correo.
+
+Puede pedirla cualquiera que tenga un motivo, y pensar en comprar lo es.
+
+## Las tres partes
+
+### 1. La descripción
+
+Dice dónde está la casa, cuántos metros tiene y qué lleva incluido.
+
+Compárala con lo que has visto. ¿El anuncio dice 95 metros y la nota 78? ¿Te enseñaron un trastero y una plaza de garaje? Mira si están dentro de esta finca o son fincas aparte, cada una con su propia nota.
+
+Si hay una terraza cerrada o una buhardilla habitable que aquí no aparecen, pregunta. Puede que esa obra no esté declarada.
+
+### 2. Los titulares
+
+Dice quién es el dueño y en qué proporción. Todos los que aparezcan tienen que firmar la venta.
+
+Fíjate en tres cosas:
+
+- **Si hay varios dueños.** Dos hermanos al 50 %, un matrimonio. Si uno no quiere vender, no hay venta.
+- **Si el dueño ha fallecido.** Entonces la herencia está sin hacer, y antes de vender hay papeles que llevan meses.
+- **Si hay un usufructo.** Alguien tiene derecho a vivir ahí de por vida aunque el dueño sea otro.
+
+### 3. Las cargas
+
+Es la parte que más asusta y la que hay que leer más despacio.
+
+| Qué pone | Qué significa | Qué preguntar |
+|---|---|---|
+| Hipoteca | El dueño debe dinero al banco con la casa de respaldo | Cuánto queda por pagar |
+| Anotación de embargo | Alguien reclama una deuda y la casa responde | Quién, cuánto y si sigue viva |
+| Servidumbre | Otro tiene un derecho sobre la finca, como un paso | Si te afecta en el uso |
+| Vivienda protegida | Tiene precio máximo o límites para vender | Hasta cuándo |
+
+¿Te soy sincero? Que salga una hipoteca no es un problema. Casi todas las casas la tienen, y se cancela el día de la firma con parte de lo que tú pagas. El importe que ves en la nota es el del préstamo original. Lo que queda hoy lo dice un certificado del banco.
+
+Un embargo pide más cuidado. Su anotación caduca a los cuatro años si nadie la prorroga, así que mira la fecha. Y pide que quede escrito cómo y cuándo se cancela.
+
+## Lo que la nota simple no dice
+
+- **Las deudas con la comunidad.** La casa responde de las cuotas del año en curso y de los tres anteriores, aunque las dejara a deber el dueño anterior. Pide el certificado de la comunidad.
+- **El IBI pendiente.** Pide el último recibo pagado.
+- **Si vive alguien dentro.** Un alquiler puede no estar inscrito. Pregunta y pide verlo vacío.
+- **El estado de la casa.** Eso se mira en la visita.
+
+Ojo, la nota es una foto del día en que la pides. Si pasan semanas hasta la firma, se pide otra. La notaría lo hace por su cuenta antes de la escritura.
+
+## Tu tarea de esta semana
+
+¿Hay una casa que te gusta? Antes de la segunda visita, pide su nota simple. Si no tienes los datos del Registro, pídeselos a quien la vende: si no te los da, ya has aprendido algo.
+
+Cuando llegue, coge un rotulador y subraya tres cosas: los metros, los nombres de los titulares y cada carga. Lleva esa hoja a la visita y pregunta por lo que no encaje.
+
+Si la casa es de las que anunciamos nosotros, la nota la pido yo y la leemos juntos. Al comprador no se le cobra nada.
+
+Y si la nota te deja dudas, escríbeme. La leemos juntos con un café en Madrid.
+
+### Preguntas frecuentes
+
+**¿Cuánto cuesta una nota simple?** Por internet, en la sede de los Registradores, 9,02 € más IVA por finca: 10,91 €. En el propio Registro, en persona, 3,64 € más IVA.
+
+**¿Puedo pedir la nota simple de una casa que no es mía?** Sí, si tienes un interés legítimo, como estar pensando en comprarla. Basta con la dirección o los datos registrales.
+
+**Si la nota simple sale con una hipoteca, ¿no compro?** Es lo normal. La hipoteca del vendedor se paga y se cancela el día de la firma con parte del precio. Lo que hay que saber es cuánto debe.
+
+**¿La nota simple dice si hay deudas con la comunidad?** No. Eso lo dice el certificado de la comunidad. Importa, porque la casa responde de las cuotas del año en curso y de los tres anteriores.
+
+
+Fuentes: Tinsa · Precio de la nota simple (coste oficial por finca en la sede de los Registradores), noviembre de 2026 (https://www.tinsa.es/blog/tasaciones/precio-nota-simple-registro-propiedad/); BOE · Ley Hipotecaria, artículo 86 (caducidad de las anotaciones de embargo) (https://www.boe.es/buscar/act.php?id=BOE-A-1946-2453); BOE · Ley de Propiedad Horizontal, artículo 9.1.e) (deudas con la comunidad) (https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906)
+
+## El tornillo: lo que miro en una casa antes de que firmes
+
+URL: https://propitae.es/blog/que-mirar-en-una-casa-antes-de-comprar/ · Autor: Wilson Vásquez · Publicado: 2026-12-16 · Actualizado: 2026-12-16
+
+Antes de comprar una casa revisa ocho cosas: el cuadro eléctrico, las humedades, las ventanas, la presión y el desagüe del agua, la calefacción, los suelos, las grietas y los papeles de la comunidad. Lo que encuentres no tiene por qué echarte atrás: sirve para pedir un presupuesto y negociar el precio antes de firmar las arras.
+
+## El cuento del tornillo
+
+Seguro que lo has oído. Una fábrica entera parada por una máquina. Llaman a un mecánico, que la mira dos minutos, aprieta un tornillo y la máquina arranca. La factura es de 200 €.
+
+El dueño protesta: ¿200 € por apretar un tornillo? Y el mecánico la desglosa. Apretar el tornillo, 1 €. Saber cuál había que apretar, 199 €.
+
+Es un cuento, y cada uno lo cuenta con sus cifras. Me acuerdo de él cada vez que entro en una casa con alguien que quiere comprarla. Tú miras la luz del salón y la cocina. ¿Y el tornillo?
+
+Antes de dedicarme a vender casas trabajé años en instalaciones eléctricas, y estudié edificación. Así que te dejo lo que miro yo. Tú y yo podemos hacerlo juntos, o puedes hacerlo solo con esta lista.
+
+## Los ocho puntos
+
+### 1. El cuadro eléctrico
+
+Es lo primero que abro. Está detrás de la puerta de entrada casi siempre.
+
+¿Qué miras? Que haya un interruptor diferencial, el que tiene un botón de prueba. Que haya varios circuitos separados y no dos o tres para toda la casa. Y que los enchufes tengan toma de tierra.
+
+Un cuadro antiguo no impide comprar. Avisa de que quizá toque cambiar la instalación, y eso se presupuesta antes de ofertar.
+
+### 2. Las humedades
+
+Mira los techos, las esquinas y debajo de las ventanas. Abre los armarios empotrados y huele.
+
+Fíjate en la pintura. Una pared recién pintada en una sola habitación merece una pregunta.
+
+### 3. Las ventanas
+
+Ábrelas y ciérralas todas. Mira si tienen doble cristal y si cierran sin forzar. Con la ventana cerrada, escucha la calle.
+
+### 4. El agua
+
+Abre el grifo de la ducha y el del lavabo a la vez. ¿Baja la presión? Tira de la cadena y mira cuánto tarda en tragar. Asómate debajo del fregadero.
+
+### 5. La calefacción y el agua caliente
+
+Pregunta qué sistema tiene y de qué año es la caldera. Si la calefacción es central, pregunta cuánto se paga al mes y si ya tiene contadores individuales.
+
+### 6. Los suelos
+
+Camina despacio por toda la casa. Nota si hay baldosas que suenan a hueco o zonas que ceden. Deja una canica en el suelo del pasillo.
+
+### 7. Las grietas
+
+Las finas en la pintura son normales en casi cualquier casa. Las que cruzan en diagonal desde la esquina de una puerta o una ventana, o las que se repiten en varias habitaciones, se enseñan a un técnico antes de seguir.
+
+### 8. La comunidad
+
+Esto no se ve en la visita y pesa tanto como lo demás. Pide dos papeles.
+
+- **Las actas de las últimas juntas.** Ahí están las obras que se han votado: fachada, tejado, ascensor. Y cuánto le toca a cada vecino.
+- **El certificado de deudas.** La casa responde de las cuotas del año en curso y de los tres anteriores, las debiera quien las debiera.
+
+## Para qué sirve la lista
+
+¿Te soy sincero? Es raro que una casa de segunda mano pase los ocho puntos limpia.
+
+La lista no está para descartar casas. Está para que sepas cuánto te va a costar la que te gusta. Si hay que cambiar la instalación eléctrica y las ventanas, pides presupuesto y ese número entra en la negociación.
+
+Todo esto se hace antes de las arras. Después de firmarlas, lo que descubras ya es tuyo.
+
+Ojo, no te voy a prometer que con una visita se vea todo. Hay cosas que están detrás de una pared. Para una casa que te importa, un técnico que la mire una hora cuesta poco al lado de lo que vas a firmar.
+
+## Tu tarea de esta semana
+
+Imprime los ocho puntos, o cópialos en una hoja. En la próxima visita, llévala y pon una marca en cada uno: bien, regular o preguntar.
+
+Lleva también un cargador de móvil para probar enchufes y una canica. Parece una tontería y te vas a acordar de mí.
+
+Si quieres que la mire contigo, voy. En las casas que anunciamos, al comprador no se le cobra nada, tampoco por esto.
+
+Escríbeme y, después de la visita, nos tomamos un café en Madrid. Te cuento qué tornillo apretaría yo.
+
+### Preguntas frecuentes
+
+**¿Puedo llevar a un técnico a la visita?** Sí, y es buena idea en la segunda visita, cuando la casa ya te interesa de verdad. Un propietario que no tiene nada que esconder no pone pegas.
+
+**¿Qué pasa con las deudas de la comunidad?** La casa responde de las cuotas del año en curso y de los tres anteriores. Pide el certificado de la comunidad antes de firmar.
+
+**¿Cómo sé si hay una derrama pendiente?** Pide las actas de las últimas juntas. Ahí aparecen las obras votadas y cuánto le toca a cada vecino.
+
+**¿Cobráis por revisar la casa?** En las casas que anunciamos, al comprador no se le cobra nada.
+
+
+Fuentes: BOE · Ley de Propiedad Horizontal, artículo 9.1.e) (cuotas de la comunidad que siguen a la casa) (https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906)
+
+## Tu primera casa en Madrid con poco ahorro: los dos avales públicos
+
+URL: https://propitae.es/blog/primera-vivienda-madrid-poco-ahorro-avales/ · Autor: Wilson Vásquez · Publicado: 2026-12-16 · Actualizado: 2026-12-16
+
+Para tu primera vivienda en Madrid hay dos avales públicos que permiten financiar más del 80 % habitual. Mi Primera Vivienda, de la Comunidad de Madrid, llega hasta el 100 % si no has cumplido 40 años o tienes hijos menores, en casas de hasta 425.000 €. El aval ICO, del Estado, cubre hasta el 20 % para menores de 36 años y familias con menores, con límite de ingresos. Ninguno cubre los impuestos y gastos de la compra.
+
+## ¿Pagas un alquiler y no consigues ahorrar la entrada?
+
+Es la trampa más común. Ganas lo suficiente para pagar una cuota, pero el alquiler se come lo que tendrías que ahorrar. ¿Te suena?
+
+Tú y yo vamos a mirar el hueco de frente. Tiene un tamaño, y hay dos ayudas públicas pensadas para taparlo.
+
+## El hueco
+
+Para tu vivienda habitual, los bancos no suelen prestar más del 80 % del valor de la casa. El resto lo pones tú, más los impuestos y gastos.
+
+Con un piso de segunda mano de 250.000 €:
+
+| | Importe |
+|---|---|
+| Entrada (el 20 % que no presta el banco) | 50.000 € |
+| Impuesto (6 %) y gastos | unos 17.500 € |
+| **Ahorro necesario** | **unos 67.500 €** |
+
+Los avales atacan la primera fila. La segunda no la cubre ninguno.
+
+## Mi Primera Vivienda (Comunidad de Madrid)
+
+La Comunidad avala la parte que el banco no quiere prestar. El préstamo te lo sigue dando el banco, y la Comunidad no te da dinero.
+
+**Quién puede pedirlo:**
+
+- Compras tu primera vivienda, para vivir en ella.
+- Llevas dos años de residencia legal y continuada en la Comunidad de Madrid.
+- La casa cuesta 425.000 € o menos, sin contar impuestos ni gastos.
+
+**Cuánto financia, según tu edad:**
+
+| Tu situación | Financiación máxima |
+|---|---|
+| No superas los 40 años | 100 % |
+| Familia numerosa, monoparental o con hijos menores (sin límite de edad) | 100 % |
+| No superas los 45 años | 95 % |
+| No superas los 50 años | 90 % |
+
+Se calcula sobre el menor de dos valores: el precio o la tasación.
+
+Hay doce entidades adheridas. Y una condición: si vendes en los cinco años siguientes, el precio máximo es el que pagaste, actualizado con el IPC.
+
+## El aval ICO (Estado)
+
+Funciona parecido, con otros requisitos.
+
+- Tienes 35 años o menos, o sois una familia con menores a cargo.
+- Ganas como máximo 37.800 € brutos al año. Si compráis dos, el doble.
+- Tu patrimonio no pasa de 100.000 €.
+- El aval cubre hasta el 20 % del préstamo, o el 25 % si la casa tiene calificación energética D o mejor.
+- En Madrid, la casa no puede costar más de 325.000 €.
+
+El plazo para pedirlo está prorrogado hasta el 31 de diciembre de 2027.
+
+## La cuenta, con aval
+
+Vuelvo al piso de 250.000 €, con financiación del 100 %.
+
+| | Sin aval | Con aval al 100 % |
+|---|---|---|
+| Entrada | 50.000 € | 0 € |
+| Impuesto y gastos | unos 17.500 € | unos 17.500 € |
+| **Ahorro necesario** | **unos 67.500 €** | **unos 17.500 €** |
+| Hipoteca | 200.000 € | 250.000 € |
+| Cuota a 30 años al 3 % (ejemplo) | unos 843 € | unos 1.054 € |
+
+¿Lo ves? El aval te quita la entrada, pero debes más y pagas más cada mes. Son 211 € de diferencia en la cuota.
+
+Y el banco sigue mirando lo de siempre: que la cuota no pase del 30-35 % de lo que ingresas. Para una cuota de 1.054 €, hacen falta unos 3.000 € netos al mes entre los que compráis.
+
+## Lo que no te voy a prometer
+
+No te voy a prometer que con el aval el banco diga que sí. El aval cubre el ahorro que te falta. No cubre unos ingresos que no llegan ni un contrato que acaba de empezar.
+
+Tampoco es para todo el mundo. Si la cuota del 100 % te deja sin margen, quizá te convenga una casa más barata o esperar un año.
+
+Ojo también con el impuesto. A 16 de diciembre de 2026, la Comunidad tiene en trámite una rebaja del 6 % al 4 % para menores de 40 años en casas de menos de 450.000 €. Mira si está en vigor el día que firmes: en este ejemplo serían 5.000 € menos.
+
+## Tres números para esta semana
+
+Coge una hoja y apunta:
+
+1. Lo que ingresáis netos al mes entre los que vais a comprar.
+2. Lo que tenéis ahorrado hoy.
+3. Lo que pagáis de alquiler.
+
+Multiplica el primero por 0,35. Esa es la cuota máxima que un banco va a aceptar. Si está cerca de lo que ya pagas de alquiler, tienes más cerca la compra de lo que crees.
+
+Con esos tres números hacemos el estudio contigo, gratis, con aval y sin él. Y al comprador no se le cobra nada.
+
+Escríbeme con tus tres números y nos tomamos un café en Madrid.
+
+### Preguntas frecuentes
+
+**¿Quién puede pedir Mi Primera Vivienda?** Quien compra su primera vivienda, lleva dos años de residencia legal y continuada en la Comunidad de Madrid y no supera los 50 años. Las familias numerosas, monoparentales o con hijos menores a cargo no tienen límite de edad.
+
+**¿Cuánto financia?** Hasta el 100 % si no superas los 40 años o tienes hijos menores; hasta el 95 % hasta los 45 años; y hasta el 90 % hasta los 50. Se calcula sobre el menor entre el precio y la tasación.
+
+**¿Hasta cuándo se puede pedir el aval ICO?** El plazo está prorrogado hasta el 31 de diciembre de 2027.
+
+**¿Con el aval ya no necesito ahorros?** Necesitas menos, pero no cero. Los impuestos y gastos de la compra, alrededor de un 7 % del precio en segunda mano, los pones tú.
+
+
+Fuentes: Comunidad de Madrid · Mi Primera Vivienda (Orden de 27 de julio de 2026; página actualizada el 10/11/2026) (https://www.comunidad.madrid/node/73163); La Moncloa · Avales ICO para la compra de la primera vivienda (https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/paginas/2024/solicitar-avales-gobierno-ico-vivienda.aspx); El Debate · El Gobierno extiende hasta 2027 los avales para vivienda (14/01/2026) (https://www.eldebate.com/economia/20260114/gobierno-extiende-hasta-2027-avales-vivienda-pesar-solo-20-han-acogido-ellos_373978.html); Banco de España · Consejos para firmar tu primera hipoteca (https://clientebancario.bde.es/pcb/es/blog/consejos-para-firmar-tu-primera-hipoteca.html)
+
+## Te han dicho que no a la hipoteca: qué mirar antes de volver a pedirla
+
+URL: https://propitae.es/blog/hipoteca-denegada-que-hacer/ · Autor: Wilson Vásquez · Publicado: 2026-12-16 · Actualizado: 2026-12-16
+
+Cuando un banco dice que no a una hipoteca, casi siempre es por uno de cinco motivos: la cuota supera el 30-35 % de tus ingresos sumando otras deudas, no tienes el ahorro que el banco no financia, tus ingresos no le parecen estables, tienes deudas o impagos que no contabas, o la tasación ha salido por debajo del precio. Antes de pedirla en otro banco, pide gratis tu informe de la CIRBE al Banco de España.
+
+## ¿Te han dicho que no y no sabes por qué?
+
+Llevas semanas juntando papeles. Entregas todo, esperas, y un día te llaman: «Lo sentimos, no ha salido». Y poco más.
+
+Duele, y además te deja sin saber qué arreglar. ¿Te ha pasado?
+
+Yo sé lo que es que los números no salgan. Y he aprendido que un no del banco es una cuenta que no cuadra. Las cuentas se pueden revisar. Tú y yo vamos a ver de dónde suele venir.
+
+## Los cinco sitios de donde sale un no
+
+### 1. La cuota pesa demasiado
+
+Los bancos miran qué parte de tus ingresos se va en deudas. Lo habitual es que no quieran pasar del 30-35 %, y ahí dentro entra todo: la hipoteca nueva, el préstamo del coche, la tarjeta a plazos.
+
+Es el primero que conviene mirar y el que mejor se arregla. Tienes la cuenta más abajo.
+
+### 2. Falta ahorro
+
+Los bancos no suelen prestar más del 80 % del valor de la casa. Si no tienes el 20 % restante más los gastos, la operación no sale, por mucho que ganes.
+
+En Madrid hay avales públicos para la primera vivienda que cubren esa parte.
+
+### 3. Tus ingresos no le parecen estables
+
+Un contrato recién firmado, un periodo de prueba, un autónomo con dos años irregulares. El banco no duda de que hoy cobres. Duda de que sigas cobrando.
+
+Aquí lo que ayuda es el tiempo: unos meses más de antigüedad o una declaración más cambian la respuesta.
+
+### 4. Hay deudas que no contabas
+
+El banco consulta la CIRBE, la central del Banco de España donde aparecen tus préstamos, créditos y avales de más de 1.000 € por entidad. Ahí sale la tarjeta que no usas pero tiene límite, y el aval que firmaste a tu hermano hace seis años.
+
+También consulta ficheros de impagos. Una factura de teléfono discutida puede estar ahí sin que lo sepas.
+
+### 5. La tasación ha salido baja
+
+El banco presta sobre el menor de dos valores: el precio o la tasación. Si compras por 250.000 € y el tasador dice 230.000 €, el 80 % son 184.000 € y no 200.000 €. Te faltan 16.000 € que no esperabas.
+
+## La cuenta del primer motivo
+
+Te pongo un ejemplo. Ganas 2.200 € netos al mes y pagas 250 € de un préstamo del coche.
+
+| | Con el coche | Sin el coche |
+|---|---|---|
+| Ingresos netos | 2.200 € | 2.200 € |
+| El 35 % | 770 € | 770 € |
+| Otras deudas | 250 € | 0 € |
+| **Cuota de hipoteca que cabe** | **520 €** | **770 €** |
+| Hipoteca a 30 años al 3 % (ejemplo) | unos 123.000 € | unos 183.000 € |
+
+¿Lo ves? Un préstamo de 250 € al mes te quita casi 60.000 € de hipoteca. Si le quedan pocos meses, terminar de pagarlo antes de volver al banco puede cambiar la respuesta.
+
+## Qué hacer antes de volver
+
+1. **Pregunta el motivo.** Pídele al banco que te diga qué ha fallado. No siempre lo detallan, pero pregunta.
+2. **Pide tu informe de la CIRBE.** Es gratis, en la sede electrónica del Banco de España. Verás lo mismo que ve el banco.
+3. **Haz tu tabla.** Ingresos, el 35 %, deudas, y lo que queda.
+4. **Arregla lo que se pueda arreglar.** Cancelar una tarjeta que no usas, liquidar un préstamo pequeño, esperar a tener más antigüedad.
+5. **Después, vuelve a preguntar.** En el mismo banco o en otro.
+
+Ojo con una cosa. Ir de banco en banco con los mismos números suele dar la misma respuesta. Primero se arregla la cuenta.
+
+## Lo que no te voy a prometer
+
+No te voy a prometer una hipoteca. Eso no lo puede prometer nadie que no sea el banco, y quien lo haga no te está diciendo la verdad.
+
+Lo que hacemos en Propitae es mirar tu caso con los números delante, gratis, y decirte con sinceridad qué vemos. A veces la respuesta es «con este cambio, sí tiene sentido volver a pedirla». Otras veces es «hoy no, y esto es lo que falta». Las dos te sirven.
+
+## Tu tarea de esta semana
+
+Pide tu informe de la CIRBE. Mientras llega, coge una hoja y repite mi tabla con tus números.
+
+Si al terminar la cuota que cabe es menor que tu alquiler de hoy, ya sabes por dónde empezar: por las otras deudas.
+
+Y si quieres que lo miremos juntos, escríbeme. Lo vemos con un café en Madrid.
+
+### Preguntas frecuentes
+
+**¿Qué es la CIRBE?** La Central de Información de Riesgos del Banco de España. Recoge los préstamos, créditos y avales que tienes con cada entidad cuando superan los 1.000 €. No es un fichero de morosos. Tu informe es gratuito y se pide en la sede electrónica del Banco de España.
+
+**Si un banco me dice que no, ¿me dirán que no todos?** No tiene por qué. Cada banco tiene sus criterios. Pero si el motivo es de números, conviene arreglarlo antes de volver a preguntar.
+
+**¿Qué porcentaje de mis ingresos puede ir a deudas?** Las entidades estiman que el endeudamiento no debe pasar del 30-35 % de los ingresos, contando la hipoteca y los demás préstamos.
+
+**¿Podéis ayudarme si ya me la han denegado?** Estudiamos tu caso gratis y vemos contigo qué habría que cambiar. La decisión de dar o no la hipoteca es siempre del banco.
+
+
+Fuentes: Banco de España · CIRBE, Central de Información de Riesgos (https://clientebancario.bde.es/pcb/es/menu-horizontal/podemosayudarte/cirbe/); Banco de España · Consejos para firmar tu primera hipoteca (endeudamiento del 30-35 % y financiación del 80 %) (https://clientebancario.bde.es/pcb/es/blog/consejos-para-firmar-tu-primera-hipoteca.html); Comunidad de Madrid · Mi Primera Vivienda (https://www.comunidad.madrid/node/73163)
+
+## Perdí 60.000 € por endeudarme de más. Esto miro hoy antes de una hipoteca
+
+URL: https://propitae.es/blog/lo-que-aprendi-endeudandome-de-mas/ · Autor: Wilson Vásquez · Publicado: 2026-12-16 · Actualizado: 2026-12-16
+
+Antes de firmar una hipoteca haz tres cuentas. Que la cuota, sumada a tus otras deudas, no pase del 30-35 % de tus ingresos. Que te quede un colchón después de pagar la entrada y los gastos. Y que la reforma, si la hay, tenga un margen para lo que no se ve. El banco tiene que darte la oferta por escrito al menos diez días naturales antes de la firma: úsalos.
+
+## Lo que me costó una cafetería
+
+¿Te puedo contar algo que no me gusta contar?
+
+En 2025 monté una cafetería. Para abrirla me endeudé más de lo que debía. La obra se disparó, el arranque fue más lento de lo que había calculado, y al final perdí 60.000 €.
+
+No te lo cuento para dar pena. Te lo cuento porque hoy ayudo a gente a firmar la deuda más grande de su vida, y sé lo que pasa cuando las cuentas se hacen con ilusión.
+
+De aquello saqué tres cuentas que hoy hago antes de cualquier deuda. Ninguna es difícil. Te las dejo, pasadas a una casa.
+
+## Cuenta 1: la cuota, con todo lo demás
+
+Me endeudé de más. Se dice rápido y cuesta verlo a tiempo, porque una cuota sola casi siempre parece asumible. La pregunta que hay que hacerse es qué parte de lo que ingresas se va cada mes en deudas, todas juntas.
+
+Los bancos se mueven en el 30-35 %. Te pongo un ejemplo con 2.800 € netos al mes entre dos.
+
+| | Importe |
+|---|---|
+| Ingresos netos al mes | 2.800 € |
+| El 35 % | 980 € |
+| Préstamo del coche | 220 € |
+| **Cuota de hipoteca que cabe** | **760 €** |
+
+Si el banco te ofrece una cuota de 950 €, puede que te la dé. Que te la den no significa que te convenga.
+
+## Cuenta 2: lo que queda después de firmar
+
+Mi arranque fue lento. Cuando los ingresos tardan en llegar, te sostiene lo que queda en la cuenta.
+
+En una casa, el día de la firma se va la entrada, el impuesto, la notaría y la mudanza. ¿Cuánto te queda en la cuenta al día siguiente?
+
+Apunta esto:
+
+- Tu cuota de hipoteca.
+- Tus gastos fijos: comunidad, luz, comida, colegio, transporte.
+- Súmalos. Ese es tu mes.
+
+Ahora divide lo que te queda ahorrado entre ese número. El resultado son los meses que aguantas si uno de los dos se queda sin ingresos.
+
+¿Te soy sincero? Si sale menos de tres, yo esperaría un poco o buscaría una casa algo más barata. Es mi criterio, no una norma. Lo saqué a golpes.
+
+## Cuenta 3: la obra
+
+Mi obra se disparó. Les pasa a muchas, porque se presupuesta lo que se ve y lo caro suele estar detrás.
+
+Si la casa que te gusta necesita reforma, esta cuenta es tuya también.
+
+- Pide el presupuesto antes de hacer la oferta, con alguien que haya visto la casa por dentro.
+- Pregunta qué partidas pueden subir cuando se abra una pared o se levante un suelo.
+- Pon ese margen en tu cuenta desde el primer día. Si no lo gastas, mejor.
+
+Y mira de dónde sale ese dinero. Si la reforma la vas a pagar con un préstamo personal, su cuota entra en la cuenta 1.
+
+## Los diez días
+
+Con una hipoteca tienes una ventaja. Cuando la pides, el banco está obligado a darte la oferta por escrito al menos diez días naturales antes de la firma. Se llama FEIN.
+
+Esos diez días están para leer en casa, sin nadie delante. Coge la cuota que pone ahí y vuelve a hacer las tres cuentas con ella.
+
+## Lo que no te voy a decir
+
+No te voy a decir que no te endeudes. Casi nadie compra una casa sin deuda, y una hipoteca bien medida es una herramienta.
+
+Tampoco te voy a prometer que con tres cuentas no te vaya a pasar nada. La vida trae cosas que no caben en una hoja.
+
+Lo que te digo es que la ilusión hace muy mal las cuentas. Yo el primero.
+
+## Tu hoja de esta semana
+
+Siéntate con una hoja y un lápiz. Arriba, tus ingresos netos. Debajo, las tres cuentas:
+
+1. El 35 % de tus ingresos, menos tus otras deudas.
+2. Tus ahorros después de la compra, divididos entre tu mes.
+3. El presupuesto de la obra, con su margen.
+
+Si las tres salen, firma con calma. Si alguna no sale, es mejor saberlo hoy.
+
+Y si quieres que las hagamos juntos, escríbeme. Nos tomamos un café en Madrid, que de cafés algo aprendí.
+
+### Preguntas frecuentes
+
+**¿Qué parte de mis ingresos puede ir a la hipoteca?** Las entidades estiman que el endeudamiento no debe pasar del 30-35 % de los ingresos, contando todas tus deudas.
+
+**¿Cuánto colchón debería quedarme?** No hay una cifra legal. Una referencia prudente es poder pagar la cuota y tus gastos fijos varios meses si tus ingresos se paran.
+
+**¿Qué es la FEIN?** La Ficha Europea de Información Normalizada: la oferta del banco por escrito, con el tipo, la cuota y los gastos. Te la tienen que entregar al menos diez días naturales antes de firmar.
+
+**¿Cuánto margen dejo en una reforma?** El que te recomiende quien te hace el presupuesto, después de ver la casa. Pregúntale qué partidas pueden subir cuando se abra una pared.
+
+
+Fuentes: Banco de España · Consejos para firmar tu primera hipoteca (https://clientebancario.bde.es/pcb/es/blog/consejos-para-firmar-tu-primera-hipoteca.html); BOE · Ley 5/2019, reguladora de los contratos de crédito inmobiliario, artículo 14 (diez días naturales) (https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814)
+
+## Dinero de la familia para comprar casa: ¿préstamo o donación?
+
+URL: https://propitae.es/blog/dinero-de-la-familia-prestamo-o-donacion/ · Autor: Wilson Vásquez · Publicado: 2026-12-16 · Actualizado: 2026-12-16
+
+El dinero que te da tu familia para la entrada puede ser un préstamo, que devuelves, o una donación, que no. El préstamo entre particulares se documenta por escrito y está exento de impuesto. En Madrid, la donación de padres a hijos tiene una bonificación del 99 %: hace falta escritura pública y justificar de dónde sale el dinero. En los dos casos el banco te pedirá el papel.
+
+## Quince mil euros que no tenía
+
+Tres meses antes de la pandemia abrí mi primera tienda de alimentación. La abrí con 15.000 € que no eran míos. Me los prestaron.
+
+Los devolví en menos de un año. Y de aquello me quedó una idea que te sirve para tu casa: el dinero prestado por alguien cercano funciona cuando los dos sabéis, desde el primer día, qué es y cuándo vuelve.
+
+¿Te va a ayudar tu familia con la entrada? Entonces tú y yo tenemos que contestar una pregunta antes de ir al banco. ¿Te lo dan o te lo prestan?
+
+No es lo mismo para ti, ni para tus hermanos, ni para Hacienda.
+
+## Por qué hay que decidirlo
+
+El banco no presta más del 80 % del valor de la casa. El otro 20 % y los gastos salen de tus ahorros, y el banco va a mirar de dónde han salido.
+
+Si en tu cuenta aparecen 30.000 € de un día para otro, te van a pedir el papel que lo explique. Una transferencia de tu madre con el concepto «ayuda» no es un papel.
+
+Hay dos formas de hacerlo bien.
+
+## Forma 1: préstamo
+
+Tu familia te deja el dinero y tú lo devuelves.
+
+**Cómo se hace:**
+
+1. Un contrato por escrito, firmado por los dos. Dice el importe, el plazo, cómo se devuelve y el interés. Puede ser sin interés, y entonces lo pone.
+2. Se presenta en la Comunidad de Madrid, con el impuesto de transmisiones. Está exento: se presenta y no se paga (artículo 45.I.B.15 de la ley del impuesto).
+3. Las devoluciones, por transferencia, con su concepto. Que se pueda seguir el rastro.
+
+**Lo bueno:** no hay impuesto, y entre hermanos no hay agravios, porque el dinero vuelve.
+
+**Lo que tienes que saber:** es una deuda. El banco la va a contar cuando calcule cuánto puedes pagar al mes. Si devuelves 300 € al mes a tus padres, son 300 € menos de cuota de hipoteca que te cabe.
+
+## Forma 2: donación
+
+Tu familia te lo da y no vuelve.
+
+En Madrid, de padres a hijos, y también entre cónyuges y de hijos a padres, hay una bonificación del 99 % de la cuota. Pagas el 1 % de lo que saldría.
+
+**Cómo se hace, según la cantidad** (desde el 1 de julio de 2025):
+
+| Importe | Qué hace falta | Bonificación |
+|---|---|---|
+| Hasta 1.000 € | Nada. No hay que presentarla | 100 %, sea quien sea |
+| De 1.000,01 a 10.000 € | Documento privado | 99 % de padres a hijos |
+| Más de 10.000 € | Escritura pública ante notario | 99 % de padres a hijos |
+
+En las donaciones de dinero hay una condición más: que el origen de los fondos esté justificado. Tus padres tienen que poder enseñar de dónde sale.
+
+Entre hermanos, tíos y sobrinos la bonificación es del 50 %.
+
+El plazo para presentarla es de 30 días hábiles.
+
+**Lo bueno:** no es una deuda. No resta de la cuota que te cabe.
+
+**Lo que tienes que saber:** si tienes hermanos, es una conversación de familia. Y sin la escritura, cuando hace falta, no hay bonificación.
+
+Ojo, la cifra exacta de tu caso pídesela a la notaría antes de firmar. Te la calculan en el momento.
+
+## ¿Cuál te conviene?
+
+| | Préstamo | Donación |
+|---|---|---|
+| ¿Se devuelve? | Sí | No |
+| ¿Impuesto? | Exento | El 1 % de la cuota, de padres a hijos |
+| ¿Papel? | Contrato y presentación | Escritura, o documento privado hasta 10.000 € |
+| ¿Cuenta como deuda en el banco? | Sí | No |
+
+¿Te soy sincero? Lo que peor sale es no decidir. El dinero entra en la cuenta sin papel, y dos meses después el banco pregunta, Hacienda pregunta y tu hermano pregunta.
+
+No te voy a prometer que con el papel el banco diga que sí. Pero sin él, la conversación empieza torcida.
+
+## Una conversación para esta semana
+
+Te propongo algo que no es un trámite. Siéntate con quien te va a ayudar y hazle dos preguntas:
+
+1. ¿Esto me lo dais o me lo prestáis?
+2. Si me lo prestáis, ¿cuándo y cómo queréis que vuelva?
+
+Apunta las respuestas en una hoja, delante de ellos. Con esa hoja ya se puede ir a la notaría o escribir el contrato.
+
+Yo devolví aquellos 15.000 € en menos de un año. Cuando está claro desde el primer día que algo es prestado, se devuelve mejor. Y el papel es lo que te va a pedir el banco.
+
+Si quieres que veamos cuánto te prestaría un banco contando esa ayuda, lo hacemos gratis. Escríbeme y lo vemos con un café en Madrid.
+
+### Preguntas frecuentes
+
+**¿Cuánto se paga en Madrid por una donación de padres a hijos?** Hay una bonificación del 99 % de la cuota. Para aplicarla, la donación tiene que hacerse en documento público y, si es dinero, el origen de los fondos tiene que estar justificado.
+
+**¿Hace falta notario para cualquier cantidad?** Desde el 1 de julio de 2025, no. Las donaciones de hasta 1.000 € están bonificadas al 100 % y no hay que presentarlas. Entre 1.000,01 y 10.000 €, de padres a hijos, la bonificación del 99 % se aplica también con documento privado.
+
+**¿Un préstamo entre familiares paga impuestos?** Está sujeto al impuesto de transmisiones, pero exento. Se deja por escrito y se presenta en la Comunidad de Madrid, sin pagar.
+
+**¿Puede el préstamo ser sin intereses?** Sí. Tiene que decirlo el contrato, junto con el importe y el plazo de devolución.
+
+
+Fuentes: Comunidad de Madrid · Donaciones (bonificaciones, documento público y plazo) (https://www.comunidad.madrid/atencion-contribuyente/donaciones); BOE · Ley del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, artículo 45.I.B.15 (préstamos exentos) (https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359); Banco de España · Consejos para firmar tu primera hipoteca (https://clientebancario.bde.es/pcb/es/blog/consejos-para-firmar-tu-primera-hipoteca.html)
 
 ## Cuánto vale un piso en Torrejón de Ardoz en 2026
 
