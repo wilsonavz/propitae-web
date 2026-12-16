@@ -142,23 +142,24 @@ def facebook(it, pag):
     return llamar(f'/{pag["id"]}/feed', datos, tok)['id']
 
 
+TANDA = '2026-12-16'
 DESTACADOS = ['inmuebles', 'vender', 'comprar', 'financiar', 'nosotros', 'opiniones']
 
 
 def historias(token):
     pag, ig = cuentas(token)
     hecho = leer(HECHO, {})
-    ya = hecho.setdefault('_historias', {})
+    ya = hecho.setdefault('_historias_' + TANDA, {})   # cada vez que cambian las portadas, tanda nueva
     for k in DESTACADOS:
         if k in ya:
             continue
         c = llamar(f'/{ig}/media', {'media_type': 'STORIES',
-                                     'image_url': f'{WEB}/assets/redes/destacados/{k}.jpg'}, token)['id']
+                                     'image_url': f'{WEB}/assets/redes/destacados/{k}.jpg?v={TANDA}'}, token)['id']
         esperar(c, token)
         ya[k] = llamar(f'/{ig}/media_publish', {'creation_id': c}, token)['id']
         guardar(HECHO, hecho)
         print(f'Historia {k} publicada')
-        time.sleep(20)
+        time.sleep(75)   # despacio: nunca en ráfaga
     return 0
 
 
