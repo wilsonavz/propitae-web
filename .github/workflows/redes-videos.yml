@@ -52,6 +52,23 @@ jobs:
       - name: Rodar
         if: steps.toca.outputs.tipo != ''
         run: python3 tools/redes/redes.py video ${{ steps.toca.outputs.tipo }} ${{ steps.toca.outputs.fecha }} "$RUNNER_TEMP/video"
+      # El vídeo del día queda también en la versión «videos» del repositorio (archivos sueltos, fuera del código):
+      # de ahí lo coge equipo.propitae.es › TikTok para publicarlo a mano desde el móvil. Se guardan los de los últimos 7 días.
+      - name: Guardar el vídeo para TikTok
+        continue-on-error: true
+        if: steps.toca.outputs.tipo != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n="${{ steps.toca.outputs.fecha }}-${{ steps.toca.outputs.tipo }}"
+          cp "$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['mp4'])" "$RUNNER_TEMP/video/video.json")" "$RUNNER_TEMP/$n.mp4"
+          cp "$RUNNER_TEMP/video/video.json" "$RUNNER_TEMP/$n.json"
+          gh release view videos >/dev/null 2>&1 || gh release create videos --title "Vídeos del día" --notes "Los vídeos de cada día, para publicarlos a mano en TikTok desde equipo.propitae.es. Se renuevan solos." --latest=false
+          gh release upload videos "$RUNNER_TEMP/$n.mp4" "$RUNNER_TEMP/$n.json" --clobber
+          limite=$(date -u -d '7 days ago' +%F)
+          gh release view videos --json assets --jq '.assets[].name' | while read -r a; do
+            [ "${a:0:10}" \< "$limite" ] && gh release delete-asset videos "$a" -y || true
+          done
       - name: Publicar
         if: steps.toca.outputs.tipo != ''
         env:
