@@ -324,7 +324,7 @@ def video_del_dia(tipo, fecha, salida):
     subprocess.run(['node', str(AQUI / 'rodar.mjs'), str(dest / 'rodajes.json'), str(AQUI / 'video.html')], check=True)
     (dest / 'rodajes.json').unlink()
     (dest / 'video.json').write_text(json.dumps({'tipo': tipo, 'fecha': fecha, 'ref': ref, 'mp4': r['salida'], 'portada_s': r.get('portada', 1.5),
-                                                  'instagram': ig, 'facebook': fb}, ensure_ascii=False, indent=1), encoding='utf-8')
+                                                  'instagram': ig, 'facebook': fb, 'tiktok': ig}, ensure_ascii=False, indent=1), encoding='utf-8')
     print(tipo, fecha, ref, r['salida'])
 
 
