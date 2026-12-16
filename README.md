@@ -25,7 +25,7 @@ Web estática de Propitae. Desde el 13/12/2026 la publica Cloudflare (Worker `pr
 /404.html                  Página de error
 /.well-known/security.txt  Contacto para avisar de fallos de seguridad
 /assets/css/               Estilos (copia propia de la Biblioteca, propitae.css y marca.css)
-/tools/                    Generadores: generar.py (catálogo, blog, sitemap, llms), red.py (inmuebles de la red), dosier.py, blog/ (un .md por artículo), cabecera.html y pie.html
+/tools/                    Generadores: generar.py (catálogo, blog, sitemap, llms), red.py (inmuebles de la red), red_al_dia.py (altas y bajas diarias de la red; la acción «Red al día» las publica solas), dosier.py, blog/ (un .md por artículo), cabecera.html y pie.html
 /assets/js/main.js         Formulario de contacto
 /assets/img/               Imágenes, logos e iconos
 /assets/fonts/             Tipografías Inter Tight e Instrument Serif (licencia OFL)

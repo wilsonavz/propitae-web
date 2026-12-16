@@ -1,0 +1,52 @@
+# Red al día (16/12/2026): el agente de Operaciones sube cada día a una rama claude/… un commit «Red al día…»
+# que SOLO cambia inmuebles/red.json (altas de compañeros con permiso y bajas de vendidos). Si pasa las
+# comprobaciones, esta acción lo lleva a main y lanza «Generar páginas» (fotos, fichas, dosieres, sitemap).
+# Cualquier otro cambio en la rama, o un red.json que no pase la revisión, se queda fuera y la acción sale en rojo.
+name: Red al día
+on:
+  push:
+    branches: ['claude/**']
+    paths: ['inmuebles/red.json']
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: red-al-dia
+  cancel-in-progress: false
+jobs:
+  publicar:
+    if: startsWith(github.event.head_commit.message, 'Red al día')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Solo red.json y sin cambios cruzados con main
+        run: |
+          RAMA=$(git rev-parse HEAD)
+          BASE=$(git merge-base origin/main "$RAMA")
+          OTROS=$(git diff --name-only "$BASE" "$RAMA" | grep -v '^inmuebles/red.json$' || true)
+          if [ -n "$OTROS" ]; then echo "La rama cambia más cosas que red.json: $OTROS"; exit 1; fi
+          if ! git diff --quiet "$BASE" origin/main -- inmuebles/red.json; then echo "red.json ha cambiado en main desde entonces: rehacer sobre main"; exit 1; fi
+          echo "RAMA=$RAMA" >> "$GITHUB_ENV"
+      - name: Revisar red.json y llevarlo a main
+        run: |
+          git checkout -q main
+          git checkout "$RAMA" -- inmuebles/red.json
+          python3 tools/red_al_dia.py --comprobar
+          ANTES=$(git show origin/main:inmuebles/red.json | python3 -c "import json,sys;print(len(json.load(sys.stdin)['inmuebles']))")
+          AHORA=$(python3 -c "import json;print(len(json.load(open('inmuebles/red.json'))['inmuebles']))")
+          if [ $((ANTES - AHORA)) -gt 15 ]; then echo "Quita $((ANTES - AHORA)) de golpe: demasiados para un día, se revisa a mano"; exit 1; fi
+          git config user.name "propitae-bot"
+          git config user.email "hola@propitae.es"
+          git add inmuebles/red.json
+          git diff --cached --quiet && exit 0
+          git commit -m "$(git log -1 --format=%s "$RAMA")"
+          git push origin main
+      - name: Generar páginas
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run generar.yml --ref main
