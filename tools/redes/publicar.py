@@ -212,6 +212,21 @@ def reel_facebook(v, pag):
     return c['video_id']
 
 
+def historia_instagram(v, ig, token):
+    c = llamar(f'/{ig}/media', {'media_type': 'STORIES', 'upload_type': 'resumable'}, token)
+    subir(c.get('uri') or f'https://rupload.facebook.com/ig-api-upload/{API.rsplit("/", 1)[1]}/{c["id"]}', v['mp4'], token)
+    esperar(c['id'], token)
+    return llamar(f'/{ig}/media_publish', {'creation_id': c['id']}, token)['id']
+
+
+def historia_facebook(v, pag):
+    tok = pag['access_token']
+    c = llamar(f'/{pag["id"]}/video_stories', {'upload_phase': 'start'}, tok)
+    subir(c.get('upload_url') or f'https://rupload.facebook.com/video-upload/{API.rsplit("/", 1)[1]}/{c["video_id"]}', v['mp4'], tok)
+    r = llamar(f'/{pag["id"]}/video_stories', {'video_id': c['video_id'], 'upload_phase': 'finish'}, tok)
+    return r.get('post_id') or c['video_id']
+
+
 def video(carpeta):
     token = os.environ.get('META_TOKEN', '').strip()
     if not token:
@@ -222,7 +237,10 @@ def video(carpeta):
     hecho = leer(HECHO, {})
     h = hecho.setdefault('_videos', {}).setdefault(v['fecha'], {}).setdefault(v['tipo'], {'ref': v['ref']})
     fallos = []
-    for red, fn in (('instagram', lambda: reel_instagram(v, ig, token)), ('facebook', lambda: reel_facebook(v, pag))):
+    # primero los dos reels; después, el mismo vídeo como historia en las dos (si una historia falla no se repite el reel)
+    for red, fn in (('instagram', lambda: reel_instagram(v, ig, token)), ('facebook', lambda: reel_facebook(v, pag)),
+                    ('historia_instagram', lambda: historia_instagram(v, ig, token)),
+                    ('historia_facebook', lambda: historia_facebook(v, pag))):
         if red in h:
             continue
         try:

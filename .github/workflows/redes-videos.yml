@@ -1,7 +1,7 @@
 # Vídeos del día: tres al día en Instagram y Facebook de Propitae, cada uno con hora y media de margen antes de una punta
 # de uso (07:00 recorrido, 12:30 «¿Cuál te quedas?», 19:30 adivinanza: hora y media antes de las puntas de las 8:30, las 14:00 y las 21:00; hora de Madrid, en tools/redes/videos.json).
 # Cada vuelta mira si toca alguno; solo entonces monta el rodaje, lo rueda con las fotos de la web y lo sube
-# por la API oficial de Meta. Como mucho uno por vuelta. La llave va en el secreto META_TOKEN.
+# por la API oficial de Meta, como reel y como historia, con música propia de fondo. Como mucho uno por vuelta. La llave va en el secreto META_TOKEN.
 # Para pararlo: "encendido": false en tools/redes/videos.json.
 name: Vídeos del día
 on:

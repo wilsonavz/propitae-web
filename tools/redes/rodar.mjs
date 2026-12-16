@@ -1,17 +1,18 @@
 // Rueda los vídeos de las casas: node rodar.mjs rodajes.json video.html
 // Cada rodaje: {salida, fotos, paso, total, cierre, textos, fin}. Pinta video.html cuadro a cuadro (30 por segundo)
 // y se los pasa a ffmpeg por la tubería: sin archivos intermedios.
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
-import { pathToFileURL } from 'node:url';
+import { pathToFileURL, fileURLToPath } from 'node:url';
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 
 const FPS = 30;
 const [rodajes, plantilla] = process.argv.slice(2);
 const lista = JSON.parse(readFileSync(rodajes, 'utf8'));
+const MUSICA = existsSync(new URL('./musica.m4a', import.meta.url)) ? fileURLToPath(new URL('./musica.m4a', import.meta.url)) : null;
 const navegador = await chromium.launch();
 const pagina = await navegador.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
 await pagina.goto(pathToFileURL(resolve(plantilla)).href);
@@ -22,9 +23,10 @@ for (const r of lista) {
     await pagina.evaluate(t => window.cuadro(t), r.portada);
     await pagina.screenshot({ path: r.salida.replace(/\.mp4$/, '-portada.jpg'), type: 'jpeg', quality: 92, clip: { x: 0, y: 0, width: 1080, height: 1920 } });
   }
-  // con una pista de audio en silencio: Instagram y Facebook tratan mejor un vídeo que la trae
+  // con música de fondo propia (tools/redes/musica.m4a, hecha con musica.py; sin derechos de nadie). Si falta, silencio.
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
-    '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-shortest',
+    ...(MUSICA ? ['-stream_loop', '-1', '-i', MUSICA, '-af', `volume=0.6,afade=t=in:d=0.4,afade=t=out:st=${Math.max(0, r.total - 1.6).toFixed(2)}:d=1.6`]
+               : ['-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo']), '-shortest',
     '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-pix_fmt', 'yuv420p', '-color_range', 'tv', '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', r.salida],
     { stdio: ['pipe', 'inherit', 'inherit'] });
   const fin = new Promise((ok, mal) => ff.on('close', c => c ? mal(new Error('ffmpeg ' + c)) : ok()));
