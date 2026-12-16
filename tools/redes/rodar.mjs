@@ -16,7 +16,7 @@ const navegador = await chromium.launch();
 const pagina = await navegador.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
 await pagina.goto(pathToFileURL(resolve(plantilla)).href);
 for (const r of lista) {
-  r.fotos = r.fotos.map(f => pathToFileURL(f).href); r.fin.foto = pathToFileURL(r.fin.foto).href;
+  for (const f of r.fotos) f.src = pathToFileURL(f.src).href; r.fin.foto = pathToFileURL(r.fin.foto).href;
   await pagina.evaluate(d => window.cargar(d), r);
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
     '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-pix_fmt', 'yuv420p', '-color_range', 'tv', '-movflags', '+faststart', r.salida],
