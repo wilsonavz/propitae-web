@@ -40,7 +40,9 @@
     ["BOE · Ley del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, artículo 45.I.B.15 (préstamos exentos)", "https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359"],
     ["Banco de España · Consejos para firmar tu primera hipoteca", "https://clientebancario.bde.es/pcb/es/blog/consejos-para-firmar-tu-primera-hipoteca.html"]
   ],
-  "cta": ["¿Te ayudan con la entrada?", "Vemos contigo cuánto te prestaría el banco contando esa ayuda. El estudio es gratuito.", "Estudiar mi hipoteca", "financiacion/"]
+  "cta": ["¿Te ayudan con la entrada?", "Vemos contigo cuánto te prestaría el banco contando esa ayuda. El estudio es gratuito.", "Estudiar mi hipoteca", "financiacion/"],
+  "imagen": "/assets/img/blog/dinero-de-la-familia-prestamo-o-donacion.jpg",
+  "imagen_alt": "Billetes de euro sobre una mesa de madera"
 }
 ---
 ## Quince mil euros que no tenía

@@ -39,7 +39,9 @@
     ["BOE · Ley Hipotecaria, artículo 86 (caducidad de las anotaciones de embargo)", "https://www.boe.es/buscar/act.php?id=BOE-A-1946-2453"],
     ["BOE · Ley de Propiedad Horizontal, artículo 9.1.e) (deudas con la comunidad)", "https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906"]
   ],
-  "cta": ["Casas en venta en Madrid", "De las que te interesen, pedimos la nota simple y la leemos contigo. Al comprador no se le cobra nada.", "Ver inmuebles", "inmuebles/"]
+  "cta": ["Casas en venta en Madrid", "De las que te interesen, pedimos la nota simple y la leemos contigo. Al comprador no se le cobra nada.", "Ver inmuebles", "inmuebles/"],
+  "imagen": "/assets/img/blog/como-leer-una-nota-simple.jpg",
+  "imagen_alt": "Documentos con marcadores de colores"
 }
 ---
 ## ¿Sabes de quién es la casa que vas a comprar?

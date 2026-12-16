@@ -14,7 +14,9 @@
     ["¿Qué rentabilidad pide un inversor por un local?", "Depende de la zona, del inquilino y del contrato. Un local en calle principal con un inquilino solvente y un contrato largo se paga con rentabilidades más bajas (es decir, a más precio) que uno en una calle secundaria o con el contrato a punto de vencer."],
     ["¿Vale más un local vacío o alquilado?", "Depende de quién compre. Para un inversor, uno bien alquilado vale más. Para quien quiere usarlo para su negocio o transformarlo, a veces vale más vacío."],
     ["¿Hacéis valoraciones de locales?", "Sí. Valoramos los inmuebles especiales por perfiles de comprador (usuario, inversor, promotor y transformador), con las cuentas a la vista."]
-  ]
+  ],
+  "imagen": "/assets/img/blog/como-se-valora-un-local-alquilado.jpg",
+  "imagen_alt": "Fachada de un local comercial a pie de calle"
 }
 ---
 ## El método: capitalizar la renta

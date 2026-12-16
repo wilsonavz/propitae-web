@@ -40,7 +40,9 @@
     ["BOE · Ley del IRPF, artículo 33.2 (disolución de gananciales y división de la cosa común)", "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764"],
     ["BOE · Ley Reguladora de las Haciendas Locales, artículo 104.3 (plusvalía entre cónyuges)", "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"]
   ],
-  "cta": ["¿Cuánto vale hoy vuestra casa?", "Una valoración hecha por alguien de fuera, gratis. Con esa cifra se negocia mejor.", "Pedir valoración", "vender/"]
+  "cta": ["¿Cuánto vale hoy vuestra casa?", "Una valoración hecha por alguien de fuera, gratis. Con esa cifra se negocia mejor.", "Pedir valoración", "vender/"],
+  "imagen": "/assets/img/blog/divorcio-con-casa-e-hipoteca.jpg",
+  "imagen_alt": "Dos alianzas sobre una tela"
 }
 ---
 ## ¿Quién se queda la casa?

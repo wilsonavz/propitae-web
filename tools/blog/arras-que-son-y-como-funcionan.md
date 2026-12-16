@@ -18,7 +18,9 @@
     ["Legal Today · Arras penitenciales y artículo 1454 del Código Civil", "https://www.legaltoday.com/?p=42987"],
     ["Arquitasa · Contrato de arras penitenciales", "https://arquitasa.com/contrato-arras-vivienda/penitenciales"],
     ["vLex · Contrato de arras y STS 583/2018", "https://vlex.es/vid/contrato-arras-412251278"]
-  ]
+  ],
+  "imagen": "/assets/img/blog/arras-que-son-y-como-funcionan.jpg",
+  "imagen_alt": "Firma de un contrato de arras"
 }
 ---
 ## Para qué sirve

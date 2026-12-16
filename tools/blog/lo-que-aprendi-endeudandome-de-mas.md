@@ -38,7 +38,9 @@
     ["Banco de España · Consejos para firmar tu primera hipoteca", "https://clientebancario.bde.es/pcb/es/blog/consejos-para-firmar-tu-primera-hipoteca.html"],
     ["BOE · Ley 5/2019, reguladora de los contratos de crédito inmobiliario, artículo 14 (diez días naturales)", "https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814"]
   ],
-  "cta": ["¿Cuánta hipoteca te conviene?", "Hacemos contigo las tres cuentas antes de que firmes nada. El estudio es gratuito.", "Estudiar mi hipoteca", "financiacion/"]
+  "cta": ["¿Cuánta hipoteca te conviene?", "Hacemos contigo las tres cuentas antes de que firmes nada. El estudio es gratuito.", "Estudiar mi hipoteca", "financiacion/"],
+  "imagen": "/assets/img/blog/lo-que-aprendi-endeudandome-de-mas.jpg",
+  "imagen_alt": "Interior de una cafetería"
 }
 ---
 ## Lo que me costó una cafetería

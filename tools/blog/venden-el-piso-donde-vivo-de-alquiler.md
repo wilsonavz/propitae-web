@@ -38,7 +38,9 @@
     ["BOE · Ley de Arrendamientos Urbanos, artículos 9, 10, 14 y 25 (texto consolidado)", "https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003"],
     ["Comunidad de Madrid · Mi Primera Vivienda", "https://www.comunidad.madrid/node/73163"]
   ],
-  "cta": ["¿Y si lo compras tú?", "Miramos contigo cuánto te prestaría el banco. Un asesor estará contigo en todo momento.", "Quiero comprar", "casa/"]
+  "cta": ["¿Y si lo compras tú?", "Miramos contigo cuánto te prestaría el banco. Un asesor estará contigo en todo momento.", "Quiero comprar", "casa/"],
+  "imagen": "/assets/img/blog/venden-el-piso-donde-vivo-de-alquiler.jpg",
+  "imagen_alt": "Silla junto a la ventana de un piso"
 }
 ---
 ## ¿Te han dicho que el piso se vende?

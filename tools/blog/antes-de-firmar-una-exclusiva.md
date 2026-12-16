@@ -37,7 +37,9 @@
   "fuentes": [
     ["BOE · Ley General para la Defensa de los Consumidores y Usuarios, artículos 85, 92, 102, 104 y 105", "https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555"]
   ],
-  "cta": ["¿Quieres ver un encargo antes de firmarlo?", "Te enseñamos el nuestro, línea por línea, junto con la valoración de tu casa. Gratis.", "Pedir valoración", "vender/"]
+  "cta": ["¿Quieres ver un encargo antes de firmarlo?", "Te enseñamos el nuestro, línea por línea, junto con la valoración de tu casa. Gratis.", "Pedir valoración", "vender/"],
+  "imagen": "/assets/img/blog/antes-de-firmar-una-exclusiva.jpg",
+  "imagen_alt": "Una mano firma un contrato sobre una mesa"
 }
 ---
 ## ¿Te han puesto el contrato delante?

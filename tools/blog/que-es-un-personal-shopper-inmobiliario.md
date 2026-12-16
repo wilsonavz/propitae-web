@@ -15,7 +15,9 @@
     ["¿En qué se diferencia de una inmobiliaria normal?", "La inmobiliaria del anuncio trabaja para vender la casa de su cliente. El Personal Shopper trabaja para ti: su trabajo es que compres bien, no que compres esa casa."],
     ["¿Compensa pagar a alguien para buscar casa?", "Compensa si no tienes tiempo para visitar, si no conoces la zona, si quieres asegurarte del estado técnico de la vivienda o si vas a invertir y necesitas números fiables."],
     ["¿Ayudáis también con la hipoteca?", "Sí. Hacemos gratis el estudio de tu capacidad de compra y comparamos ofertas de varios bancos con Bayteca, la firma hipotecaria del grupo Huspy."]
-  ]
+  ],
+  "imagen": "/assets/img/blog/que-es-un-personal-shopper-inmobiliario.jpg",
+  "imagen_alt": "Puerta de entrada de una casa"
 }
 ---
 ## Qué hace exactamente

@@ -39,7 +39,9 @@
     ["Ministerio de Justicia · Certificado de actos de última voluntad", "https://www.mjusticia.gob.es/es/ciudadania/tramites/solicitud-certificado-actos-ultima-voluntad-online"],
     ["BOE · Ley Reguladora de las Haciendas Locales, artículo 110 (plazo de la plusvalía municipal)", "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"]
   ],
-  "cta": ["¿Cuánto vale el piso que has heredado?", "Valoración gratuita, con datos de ventas de la zona. Te sirve para la escritura y para decidir.", "Pedir valoración", "vender/"]
+  "cta": ["¿Cuánto vale el piso que has heredado?", "Valoración gratuita, con datos de ventas de la zona. Te sirve para la escritura y para decidir.", "Pedir valoración", "vender/"],
+  "imagen": "/assets/img/blog/heredar-un-piso-en-madrid-papeles-antes-de-vender.jpg",
+  "imagen_alt": "Pasillo de una casa antigua con puertas de madera"
 }
 ---
 ## ¿Por dónde se empieza?

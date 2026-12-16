@@ -38,7 +38,9 @@
     ["BOE · Ley 5/2019, reguladora de los contratos de crédito inmobiliario, artículo 23 (reembolso anticipado)", "https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814"],
     ["BOE · Ley 41/2007, artículo 8 (compensación por desistimiento en hipotecas anteriores)", "https://www.boe.es/buscar/act.php?id=BOE-A-2007-21086"]
   ],
-  "cta": ["¿Cuánto te queda si vendes?", "Te valoramos el piso gratis y hacemos contigo la cuenta, con tu hipoteca delante.", "Pedir valoración", "vender/"]
+  "cta": ["¿Cuánto te queda si vendes?", "Te valoramos el piso gratis y hacemos contigo la cuenta, con tu hipoteca delante.", "Pedir valoración", "vender/"],
+  "imagen": "/assets/img/blog/vender-piso-con-hipoteca-pendiente.jpg",
+  "imagen_alt": "Llaves de casa sobre una mesa"
 }
 ---
 ## ¿Se puede vender si todavía le debes al banco?

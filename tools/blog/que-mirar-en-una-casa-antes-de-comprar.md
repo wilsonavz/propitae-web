@@ -37,7 +37,9 @@
   "fuentes": [
     ["BOE · Ley de Propiedad Horizontal, artículo 9.1.e) (cuotas de la comunidad que siguen a la casa)", "https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906"]
   ],
-  "cta": ["Tu casa en Madrid, mirada por dentro", "Un asesor estará contigo en todo momento, también para mirar la casa por dentro.", "Empezar", "casa/"]
+  "cta": ["Tu casa en Madrid, mirada por dentro", "Un asesor estará contigo en todo momento, también para mirar la casa por dentro.", "Empezar", "casa/"],
+  "imagen": "/assets/img/blog/que-mirar-en-una-casa-antes-de-comprar.jpg",
+  "imagen_alt": "Cuadro eléctrico de una vivienda"
 }
 ---
 ## El cuento del tornillo

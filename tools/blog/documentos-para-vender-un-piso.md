@@ -19,7 +19,9 @@
     ["Comunidad de Madrid · Certificado de eficiencia energética en viviendas", "https://www.comunidad.madrid/servicios/consumo/certificado-energetico-busca-eficiencia-edificios"],
     ["OCU · La obligación del certificado de eficiencia energética", "https://www.ocu.org/fincas-y-casas/gestion/urbanismo-y-construccion/analisis/2023/08/certificado-eficiencia-energetica"],
     ["Certicalia · Validez del certificado energético (artículo 13 del RD 390/2021)", "https://www.certicalia.com/certificado-energetico"]
-  ]
+  ],
+  "imagen": "/assets/img/blog/documentos-para-vender-un-piso.jpg",
+  "imagen_alt": "Pilas de carpetas con documentos"
 }
 ---
 ## Antes de anunciar el piso
