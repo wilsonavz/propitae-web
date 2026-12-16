@@ -6,6 +6,10 @@ de cada inmueble, todo lo que hace falta para publicarlo:
 
   carrusel/01..07.jpg   4:5 (1080×1350): portada, 5 fotos y cierre      → Instagram, Facebook, TikTok (fotos)
   video.mp4             9:16 (1080×1920), unos 14 s con transiciones     → Reels, TikTok, estados de WhatsApp
+  video-b.mp4           «Por dentro»: titular, cortes rápidos y un dato por foto (unos 10 s)
+  video-c.mp4           «¿Cuánto cuesta?»: las fotos sin precio y el precio al final (unos 13 s)
+                        Tres versiones de la misma casa (16/12/2026): se publican las tres y la que más
+                        consultas trae es la que se promociona.
   estado.jpg            9:16, la portada en vertical                     → estado de WhatsApp (si no va el vídeo)
   textos.md             textos de Instagram, Facebook, TikTok, estado y grupos
   substack.html         el artículo, listo para pegar
@@ -175,27 +179,51 @@ def piezas(f, carpeta):
             lista.append({**base, 'modo': 'foto', 'formato': formato, 'foto': fotos[k], 'n': k + 1, 'total': 7,
                           'salida': str(carpeta / sufijo.format(k + 1))})
         lista.append({**base, 'modo': 'cierre', 'formato': formato, 'foto': fotos[0], 'salida': str(carpeta / sufijo.format(7))})
+    # Versión B «Por dentro»: titular sobre la segunda mejor foto, un dato por foto, cierre
+    v = lambda sub, k: str(carpeta / sub / f'{k:02d}.jpg')
+    sueltos = (f['datos'] + [p for p in f['puntos'] if p not in f['datos']] + [f['estado_corto']] * 5)[:5]
+    lista.append({**base, 'modo': 'gancho', 'formato': 'v', 'foto': fotos[1], 'titular': f'{f["nombre"]}, por dentro', 'bajo': base['precio'] + ' · ' + f['lugar_largo'], 'salida': v('video-b', 1)})
+    for k in range(5):
+        lista.append({**base, 'modo': 'dato', 'formato': 'v', 'foto': fotos[(k + 2) % 6], 'dato': sueltos[k], 'salida': v('video-b', k + 2)})
+    lista.append({**base, 'modo': 'cierre', 'formato': 'v', 'foto': fotos[0], 'salida': v('video-b', 7)})
+    # Versión C «¿Cuánto cuesta?»: pregunta, fotos sin precio en otro orden, el precio al final
+    lista.append({**base, 'modo': 'gancho', 'formato': 'v', 'foto': fotos[2], 'titular': '¿Cuánto dirías que cuesta?', 'bajo': f'{f["tipo"]} en {f["lugar_largo"]}', 'salida': v('video-c', 1)})
+    for k, i in enumerate((5, 4, 3, 1)):
+        lista.append({**base, 'modo': 'dato', 'formato': 'v', 'foto': fotos[i], 'dato': sueltos[k], 'salida': v('video-c', k + 2)})
+    lista.append({**base, 'modo': 'precio', 'formato': 'v', 'foto': fotos[0], 'salida': v('video-c', 6)})
+    lista.append({**base, 'modo': 'cierre', 'formato': 'v', 'foto': fotos[0], 'salida': v('video-c', 7)})
     return lista
 
 
-def video(carpeta):
-    """Las 7 imágenes verticales → vídeo de ~14 s con fundidos y un zoom suave."""
-    d, t = 2.4, 0.5  # segundos por imagen, fundido
-    imgs = [carpeta / 'video' / f'{k:02d}.jpg' for k in range(1, 8)]
+# Montaje de cada versión: segundos por imagen, duración y tipo de transición (se alternan), segundos del titular y del final
+MONTAJES = {
+    'video':   {'d': 2.4, 't': 0.5, 'trans': ['fade'], 'primera': 2.4, 'ultima': 3.4},
+    'video-b': {'d': 1.3, 't': 0.3, 'trans': ['slideleft', 'slideup'], 'primera': 2.0, 'ultima': 3.0},
+    'video-c': {'d': 1.7, 't': 0.4, 'trans': ['smoothleft', 'fade'], 'primera': 2.4, 'ultima': 3.0, 'penultima': 2.6},
+}
+
+
+def video(carpeta, sub='video'):
+    """Las 7 imágenes verticales de una versión → vídeo con su montaje: zoom suave y transiciones."""
+    m = MONTAJES[sub]; t = m['t']
+    imgs = [carpeta / sub / f'{k:02d}.jpg' for k in range(1, 8)]
+    durs = [m['primera']] + [m['d']] * 5 + [m['ultima']]
+    if 'penultima' in m: durs[5] = m['penultima']
     ent, fil = [], []
     for k, im in enumerate(imgs):
-        dur = d + (1.0 if k == len(imgs) - 1 else 0)
+        dur = durs[k]
         ent += ['-loop', '1', '-t', f'{dur}', '-i', str(im)]
         # zoom suave (4 %), alterno: acerca y aleja
         z = f'1+0.04*t/{dur}' if k % 2 == 0 else f'1.04-0.04*t/{dur}'
         fil.append(f"[{k}:v]fps=30,scale=w='trunc(1080*({z})/2)*2':h=-2:eval=frame,crop=1080:1920,setsar=1,format=yuv420p[s{k}]")
-    prev, off = 's0', d - t
+    prev, off = 's0', durs[0] - t
     for k in range(1, len(imgs)):
-        fil.append(f'[{prev}][s{k}]xfade=transition=fade:duration={t}:offset={off:.2f}[x{k}]')
-        prev, off = f'x{k}', off + d - t
+        tr = 'fade' if k == len(imgs) - 1 else m['trans'][(k - 1) % len(m['trans'])]
+        fil.append(f'[{prev}][s{k}]xfade=transition={tr}:duration={t}:offset={off:.2f}[x{k}]')
+        prev, off = f'x{k}', off + durs[k] - t
     cmd = ['ffmpeg', '-y', '-loglevel', 'error', *ent, '-filter_complex', ';'.join(fil), '-map', f'[{prev}]',
            '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-movflags', '+faststart',
-           str(carpeta / 'video.mp4')]
+           str(carpeta / f'{sub}.mp4')]
     subprocess.run(cmd, check=True)
 
 
@@ -215,7 +243,8 @@ def lote(salida, n, refs=None, privado=None):
     trabajos, resumen = [], []
     for i, f in enumerate(elegidos, 1):
         c = dest / f'{i}-{f["ref"]}'
-        (c / 'carrusel').mkdir(parents=True); (c / 'video').mkdir()
+        (c / 'carrusel').mkdir(parents=True)
+        for sub in MONTAJES: (c / sub).mkdir()
         trabajos += piezas(f, c)
         tx = textos(f)
         (c / 'textos.md').write_text(f'# {f["nombre"]} · {num(f["precio"])} € · {f["ref"]}\n\nFicha: {f["url"]}\n\n'
@@ -225,9 +254,9 @@ def lote(salida, n, refs=None, privado=None):
     (dest / 'trabajos.json').write_text(json.dumps(trabajos, ensure_ascii=False), encoding='utf-8')
     subprocess.run(['node', str(AQUI / 'pintar.mjs'), str(dest / 'trabajos.json'), str(AQUI / 'plantilla.html')], check=True)
     for i, f, c in resumen:
-        video(c)
+        for sub in MONTAJES: video(c, sub)
         shutil.copy(c / 'video' / '01.jpg', c / 'estado.jpg')
-        shutil.rmtree(c / 'video')
+        for sub in MONTAJES: shutil.rmtree(c / sub)
     (dest / 'trabajos.json').unlink()
     horas = ['08:00', '13:30', '17:30', '20:30', '22:00']
     (dest / 'LOTE.md').write_text(f'# Lote {num_lote:02d}\n\n' + '\n'.join(
