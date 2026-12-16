@@ -18,6 +18,10 @@ await pagina.goto(pathToFileURL(resolve(plantilla)).href);
 for (const r of lista) {
   for (const f of r.fotos) f.src = pathToFileURL(f.src).href; r.fin.foto = pathToFileURL(r.fin.foto).href;
   await pagina.evaluate(d => window.cargar(d), r);
+  if (r.portada !== undefined) {   // la portada: un cuadro elegido, no el que caiga
+    await pagina.evaluate(t => window.cuadro(t), r.portada);
+    await pagina.screenshot({ path: r.salida.replace(/\.mp4$/, '-portada.jpg'), type: 'jpeg', quality: 92, clip: { x: 0, y: 0, width: 1080, height: 1920 } });
+  }
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
     '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-pix_fmt', 'yuv420p', '-color_range', 'tv', '-movflags', '+faststart', r.salida],
     { stdio: ['pipe', 'inherit', 'inherit'] });
