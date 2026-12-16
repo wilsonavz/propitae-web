@@ -13,6 +13,11 @@ llegado y que aún no está publicado. Así nunca salen varios de golpe.
         añade un lote al calendario a partir de ese día (5 al día) y copia
         las fotos del carrusel a assets/redes/ para que Meta pueda leerlas.
 
+Los vídeos (acción «Vídeos del día»): tres al día, cada uno una hora antes de una punta
+de uso de las redes en España. Horas e interruptor en tools/redes/videos.json.
+  python3 tools/redes/publicar.py video-toca       dice qué vídeo toca ahora (o nada); no necesita llave
+  python3 tools/redes/publicar.py video CARPETA    sube el vídeo rodado en CARPETA (video.json de redes.py)
+
 La llave va en el secreto META_TOKEN de GitHub (token de usuario del sistema
 de la cartera de Propitae). Nunca en el repositorio.
 """
@@ -157,6 +162,81 @@ def historias(token):
     return 0
 
 
+# ---------- vídeos del día ----------
+VIDEOS = RAIZ / 'tools/redes/videos.json'
+MARGEN_H = 3   # si la acción llega más de 3 h tarde, ese vídeo se salta: nunca dos seguidos para recuperar
+
+
+def video_toca(ahora=None, hecho=None):
+    """(tipo, fecha) del vídeo que toca ahora, o None. Uno por vuelta."""
+    conf = leer(VIDEOS, {})
+    if not conf.get('encendido'):
+        return None
+    ahora = ahora or datetime.now(MADRID)
+    fecha = ahora.strftime('%Y-%m-%d')
+    dia = (leer(HECHO, {}) if hecho is None else hecho).get('_videos', {}).get(fecha, {})
+    for tipo, hora in sorted(conf['horas'].items(), key=lambda x: x[1]):
+        h, m = map(int, hora.split(':'))
+        tarde = (ahora - ahora.replace(hour=h, minute=m, second=0, microsecond=0)).total_seconds()
+        if 0 <= tarde < MARGEN_H * 3600 and not {'instagram', 'facebook'} <= set(dia.get(tipo, {})):
+            return tipo, fecha
+    return None
+
+
+def subir(url, ruta, token):
+    datos = Path(ruta).read_bytes()
+    req = urllib.request.Request(url, data=datos, method='POST', headers={
+        'Authorization': 'OAuth ' + token, 'offset': '0', 'file_size': str(len(datos)),
+        'Content-Type': 'application/octet-stream'})
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f'subida: {e.code} {e.read().decode(errors="replace")[:400]}') from None
+
+
+def reel_instagram(v, ig, token):
+    c = llamar(f'/{ig}/media', {'media_type': 'REELS', 'upload_type': 'resumable', 'caption': v['instagram'],
+                                 'thumb_offset': str(int(v['portada_s'] * 1000)), 'share_to_feed': 'true'}, token)
+    subir(c.get('uri') or f'https://rupload.facebook.com/ig-api-upload/{API.rsplit("/", 1)[1]}/{c["id"]}', v['mp4'], token)
+    esperar(c['id'], token)
+    return llamar(f'/{ig}/media_publish', {'creation_id': c['id']}, token)['id']
+
+
+def reel_facebook(v, pag):
+    tok = pag['access_token']
+    c = llamar(f'/{pag["id"]}/video_reels', {'upload_phase': 'start'}, tok)
+    subir(c.get('upload_url') or f'https://rupload.facebook.com/video-upload/{API.rsplit("/", 1)[1]}/{c["video_id"]}', v['mp4'], tok)
+    llamar(f'/{pag["id"]}/video_reels', {'video_id': c['video_id'], 'upload_phase': 'finish',
+                                         'video_state': 'PUBLISHED', 'description': v['facebook']}, tok)
+    return c['video_id']
+
+
+def video(carpeta):
+    token = os.environ.get('META_TOKEN', '').strip()
+    if not token:
+        print('Falta el secreto META_TOKEN: no se publica nada.')
+        return 1
+    v = json.loads((Path(carpeta) / 'video.json').read_text())
+    pag, ig = cuentas(token)
+    hecho = leer(HECHO, {})
+    h = hecho.setdefault('_videos', {}).setdefault(v['fecha'], {}).setdefault(v['tipo'], {'ref': v['ref']})
+    fallos = []
+    for red, fn in (('instagram', lambda: reel_instagram(v, ig, token)), ('facebook', lambda: reel_facebook(v, pag))):
+        if red in h:
+            continue
+        try:
+            h[red] = {'id': fn(), 'fecha': datetime.now(MADRID).strftime('%Y-%m-%d %H:%M')}
+            print(f'Vídeo {v["tipo"]} ({v["ref"]}) publicado en {red}')
+        except Exception as e:
+            fallos.append(f'{red}: {e}')
+        guardar(HECHO, hecho)
+    if fallos:
+        print('\n'.join(fallos))
+        return 1
+    return 0
+
+
 def publicar(solo_comprobar=False):
     token = os.environ.get('META_TOKEN', '').strip()
     if not token:
@@ -197,5 +277,10 @@ if __name__ == '__main__':
     a = sys.argv[1:]
     if a and a[0] == 'calendario':
         calendario(a[1], a[2])
+    elif a and a[0] == 'video-toca':
+        t = video_toca()
+        print(' '.join(t) if t else '')
+    elif a and a[0] == 'video':
+        sys.exit(video(a[1]))
     else:
         sys.exit(publicar('historias' if a and a[0] == 'historias' else bool(a and a[0] == 'comprobar')))
