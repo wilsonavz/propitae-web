@@ -21,7 +21,9 @@
     ["Ayuntamiento de Madrid · Compraventa de viviendas de segunda mano (Instituto Municipal de Consumo)", "https://www.madrid.es/UnidadesDescentralizadas/Consumo/Publicaciones/TemasInter%C3%A9s/Vivienda_compraventa%20viviendas%20de%20segunda%20mano_v0.pdf"],
     ["Hipotecas.me · Ahorro necesario para comprar un piso", "https://www.hipotecas.me/preguntas-frecuentes/dinero-ahorrado-comprar-piso"],
     ["BOE · Ley 5/2019, reguladora de los contratos de crédito inmobiliario", "https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814"]
-  ]
+  ],
+  "imagen": "/assets/img/blog/gastos-de-comprar-una-vivienda-en-madrid.jpg",
+  "imagen_alt": "Llave, calculadora y casitas sobre billetes"
 }
 ---
 ## El impuesto: ITP

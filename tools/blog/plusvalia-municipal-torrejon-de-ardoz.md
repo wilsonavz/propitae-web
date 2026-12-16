@@ -19,7 +19,9 @@
   "fuentes": [
     ["Ayuntamiento de Torrejón de Ardoz · Ordenanza fiscal n.º 5, impuesto sobre el incremento de valor de los terrenos de naturaleza urbana", "https://backendtorrejonjoven.ayto-torrejon.es/sites/default/files/05.-ORDENANZA%20FISCAL%20REGULADORA%20DEL%20IMPUESTO%20SOBRE%20EL%20INCREMENTO%20DEL%20VALOR%20DE%20LOS%20TERRENOS%20DE%20NATURALEZA%20URBANA.pdf"],
     ["OCU · Qué es el impuesto de la plusvalía municipal", "https://www.ocu.org/fincas-y-casas/compraventa/fiscalidad/analisis/2025/08/que-se-paga-de-plusvalia-municipal"]
-  ]
+  ],
+  "imagen": "/assets/img/blog/plusvalia-municipal-torrejon-de-ardoz.jpg",
+  "imagen_alt": "Calculadora y bolígrafo sobre papeles"
 }
 ---
 ## Qué es y quién la paga

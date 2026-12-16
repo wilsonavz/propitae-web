@@ -39,7 +39,9 @@
     ["BOE · Reglamento del IRPF, artículos 41 y 41 bis", "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820"],
     ["Agencia Tributaria · Transmisión de la vivienda habitual por mayores de 65 años", "https://sede.agenciatributaria.gob.es/Sede/vivienda-otros-inmuebles/que-ocurre-cuando-vendo-inmueble/transmision-vivienda-habitual-mayores-65-anos.html"]
   ],
-  "cta": ["¿Vendes para comprar otra?", "Valoramos tu casa gratis y te ayudamos a encajar las dos fechas: la de vender y la de comprar.", "Pedir valoración", "vender/"]
+  "cta": ["¿Vendes para comprar otra?", "Valoramos tu casa gratis y te ayudamos a encajar las dos fechas: la de vender y la de comprar.", "Pedir valoración", "vender/"],
+  "imagen": "/assets/img/blog/vender-para-comprar-otra-reinversion.jpg",
+  "imagen_alt": "Cajas de mudanza en un salón con plantas"
 }
 ---
 ## ¿Cuánto se lleva Hacienda si cambias de casa?

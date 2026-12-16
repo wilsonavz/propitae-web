@@ -40,7 +40,9 @@
     ["BOE · Ley del Impuesto sobre la Renta de no Residentes, artículo 25 (retención del 3 % al vender)", "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4527"],
     ["Propitae · Gastos de comprar una vivienda de segunda mano en Madrid", "https://propitae.es/blog/gastos-de-comprar-una-vivienda-en-madrid/"]
   ],
-  "cta": ["Casas en venta en Madrid", "Míralas desde donde estés. Te las enseñamos por videollamada y al comprador no se le cobra nada.", "Ver inmuebles", "inmuebles/"]
+  "cta": ["Casas en venta en Madrid", "Míralas desde donde estés. Te las enseñamos por videollamada y al comprador no se le cobra nada.", "Ver inmuebles", "inmuebles/"],
+  "imagen": "/assets/img/blog/comprar-casa-en-madrid-desde-el-extranjero.jpg",
+  "imagen_alt": "La Gran Vía de Madrid al atardecer"
 }
 ---
 ## ¿Se puede comprar en Madrid sin vivir en España?

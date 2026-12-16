@@ -13,7 +13,9 @@
     ["¿Merece la pena reformar antes de vender?", "Casi nunca una reforma completa: rara vez se recupera todo lo invertido. Sí compensan los arreglos pequeños y baratos que evitan que el comprador piense que la casa está descuidada."],
     ["¿Es mejor enseñar la casa vacía o amueblada?", "Amueblada, pero con pocos muebles y sin objetos personales. Una casa vacía parece más pequeña y fría."],
     ["¿Hacéis vosotros las fotos?", "Sí. Fotografía profesional y vídeo van incluidos en nuestros planes de venta; el tour 3D y los planos, en el plan Premium."]
-  ]
+  ],
+  "imagen": "/assets/img/blog/como-preparar-tu-casa-para-venderla.jpg",
+  "imagen_alt": "Salón luminoso y ordenado"
 }
 ---
 ## 1. Empieza por el precio

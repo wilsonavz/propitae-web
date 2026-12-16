@@ -17,7 +17,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CABECERA = (RAIZ / 'tools' / 'cabecera.html').read_text(encoding='utf-8').strip()
 PIE = (RAIZ / 'tools' / 'pie.html').read_text(encoding='utf-8').strip()
 BIB = '/assets/biblioteca/v1/biblioteca.css?v=2'  # copia local de la Biblioteca: no depende de Cloudflare en los partidos
-CSS = '/assets/css/propitae.css?v=20261215a'  # una sola hoja propia (tools/estilos.py)
+CSS = '/assets/css/propitae.css?v=20261216a'  # una sola hoja propia (tools/estilos.py)
 # hojas y letras del diseño anterior que ya no carga ninguna página
 RE_VIEJO = re.compile(r'\s*<link rel="(?:stylesheet|preload)" href="[^"]*(?:base|extras|captacion|marco|puente|fonts|propitae)\.css[^"]*">'
                       r'|\s*<link rel="preload" href="[^"]*/fonts/[^"]*"[^>]*>'

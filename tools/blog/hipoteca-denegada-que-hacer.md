@@ -39,7 +39,9 @@
     ["Banco de España · Consejos para firmar tu primera hipoteca (endeudamiento del 30-35 % y financiación del 80 %)", "https://clientebancario.bde.es/pcb/es/blog/consejos-para-firmar-tu-primera-hipoteca.html"],
     ["Comunidad de Madrid · Mi Primera Vivienda", "https://www.comunidad.madrid/node/73163"]
   ],
-  "cta": ["¿Te han dicho que no?", "Miramos tu caso con los números delante y vemos qué habría que cambiar. El estudio es gratuito.", "Estudiar mi hipoteca", "financiacion/"]
+  "cta": ["¿Te han dicho que no?", "Miramos tu caso con los números delante y vemos qué habría que cambiar. El estudio es gratuito.", "Estudiar mi hipoteca", "financiacion/"],
+  "imagen": "/assets/img/blog/hipoteca-denegada-que-hacer.jpg",
+  "imagen_alt": "Puerta de madera cerrada"
 }
 ---
 ## ¿Te han dicho que no y no sabes por qué?

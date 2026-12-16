@@ -38,7 +38,9 @@
     ["BOE · Ley de Enjuiciamiento Civil, artículos 670, 671 y 693 (texto consolidado)", "https://www.boe.es/buscar/act.php?id=BOE-A-2000-323"],
     ["BOE · Ley Hipotecaria, artículo 86 (caducidad de las anotaciones a los cuatro años)", "https://www.boe.es/buscar/act.php?id=BOE-A-1946-2453"]
   ],
-  "cta": ["¿Tu casa tiene un embargo?", "Te valoramos la casa gratis y vemos contigo si da para pagar la deuda y que te quede dinero.", "Pedir valoración", "vender/"]
+  "cta": ["¿Tu casa tiene un embargo?", "Te valoramos la casa gratis y vemos contigo si da para pagar la deuda y que te quede dinero.", "Pedir valoración", "vender/"],
+  "imagen": "/assets/img/blog/vender-casa-con-embargo-antes-de-la-subasta.jpg",
+  "imagen_alt": "Buzón lleno de cartas"
 }
 ---
 ## ¿Todavía puedes vender?

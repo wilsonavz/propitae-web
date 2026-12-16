@@ -21,7 +21,9 @@
     ["Ayuntamiento de Torrejón de Ardoz · Ordenanza fiscal n.º 5 (plusvalía municipal)", "https://backendtorrejonjoven.ayto-torrejon.es/sites/default/files/05.-ORDENANZA%20FISCAL%20REGULADORA%20DEL%20IMPUESTO%20SOBRE%20EL%20INCREMENTO%20DEL%20VALOR%20DE%20LOS%20TERRENOS%20DE%20NATURALEZA%20URBANA.pdf"],
     ["Comunidad de Madrid · Certificado de eficiencia energética en viviendas", "https://www.comunidad.madrid/servicios/consumo/certificado-energetico-busca-eficiencia-edificios"],
     ["Arquitasa · Artículo 1455 del Código Civil y gastos de escritura", "https://arquitasa.com/contrato-arras-vivienda/penitenciales"]
-  ]
+  ],
+  "imagen": "/assets/img/blog/gastos-de-vender-una-casa-en-madrid.jpg",
+  "imagen_alt": "Billetes de euro"
 }
 ---
 ## Los dos impuestos del vendedor

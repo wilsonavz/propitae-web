@@ -19,7 +19,9 @@
     ["idealista · La rentabilidad de la vivienda cae hasta el 6,5 % en el segundo trimestre de 2026", "https://www.idealista.com/news/taxonomy/term/7197"],
     ["Housfy · Rentabilidad del alquiler en Alcalá de Henares (datos de idealista, marzo de 2026)", "https://housfy.com/blog/no-lo-alargues-mas-es-tu-momento-para-alquilar-piso-en-alcala-de-henares/"],
     ["Guía Fiscal · IBI en Torrejón de Ardoz 2026", "https://guiafiscal.es/patrimonio/ibi/torrejon-de-ardoz/"]
-  ]
+  ],
+  "imagen": "/assets/img/blog/comprar-para-alquilar-corredor-del-henares.jpg",
+  "imagen_alt": "Bloque de pisos de ladrillo con terrazas"
 }
 ---
 ## Lo que dicen los datos

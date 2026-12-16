@@ -33,7 +33,9 @@
       "¿Es más cara la exclusiva?",
       "No. Los honorarios se acuerdan con cada propietario y te los explicamos con números en la primera visita. Lo que cambia es lo que invertimos en vender tu casa."
     ]
-  ]
+  ],
+  "imagen": "/assets/img/blog/vender-en-exclusiva-o-sin-exclusiva.jpg",
+  "imagen_alt": "Calle de Madrid con fachadas de colores"
 }
 ---
 ## Las tres formas de encargar la venta

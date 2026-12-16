@@ -41,7 +41,9 @@
     ["El Debate · El Gobierno extiende hasta 2027 los avales para vivienda (14/01/2026)", "https://www.eldebate.com/economia/20260114/gobierno-extiende-hasta-2027-avales-vivienda-pesar-solo-20-han-acogido-ellos_373978.html"],
     ["Banco de España · Consejos para firmar tu primera hipoteca", "https://clientebancario.bde.es/pcb/es/blog/consejos-para-firmar-tu-primera-hipoteca.html"]
   ],
-  "cta": ["¿Te llega para tu primera casa?", "Hacemos contigo la cuenta, con aval y sin él. El estudio es gratuito.", "Estudiar mi hipoteca", "financiacion/"]
+  "cta": ["¿Te llega para tu primera casa?", "Hacemos contigo la cuenta, con aval y sin él. El estudio es gratuito.", "Estudiar mi hipoteca", "financiacion/"],
+  "imagen": "/assets/img/blog/primera-vivienda-madrid-poco-ahorro-avales.jpg",
+  "imagen_alt": "Casita en miniatura con una llave"
 }
 ---
 ## ¿Pagas un alquiler y no consigues ahorrar la entrada?

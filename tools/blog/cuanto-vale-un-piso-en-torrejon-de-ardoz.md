@@ -20,7 +20,9 @@
     ["Tinsa · Precio de la vivienda en Torrejón de Ardoz, 2.º trimestre de 2026", "https://www.tinsa.es/precio-vivienda/comunidad-madrid/torrejon-de-ardoz/"],
     ["RealAdvisor · Precio de la vivienda en Torrejón de Ardoz, julio de 2026", "https://realadvisor.es/es/precios-viviendas/28850-torrejon-de-ardoz"],
     ["Portal Estadístico del Notariado", "https://penotariado.com"]
-  ]
+  ],
+  "imagen": "/assets/img/blog/cuanto-vale-un-piso-en-torrejon-de-ardoz.jpg",
+  "imagen_alt": "Fachada de un edificio de pisos con balcones"
 }
 ---
 ## Tres precios distintos para el mismo piso

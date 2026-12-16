@@ -397,6 +397,23 @@ def leer_articulos():
     return sorted(arts, key=lambda a: a['fecha'], reverse=True)
 
 
+def foto_articulo(a, depth, chica=False, lazy=True):
+    """Foto de portada del artículo. Ningún artículo sale sin foto: si le falta, se pone la de su tema."""
+    ruta = a.get('imagen') or f"/assets/img/blog/tema-{slug(a['categoria'])}.jpg"
+    if not (RAIZ / ruta.lstrip('/')).exists():
+        ruta = '/assets/img/blog/tema-vender.jpg'
+    webp = re.sub(r'\.(jpg|jpeg|png)$', '-p.webp' if chica else '.webp', ruta)
+    if not (RAIZ / webp.lstrip('/')).exists():
+        webp = ruta
+    w, h = (640, 360) if chica else (1600, 900)
+    return f'<img src="{rel(depth)}{webp.lstrip("/")}" alt="{E(a.get("imagen_alt", ""))}" width="{w}" height="{h}"{" loading=\"lazy\"" if lazy else " fetchpriority=\"high\""} decoding="async">'
+
+
+def imagen_compartir(a):
+    ruta = a.get('imagen') or f"/assets/img/blog/tema-{slug(a['categoria'])}.jpg"
+    return ruta if (RAIZ / ruta.lstrip('/')).exists() else '/assets/img/compartir-puerta.png'
+
+
 def articulo(a, todos):
     d = 2
     url = f"/blog/{a['slug']}/"
@@ -419,7 +436,7 @@ def articulo(a, todos):
     rel_arts = [x for x in todos if x['slug'] != a['slug'] and x['categoria'] == a['categoria']][:2] or [x for x in todos if x['slug'] != a['slug']][:2]
     mig = [('Inicio', '/'), ('Blog', '/blog/'), (a['titulo_corto'] if a.get('titulo_corto') else a['titulo'], None)]
     post = {'@context': 'https://schema.org', '@type': 'Article', 'headline': a['titulo'], 'description': a['descripcion'],
-            'image': WEB + a.get('imagen', '/assets/img/compartir-puerta.png'), 'datePublished': a['fecha'], 'dateModified': a['modificado'],
+            'image': WEB + imagen_compartir(a), 'datePublished': a['fecha'], 'dateModified': a['modificado'],
             'inLanguage': 'es-ES', 'mainEntityOfPage': WEB + url, 'wordCount': a['palabras'], 'articleSection': a['categoria'],
             'keywords': ', '.join(a.get('claves', [])),
             'author': {'@id': WEB + au['url'] + '#persona', '@type': 'Person',
@@ -431,7 +448,7 @@ def articulo(a, todos):
     if a.get('faq'):
         datos.append({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
             {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': r}} for q, r in a['faq']]})
-    h = cabeza(d, f"{a.get('titulo_seo', a['titulo'])} | Propitae", a['descripcion'], url, a.get('imagen', '/assets/img/compartir-puerta.png'), datos=datos, tipo='article', serif='class="serif"' in a.get('titulo_html', ''),
+    h = cabeza(d, f"{a.get('titulo_seo', a['titulo'])} | Propitae", a['descripcion'], url, imagen_compartir(a), datos=datos, tipo='article', serif='class="serif"' in a.get('titulo_html', ''),
                extra=f'\n<meta property="article:published_time" content="{a["fecha"]}">\n<meta property="article:modified_time" content="{a["modificado"]}">\n<meta name="author" content="{E(au["nombre"])}">')
     h += cabecera(d, 'blog')
     h += f'''<main id="contenido">
@@ -443,6 +460,7 @@ def articulo(a, todos):
 <p class="lead">{E(a['entradilla'])}</p>
 <p class="meta">Por <a href="{rel(d)}{au['url'].lstrip('/')}">{E(au['nombre'])}</a> · <time datetime="{a['fecha']}">{fecha_larga(a['fecha'])}</time>{f' · actualizado el <time datetime="{a["modificado"]}">{fecha_larga(a["modificado"])}</time>' if a['modificado'] != a['fecha'] else ''} · {a['minutos']} min de lectura</p>
 </div></header>
+<figure class="art-foto">{foto_articulo(a, d, lazy=False)}</figure>
 <div class="prose">
 <div class="respuesta"><p>{a['respuesta']}</p></div>
 {indice}
@@ -463,6 +481,7 @@ def articulo(a, todos):
 
 def tarjeta_articulo(a, depth, nivel=2):
     return f'''<a class="card rv" href="{rel(depth)}blog/{a['slug']}/" data-cat="{slug(a['categoria'])}">
+<span class="card-foto">{foto_articulo(a, depth, chica=True)}</span>
 <span class="tag tag--azul">{E(a['categoria'])}</span>
 <h{nivel}>{E(a['titulo'])}</h{nivel}>
 <p>{E(a['descripcion'])}</p>
@@ -491,16 +510,20 @@ def blog():
     def fila(a):
         au = AUTORES[a.get('autor', 'wilson')]
         return f'''<a class="fila" href="{rel(d)}blog/{a['slug']}/" data-cat="{slug(a['categoria'])}">
+<div class="fila-texto">
 <p class="fila-meta">{E(a['categoria'])} · {fecha_larga(a['fecha'])} · {a['minutos']} min</p>
 <h3>{E(a['titulo'])}</h3>
 <p>{E(a['descripcion'])}</p>
 <p class="fila-autor">{E(au['nombre'])}</p>
+</div>
+<span class="fila-foto">{foto_articulo(a, d, chica=True)}</span>
 </a>'''
     dest = arts[0] if arts else None
     destacado = ''
     if dest:
         au = AUTORES[dest.get('autor', 'wilson')]
         destacado = f'''<a class="destacado" href="{rel(d)}blog/{dest['slug']}/">
+<span class="destacado-foto">{foto_articulo(dest, d, lazy=False)}</span>
 <p class="fila-meta">{E(dest['categoria'])} · {fecha_larga(dest['fecha'])} · {E(au['nombre'])}</p>
 <h2>{E(dest['titulo'])}</h2>
 <p class="destacado-entradilla">{E(dest['entradilla'])}</p>

@@ -37,7 +37,9 @@
   "fuentes": [
     ["BOE · Ley de Arrendamientos Urbanos, artículos 9, 10, 14 y 25 (texto consolidado)", "https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003"]
   ],
-  "cta": ["¿Cuánto vale tu piso alquilado?", "Lo valoramos con inquilino y sin él, gratis. Así sabes qué te conviene.", "Pedir valoración", "vender/"]
+  "cta": ["¿Cuánto vale tu piso alquilado?", "Lo valoramos con inquilino y sin él, gratis. Así sabes qué te conviene.", "Pedir valoración", "vender/"],
+  "imagen": "/assets/img/blog/vender-un-piso-alquilado-con-inquilino.jpg",
+  "imagen_alt": "Terraza de un piso de ladrillo"
 }
 ---
 ## ¿Se puede vender con alguien viviendo dentro?
