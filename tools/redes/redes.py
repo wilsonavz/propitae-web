@@ -279,7 +279,7 @@ def que_compras(fichas, dest, vuelta=0):
     # el título no lleva precio: cada casa enseña el suyo, el de verdad
     textos = [{'t0': 0, 't1': t, 'sobre': 'Tres casas en Madrid', 'grande': '¿Cuál te quedas?', 'clase': 'l'},
               {'t0': t, 't1': t + 3.6, 'sobre': '¿Cuál te quedas?', 'grande': 'Escribe 1, 2 o 3', 'clase': 'l', 'bajo': 'Te leemos en comentarios'}]
-    fin = {'foto': _fotos(casas[0])[0], 'nombre': 'Las tres están en', 'precio': WEB + '/inmuebles', 'datos': 'Sin comisión para el comprador', 'wa': WHATSAPP, 'web': WEB}
+    fin = {'foto': _fotos(casas[0])[0], 'nombre': 'Las tres están en', 'precio': WEB, 'datos': 'Sin comisión para el comprador', 'wa': WHATSAPP, 'web': ''}
     return {'tipo': 'tres', 'salida': str(dest / 'cual-te-quedas.mp4'), 'portada': t - .6, 'fotos': fotos, 'filas': filas, 'cierre': t + 3.6, 'total': t + 3.6 + CIERRE, 'fin': fin, 'textos': textos}
 
 
