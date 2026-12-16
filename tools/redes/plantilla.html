@@ -55,6 +55,18 @@ h1{font-size:60px;line-height:1.12;font-weight:600;letter-spacing:-.025em;margin
 .boton.dos{background:var(--fondo);color:var(--tinta);border:2px solid var(--tinta)}
 .v .boton{font-size:34px}
 .ref{margin-top:40px;font-size:24px;color:var(--tinta-2)}
+/* vídeo B y C (16/12/2026): titular sobre tarjeta blanca, un dato por foto y el precio al final. Sin velos sobre la foto. */
+.gancho .foto{height:1180px}
+.gancho .caja{position:absolute;left:0;right:0;top:1120px;bottom:0;background:var(--fondo);border-radius:56px 56px 0 0;padding:72px 80px}
+.gancho .caja img{height:36px;margin-bottom:44px;display:block}
+.gancho h2{font-size:92px;line-height:1.04;font-weight:600;letter-spacing:-.035em}
+.gancho .bajo{font-size:38px;color:var(--tinta-2);margin-top:22px}
+.dato{position:absolute;left:64px;right:64px;bottom:470px;display:flex}
+.dato span{font-size:64px;font-weight:600;letter-spacing:-.025em;line-height:1;padding:30px 44px;border-radius:36px;background:rgba(255,255,255,.94);box-shadow:0 4px 24px rgba(0,0,0,.12)}
+.marca{position:absolute;top:150px;left:64px;padding:18px 26px;border-radius:980px;background:rgba(255,255,255,.92);box-shadow:0 2px 12px rgba(0,0,0,.08);display:flex}.marca img{height:30px}
+.rev{position:absolute;inset:0;background:var(--fondo);display:flex;flex-direction:column;justify-content:center;padding:0 80px 200px}
+.rev .lugar{font-size:40px}.rev .pv{font-size:168px;font-weight:600;letter-spacing:-.045em;line-height:1;margin-top:18px}
+.rev h2{font-size:60px;font-weight:600;letter-spacing:-.025em;margin-top:28px}.rev .datos{margin-top:36px}
 </style></head>
 <body class="c"><div id="lienzo"></div>
 <script>
@@ -74,6 +86,13 @@ window.pintar = d => {
     L.innerHTML = `<img class="foto" src="${d.foto}">
       <span class="pildora sobre cuenta">${d.n} / ${d.total}</span>
       <span class="pildora sobre leyenda">${e(d.nombre)} · ${e(d.precio)}</span>`;
+  } else if (d.modo === 'gancho') {
+    L.innerHTML = `<div class="gancho"><img class="foto" src="${d.foto}"><div class="caja"><img src="${NOMBRE}" alt="Propitae">
+      <h2>${e(d.titular)}</h2><div class="bajo">${e(d.bajo)}</div></div></div>`;
+  } else if (d.modo === 'dato') {
+    L.innerHTML = `<img class="foto" src="${d.foto}"><span class="marca"><img src="${NOMBRE}" alt="Propitae"></span><div class="dato"><span>${e(d.dato)}</span></div>`;
+  } else if (d.modo === 'precio') {
+    L.innerHTML = `<div class="rev"><div class="lugar">${e(d.lugar)}</div><div class="pv">${e(d.precio)}</div><h2>${e(d.nombre)}.</h2><div class="datos">${datos}</div></div>`;
   } else {
     const puntos = (d.puntos || []).slice(0, 3).map(x => x.toLowerCase());
     const frase = d.datos.join(' · ') + (puntos.length ? `. Con ${puntos.join(', ').replace(/, ([^,]*)$/, ' y $1')}.` : '.');
