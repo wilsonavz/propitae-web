@@ -2,6 +2,65 @@
  "_ayuda": "Inmuebles de la red Huspy que comercializa Propitae. Se publican con la plantilla de tools/generar.py (vía tools/red.py). Nunca: propietario, número de portal, coordenadas, referencia de Huspy ni compañero. La calle solo si el anuncio ya la enseña. Para quitar uno vendido, se borra su bloque. Para añadir, se añade un bloque con una ref nueva. «pies»: qué estancia sale en cada foto, en el orden de «fotos» (Salón, Cocina, Dormitorio principal, Baño, Terraza…); con eso el dosier cuenta la visita por estancias.",
  "inmuebles": [
   {
+   "ref": "PT-COS-02",
+   "slug": "piso-4-dormitorios-en-venta-calle-de-oneca-coslada",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Coslada Pueblo",
+   "zona": "Coslada Pueblo, Coslada, Corredor del Henares",
+   "tipo": "APARTMENT",
+   "padre": "APARTMENT",
+   "precio": 405000,
+   "m2": 115,
+   "dorm": 4,
+   "banos": 2,
+   "ano": 1986,
+   "cond": "GOOD_CONDITION",
+   "disp": "VACANT",
+   "vista": "EXTERIOR",
+   "amen": [
+    "AIR_CONDITIONING",
+    "ELEVATOR",
+    "EQUIPPED_KITCHEN",
+    "PARKING_SPACE",
+    "TERRACE",
+    "STORAGE_ROOM"
+   ],
+   "ori": [
+    "EAST"
+   ],
+   "ibi": 700,
+   "com": 73,
+   "alta": "2026-10-08",
+   "calle": "Calle de Oneca",
+   "fotos": [
+    "01M4T4E7HX6KQ5B4BBNF39CR25",
+    "01M4T4E7HXGV1HGVXMDJ4TBG0V",
+    "01M4T4E7HX0S6C2ZPCRJG35SYP",
+    "01M4T4E7HXSYA2JTRJBXWBAK29",
+    "01M4T4E7HXYSXPMHVT7W1TC47P",
+    "01M4T4E7HX6H6BJ0H26XEPWYGB",
+    "01M4T4E7HXJNZ27551928CZM5V",
+    "01M4T4E7HXKA8GHPZ4EHVJERXC",
+    "01M4T4E7HXH43X26FDDDN2KECJ",
+    "01M4T4E7HXA71XTAATJSXFBK14",
+    "01M4T4E7HXEK1P4HVR802Q0T8N",
+    "01M4T4E7HX15MQ5DRPNXA56MFF",
+    "01M4T4E7HXTR065G7TJAT32MCW",
+    "01M4T4E7HXNRRPPMYCXA4K8R3F",
+    "01M4T4E7HXHKPBYSH2W858YW5Y",
+    "01M4T4E7HXM61RFRG38W3YQHWZ",
+    "01M4T4E7HXVGCVP7K73TJV10QP",
+    "01M4T4E7HX3SX241J6NESHEBZF",
+    "01M4T4E7HXQ4ZTFH8EHWDA1ZMA",
+    "01M4T4E7HX7EA919RERC1RYC2H"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "NATURAL_GAS"
+   }
+  },
+  {
    "ref": "PT-CRE-01",
    "slug": "piso-3-dormitorios-en-venta-calle-berlin-campo-real",
    "estado": "En venta",
