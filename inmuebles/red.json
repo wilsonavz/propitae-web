@@ -2,6 +2,65 @@
  "_ayuda": "Inmuebles de la red Huspy que comercializa Propitae. Se publican con la plantilla de tools/generar.py (vía tools/red.py). Nunca: propietario, número de portal, coordenadas, referencia de Huspy ni compañero. La calle solo si el anuncio ya la enseña. Para quitar uno vendido, se borra su bloque. Para añadir, se añade un bloque con una ref nueva. «pies»: qué estancia sale en cada foto, en el orden de «fotos» (Salón, Cocina, Dormitorio principal, Baño, Terraza…); con eso el dosier cuenta la visita por estancias.",
  "inmuebles": [
   {
+   "ref": "PT-ALC-03",
+   "slug": "chalet-adosado-4-dormitorios-en-venta-calle-gonzalo-torrente-ballester-alcala-de-henares",
+   "estado": "En venta",
+   "indexar": true,
+   "barrio": "Alcalá de Henares Ensanche",
+   "zona": "Alcalá de Henares Ensanche, Alcalá de Henares, Corredor del Henares",
+   "tipo": "TOWNHOUSE",
+   "padre": "HOUSE",
+   "precio": 470000,
+   "m2": 103,
+   "dorm": 4,
+   "banos": 3,
+   "ano": 1998,
+   "cond": "REQUIRES_REFORMATION",
+   "disp": "VACANT",
+   "amen": [
+    "BALCONY",
+    "BUILT_IN_WARDROBES",
+    "EQUIPPED_KITCHEN",
+    "PRIVATE_GARDEN",
+    "PUBLIC_POOL",
+    "TERRACE"
+   ],
+   "ori": [
+    "SOUTH",
+    "NORTH"
+   ],
+   "ibi": 300,
+   "com": 50,
+   "alta": "2026-12-14",
+   "calle": "Calle Gonzalo Torrente Ballester",
+   "fotos": [
+    "01MA2CSAAQBSRPK20YGD5H287R",
+    "01MA2CSAAQZYAPTP88QFNRFMBB",
+    "01MA2CSAARR3W3WY193K13ZKPB",
+    "01MA2CSAARHC975KWXHW3QZ5QP",
+    "01MA2CSAARD4NNBN0QX7NE8A9N",
+    "01MA2CSAAM9VFAWGWF9TB6F7D6",
+    "01MA2CSAANNQXXQAA7G1GM9Y78",
+    "01MA2CSAANKFWPYTHRW35PDKAY",
+    "01MA2CSAANSXFARVC6DFX515FY",
+    "01MA2CSAAN2732HYJZV92K3PGC",
+    "01MA2CSAANRMS8F21X7G12ZKX7",
+    "01MA2CSAANHFGYQFP3DSAZSJTR",
+    "01MA2CSAAPG13PCRXNSDDS3SP7",
+    "01MA2CSAAPKKDG9EEV4VBK2TPG",
+    "01MA2CSAAQTKPR5FRRAEGFNDF1",
+    "01MA2CSAAQ3S4AMWY5F1X1MJRB",
+    "01MA2CSAAQJDTSP0DXT6GHMXDG",
+    "01MA2CSAAQ15KJB845DA387PRT",
+    "01MA2CSAAQWNVZCDGJHFP4FTQG",
+    "01MA2CSAARGG2HFNXEE1Q23AC6"
+   ],
+   "cal": {
+    "heatingType": "AUTONOMOUS",
+    "heatingFuel": "SOLAR_THERMAL"
+   }
+  },
+  {
    "ref": "PT-COS-02",
    "slug": "piso-4-dormitorios-en-venta-calle-de-oneca-coslada",
    "estado": "En venta",
