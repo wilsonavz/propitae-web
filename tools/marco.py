@@ -95,6 +95,12 @@ def aplicar(p):
     # estilos del marco, una sola vez, justo antes de </head>
     s = RE_VIEJO.sub('', s)
     s = RE_HREFLANG.sub('', s)
+    if ingles(ruta):
+        # Chrome traduce solo la versión inglesa al español (y la estropea: «Huspy» sale como «corruptos»).
+        # Quien la quiera en español tiene la bandera: en /en/ se le pide al navegador que no traduzca.
+        s = s.replace('<html lang="en">', '<html lang="en" translate="no">', 1)
+        if '<meta name="google" content="notranslate">' not in s:
+            s = s.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="google" content="notranslate">', 1)
     alternas = idiomas.hreflang(idiomas.url_de(ruta))
     s = s.replace('</head>', (alternas + '\n' if alternas else '') + f'<link rel="stylesheet" href="{BIB}">\n<link rel="stylesheet" href="{CSS}">\n</head>', 1)
     # en los titulares no hay palabras de adorno: el texto va seguido
