@@ -5,6 +5,11 @@
       Aplica a inmuebles/red.json las altas y bajas del día y escribe el resumen en la salida.
   python3 tools/red_al_dia.py --comprobar
       Solo revisa red.json (lo pasa la acción «Red al día» antes de publicar).
+  python3 tools/red_al_dia.py --publico   (con el JSON en la variable de entorno CAMBIOS)
+      Lo usa la acción «Red al día» cuando la lanza el programa del CRM (19/12/2026, sin Claude): el CRM ya ha
+      aplicado permisos, privados y vendidos con sus datos privados, y aquí solo llegan datos que salen en la web:
+      {"altas": [ficha sin id de Huspy ni compañero], "bajas": ["PT-XXX-NN"], "usadas": {"refs": [], "slugs": []}}.
+      El CRM sabe qué ref le tocó a cada alta por su primera foto.
 
 CAMBIOS.json = {"altas": [ficha, …], "bajas": ["<id de Huspy o ref PT>", …], "comprobados": ["<id de Huspy>", …]}
 Cada ficha es lo que devuelve leer-ficha.js en la pestaña de Huspy (con «huspy_id», «pol», «st» y «tel_companero»).
@@ -108,15 +113,62 @@ def motivo_fuera(x, permisos, conocidos):
     return ''
 
 
+PRIVADO = {'huspy_id', 'tel_companero', 'companero', 'sku', 'desc', 'pol', 'st'}
+
+
+def publico(lista, cambios):
+    """Altas y bajas que manda el CRM (solo datos públicos). Devuelve el resumen; cambia «lista»."""
+    res = {'altas': [], 'bajas': [], 'fuera': []}
+    quitar = {str(r) for r in cambios.get('bajas', [])}
+    if quitar:
+        antes = {e['ref'] for e in lista}
+        lista[:] = [e for e in lista if e['ref'] not in quitar]
+        res['bajas'] = sorted(antes - {e['ref'] for e in lista})
+    usadas = cambios.get('usadas') or {}
+    usados = {e['slug'] for e in lista} | set(usadas.get('slugs') or [])
+    todas = [e['ref'] for e in lista] + [r for r in (usadas.get('refs') or []) if REF.match(str(r))]
+    fotos_web = {(e.get('fotos') or [''])[0] for e in lista}
+    for x in cambios.get('altas', [])[:MAX_ALTAS]:
+        x = {k: v for k, v in x.items() if k not in PRIVADO}
+        por = ''
+        if len(x.get('fotos') or []) < MIN_FOTOS: por = f'menos de {MIN_FOTOS} fotos'
+        elif not x.get('precio'): por = 'sin precio'
+        elif x['fotos'][0] in fotos_web: por = 'ya está en la web'
+        else:
+            for pat, motivo in FUERA:
+                if re.search(pat, (x.get('titulo') or '').lower()): por = motivo; break
+        if por:
+            res['fuera'].append({'foto': (x.get('fotos') or [''])[0], 'por': por}); continue
+        _, _, muni = red.lugar(x)
+        cod = codigo(muni)
+        n = max([int(r.split('-')[2]) for r in todas if r.split('-')[1] == cod] or [0]) + 1
+        ref = f'PT-{cod}-{n:02d}'
+        e, muni = entrada(x, ref, usados)
+        lista.insert(0, e); todas.append(ref); fotos_web.add(e['fotos'][0])
+        res['altas'].append({'ref': ref, 'slug': e['slug'], 'foto': e['fotos'][0]})
+    return res
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('cambios', nargs='?')
     ap.add_argument('--privado')
     ap.add_argument('--permisos')
     ap.add_argument('--comprobar', action='store_true')
+    ap.add_argument('--publico', action='store_true')
     a = ap.parse_args()
     doc = json.loads(red.DATOS.read_text(encoding='utf-8'))
     lista = doc['inmuebles']
+    if a.publico:
+        import os
+        res = publico(lista, json.loads(os.environ.get('CAMBIOS') or '{}'))
+        err = comprobar(lista)
+        if err:
+            print(json.dumps({'error': err}, ensure_ascii=False, indent=1)); sys.exit(1)
+        red.DATOS.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+        res['publicados'] = len(lista)
+        print(json.dumps(res, ensure_ascii=False, indent=1))
+        return
     if a.comprobar:
         err = comprobar(lista)
         print('\n'.join(err) or f'red.json bien: {len(lista)} inmuebles')

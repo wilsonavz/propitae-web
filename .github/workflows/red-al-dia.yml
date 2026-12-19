@@ -2,11 +2,19 @@
 # que SOLO cambia inmuebles/red.json (altas de compañeros con permiso y bajas de vendidos). Si pasa las
 # comprobaciones, esta acción lo lleva a main y lanza «Generar páginas» (fotos, fichas, dosieres, sitemap).
 # Cualquier otro cambio en la rama, o un red.json que no pase la revisión, se queda fuera y la acción sale en rojo.
+# Desde el 19/12/2026 la lanza el programa (Worker del CRM, src/red-al-dia.js) con «cambios»: altas y bajas ya
+# cribadas con los permisos y los datos privados, que se quedan en el CRM. Aquí solo llegan datos que salen en la web.
 name: Red al día
 on:
   push:
     branches: ['claude/**']
     paths: ['inmuebles/red.json']
+  workflow_dispatch:
+    inputs:
+      cambios:
+        description: 'JSON del CRM: {"altas": [...], "bajas": ["PT-XXX-NN"], "usadas": {...}}'
+        type: string
+        required: true
 permissions:
   contents: write
   actions: write
@@ -14,8 +22,38 @@ concurrency:
   group: red-al-dia
   cancel-in-progress: false
 jobs:
+  programa:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Altas y bajas del día
+        env:
+          CAMBIOS: ${{ inputs.cambios }}
+        run: |
+          ANTES=$(python3 -c "import json;print(len(json.load(open('inmuebles/red.json'))['inmuebles']))")
+          python3 tools/red_al_dia.py --publico | tee "$RUNNER_TEMP/res.json"
+          python3 tools/red_al_dia.py --comprobar
+          AHORA=$(python3 -c "import json;print(len(json.load(open('inmuebles/red.json'))['inmuebles']))")
+          if [ $((ANTES - AHORA)) -gt 15 ]; then echo "Quita $((ANTES - AHORA)) de golpe: demasiados para un día, se revisa a mano"; exit 1; fi
+          git config user.name "propitae-bot"
+          git config user.email "hola@propitae.es"
+          git add inmuebles/red.json
+          git diff --cached --quiet && exit 0
+          MSG=$(python3 -c "import json,sys,datetime;r=json.load(open(sys.argv[1]));print(f\"Red al día {datetime.date.today()}: +{len(r['altas'])} −{len(r['bajas'])}\")" "$RUNNER_TEMP/res.json")
+          git commit -m "$MSG"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep $((i * 10)); done
+      - name: Generar páginas
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run generar.yml --ref main
   publicar:
-    if: startsWith(github.event.head_commit.message, 'Red al día')
+    if: github.event_name == 'push' && startsWith(github.event.head_commit.message, 'Red al día')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
