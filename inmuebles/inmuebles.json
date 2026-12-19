@@ -110,7 +110,99 @@
           "05",
           "Entrada principal del Centro Comercial El Val"
         ]
-      ]
+      ],
+      "en": {
+        "tipo": "Retail space",
+        "titulo": "Retail space for sale in Alcalá de Henares",
+        "titulo_remate": "ready to open",
+        "titulo_seo": "Retail space for sale in Alcalá de Henares, El Val shopping centre",
+        "descripcion_seo": "39 m² retail space in El Val shopping centre, Alcalá de Henares: shop window onto the gallery, open-plan, own toilet, no tenants. €85,000.",
+        "zona": "El Val shopping centre",
+        "nombre_bloque": "The space",
+        "potencial_titulo": "To invest or to start a business",
+        "entrada": "A unit ready to open or to rent out, with a shop window onto a busy shopping gallery.",
+        "descripcion": [
+          "A rectangular open-plan space with wooden floors, white walls, perimeter lighting and air conditioning. The glass shop window faces the gallery: it is visible from outside and gets the light of the shopping centre.",
+          "It has its own toilet and no tenants, so you can open your business or rent it out from day one.",
+          "It is inside El Val, a well-established shopping gallery in Alcalá de Henares, with restaurants, shops and services around it."
+        ],
+        "rasgos": [
+          [
+            "Glass shop window",
+            "Direct visibility from the shopping gallery."
+          ],
+          [
+            "Open-plan",
+            "No columns in the way: suits almost any activity."
+          ],
+          [
+            "Own toilet",
+            "Convenient for you or your tenant."
+          ],
+          [
+            "No tenants",
+            "Use it yourself or rent it out whenever you like."
+          ],
+          [
+            "Established centre",
+            "El Val, a well-known shopping gallery in Alcalá."
+          ],
+          [
+            "Accessible price",
+            "€85,000: an investment within reach of many budgets."
+          ]
+        ],
+        "comodidades": [
+          "Shop window",
+          "Air conditioning",
+          "Toilet",
+          "LED lighting",
+          "Wooden floors"
+        ],
+        "potencial": [
+          [
+            "To invest",
+            "With an estimated rent of €700 a month, the indicative yield is around 9 %, after property tax and community fees. Occupancy and income are not guaranteed."
+          ],
+          [
+            "For your business",
+            "Boutique, specialist shop, beauty, professional services or creative studio."
+          ],
+          [
+            "To start small",
+            "A ready unit, no works needed, to open without a large upfront investment."
+          ],
+          [
+            "To diversify",
+            "A commercial asset that complements a residential portfolio."
+          ]
+        ],
+        "conservacion": "Renovated",
+        "disponibilidad": "No tenants",
+        "comunidad": "€180",
+        "fotos": [
+          [
+            "01",
+            "Glass shop window onto the gallery"
+          ],
+          [
+            "02",
+            "Open-plan interior, facing the gallery"
+          ],
+          [
+            "03",
+            "Clean, bright space, ready to use"
+          ],
+          [
+            "04",
+            "Inside El Val shopping centre"
+          ],
+          [
+            "05",
+            "Main entrance of El Val shopping centre"
+          ]
+        ]
+      }
     },
     {
       "slug": "chalet-en-venta-san-fernando-de-henares-parque-henares",
@@ -295,7 +387,174 @@
           "23",
           "Garaje con sitio para coche y moto"
         ]
-      ]
+      ],
+      "en": {
+        "tipo": "Townhouse",
+        "titulo": "House for sale in San Fernando de Henares",
+        "titulo_remate": "with pool and wine cellar",
+        "titulo_seo": "Townhouse for sale in San Fernando de Henares with pool and wine cellar",
+        "descripcion_seo": "323 m² townhouse in Parque Henares, San Fernando de Henares: 4 bedrooms, 3 bathrooms, private pool, cellar with bar, porch and south-facing terrace. €669,900.",
+        "zona": "Parque Henares",
+        "nombre_bloque": "The house",
+        "entrada": "Pool, wine cellar and terrace: four floors to live, gather and enjoy as a family.",
+        "descripcion": [
+          "Four floors where every space has its own character: garden and pool for the good weather, a large bright living room, a kitchen with breakfast area and four bedrooms.",
+          "The cellar is the place for celebrations: a bar counter, wine racks and a natural stone wall with a water feature. On the top floor, a games room with a pool table and a south-facing terrace.",
+          "It is next to the municipal sports centre, a few minutes from the town centre, with shops and services around. Metro, bus and commuter trains nearby, and central Madrid (Avenida de América) about 20 minutes away."
+        ],
+        "rasgos": [
+          [
+            "Private pool",
+            "Your own pool, right in the garden."
+          ],
+          [
+            "Cellar with bar",
+            "Bar counter, wine racks and a natural stone wall with a water feature."
+          ],
+          [
+            "Porch with seating",
+            "An extra living room by the garden, for evenings outdoors."
+          ],
+          [
+            "Games room",
+            "Pool table and leisure space on the top floor."
+          ],
+          [
+            "South-facing terrace",
+            "Sun and open views for breakfast or a workout."
+          ],
+          [
+            "Plenty of storage",
+            "Eight metres of wardrobes, two storage rooms and a fitted laundry room."
+          ]
+        ],
+        "comodidades": [
+          "Pool",
+          "Garden",
+          "Terrace",
+          "Parking space",
+          "Cellar with bar",
+          "Air conditioning",
+          "Built-in wardrobes",
+          "Storage rooms",
+          "Laundry room"
+        ],
+        "potencial": [
+          [
+            "For a family",
+            "Four bedrooms, three bathrooms and plenty of space over four floors."
+          ],
+          [
+            "For entertaining",
+            "Cellar with bar, porch and pool: the house everyone gathers at."
+          ],
+          [
+            "To work from home",
+            "Bright corners to set up your office."
+          ],
+          [
+            "Easy to get around",
+            "Metro, bus and commuter trains nearby; central Madrid about 20 minutes away."
+          ]
+        ],
+        "conservacion": "Good condition",
+        "orientacion": "South",
+        "comunidad": "None",
+        "fotos": [
+          [
+            "01",
+            "Garden with private pool"
+          ],
+          [
+            "02",
+            "Large living room with built-in furniture"
+          ],
+          [
+            "03",
+            "Cellar with bar and stone wall"
+          ],
+          [
+            "04",
+            "Garden with fountain and outdoor dining"
+          ],
+          [
+            "05",
+            "Porch with seating by the garden"
+          ],
+          [
+            "06",
+            "Porch with sofas and ceiling fan"
+          ],
+          [
+            "07",
+            "Bright living room"
+          ],
+          [
+            "08",
+            "Dining area in the living room"
+          ],
+          [
+            "09",
+            "Living room with TV area"
+          ],
+          [
+            "10",
+            "Living room opening onto the outside"
+          ],
+          [
+            "11",
+            "Kitchen with breakfast area"
+          ],
+          [
+            "12",
+            "Fitted kitchen"
+          ],
+          [
+            "13",
+            "Hall with stairs to the other floors"
+          ],
+          [
+            "14",
+            "Double bedroom"
+          ],
+          [
+            "15",
+            "Bedroom with furniture and wardrobe"
+          ],
+          [
+            "16",
+            "Bedroom with study area"
+          ],
+          [
+            "17",
+            "Bedroom with built-in wardrobe"
+          ],
+          [
+            "18",
+            "Large, bright bedroom"
+          ],
+          [
+            "19",
+            "Bathroom with bathtub"
+          ],
+          [
+            "20",
+            "Bathroom with shower"
+          ],
+          [
+            "21",
+            "Games room with pool table"
+          ],
+          [
+            "22",
+            "Sunny terrace with open views"
+          ],
+          [
+            "23",
+            "Garage with room for a car and a motorbike"
+          ]
+        ]
+      }
     },
     {
       "slug": "casa-en-venta-pioz-los-charquillos",
@@ -465,7 +724,159 @@
           "19",
           "Garaje con puerta automática y almacenaje"
         ]
-      ]
+      ],
+      "en": {
+        "tipo": "Detached house",
+        "titulo": "House for sale in Pioz",
+        "titulo_remate": "with indoor pool",
+        "titulo_seo": "House for sale in Pioz with indoor pool and 3,000 m² plot",
+        "descripcion_seo": "647 m² house on a 3,000 m² plot, 8 bedrooms, 7 bathrooms, indoor pool and self-contained apartment in Los Charquillos, Pioz (Guadalajara). €688,000.",
+        "zona": "Los Charquillos",
+        "nombre_bloque": "The house",
+        "entrada": "Space, privacy and nature for the whole family, on a 3,000 m² plot surrounded by trees.",
+        "descripcion": [
+          "The main house has six bedrooms and five full bathrooms: plenty of room for family, friends and guests.",
+          "It also has a self-contained apartment that opens up many options: guests with their own privacy, live-in staff, an office or a practice.",
+          "Outside, the indoor pool can be used all year, the porch invites long lunches, and the plot adds a garden, play area, orchard with fruit trees and solar panels."
+        ],
+        "rasgos": [
+          [
+            "Indoor pool",
+            "Swim in every season, not just in summer."
+          ],
+          [
+            "Self-contained apartment",
+            "For guests, staff or your own office."
+          ],
+          [
+            "Solar panels",
+            "More energy efficiency and self-sufficiency."
+          ],
+          [
+            "Three terraces",
+            "Different orientations for sun or shade."
+          ],
+          [
+            "Garden and play area",
+            "Room for the kids to play and for you to unwind."
+          ],
+          [
+            "Orchard with fruit trees",
+            "Fruit from your own trees."
+          ]
+        ],
+        "comodidades": [
+          "Pool",
+          "Garden",
+          "Terrace",
+          "Parking space",
+          "Fitted kitchen",
+          "Built-in wardrobes",
+          "Air conditioning",
+          "Heat pump",
+          "Billiards room"
+        ],
+        "potencial": [
+          [
+            "For a large family",
+            "Six bedrooms in the main house and room to grow."
+          ],
+          [
+            "To work from home",
+            "The self-contained apartment can be your office or practice."
+          ],
+          [
+            "For entertaining",
+            "Guests with their own space, lunches on the porch and afternoons by the pool."
+          ],
+          [
+            "To unwind",
+            "3,000 m² of garden, orchard and fruit trees surrounded by woodland."
+          ]
+        ],
+        "conservacion": "Good condition",
+        "orientacion": "North, south, east and west",
+        "disponibilidad": "Available",
+        "comunidad": "€50",
+        "fotos": [
+          [
+            "01",
+            "Aerial view of the house, pool and garden"
+          ],
+          [
+            "02",
+            "Indoor pool for use all year"
+          ],
+          [
+            "03",
+            "Large living room with dining area"
+          ],
+          [
+            "04",
+            "Garden with trees"
+          ],
+          [
+            "05",
+            "The plot, surrounded by greenery"
+          ],
+          [
+            "06",
+            "Solar panels on the plot"
+          ],
+          [
+            "07",
+            "Terrace with open views"
+          ],
+          [
+            "08",
+            "Porch by the pool"
+          ],
+          [
+            "09",
+            "Sitting room with work corner"
+          ],
+          [
+            "10",
+            "Sitting room with sofas"
+          ],
+          [
+            "11",
+            "Fitted kitchen with breakfast area"
+          ],
+          [
+            "12",
+            "Hall with stairs to the upper floor"
+          ],
+          [
+            "13",
+            "En-suite bedroom with built-in wardrobes"
+          ],
+          [
+            "14",
+            "Full bathroom with shower"
+          ],
+          [
+            "15",
+            "Double bedroom"
+          ],
+          [
+            "16",
+            "Bedroom with built-in wardrobe"
+          ],
+          [
+            "17",
+            "Bedroom with built-in wardrobe"
+          ],
+          [
+            "18",
+            "Billiards room opening onto the outside"
+          ],
+          [
+            "19",
+            "Garage with automatic door and storage"
+          ]
+        ]
+      }
     }
   ]
 }

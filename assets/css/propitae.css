@@ -312,6 +312,10 @@ button[disabled]{opacity:.6;cursor:wait !important;}
 .site-nav a.cta{display:inline-flex;align-items:center;min-height:28px;padding:4px 11px;border-radius:var(--radio-pildora);background:var(--azul);color:var(--blanco);font-size:12px;line-height:16px;text-decoration:none}
 .site-nav a.cta:hover{background:var(--azul-hover)}
 @media (max-width:900px){.site-nav .b-barra__menu{display:none}}
+.site-nav a.b-idioma{display:inline-flex;align-items:center;gap:6px;min-height:28px;padding:4px 10px;border:1px solid var(--linea);border-radius:var(--radio-pildora);color:var(--tinta);font-size:12px;line-height:16px;font-weight:500;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
+.site-nav a.b-idioma:hover{background:var(--fondo-2)}
+.site-nav a.b-idioma img{width:18px;height:12px;border-radius:2px;outline:.5px solid var(--linea);display:block}
+@media (max-width:900px){.site-nav{gap:10px}}
 .site-footer.b-pie{font-family:var(--font-sans)}
 .site-footer .b-pie__dentro{max-width:var(--p-ancho);padding:24px var(--p-margen) 96px}
 :root{

@@ -1,13 +1,26 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  // Web pública propitae.es: solo archivos estáticos, servidos por Cloudflare (plan gratis).
+  // Web pública propitae.es: archivos estáticos servidos por Cloudflare (plan gratis).
   // Cloudflare (Workers Builds) publica `main` solo en cada push, como el CRM.
   "name": "propitae-web",
   "compatibility_date": "2026-11-01",
+  // Un Worker mínimo (src/idioma.js) elige idioma: solo corre en las páginas en español con pareja en inglés
+  // (las de run_worker_first); fotos, estilos y el resto se sirven directos, sin gastar invocaciones.
+  "main": "src/idioma.js",
   "assets": {
     "directory": ".",
+    "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
+    "not_found_handling": "404-page",
+    "run_worker_first": [
+      "/",
+      "/personal-shopper/",
+      "/financiacion/",
+      "/cita/",
+      "/inmuebles/",
+      "/inmuebles/*/",
+      "!/inmuebles/*.*"
+    ]
   },
   // Dirección de pruebas (propitae-web.<cuenta>.workers.dev). El dominio propitae.es se conecta en el panel.
   "workers_dev": true,

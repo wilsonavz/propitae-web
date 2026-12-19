@@ -1,0 +1,13 @@
+{
+  "pares": {
+    "/": "/en/",
+    "/inmuebles/": "/en/properties/",
+    "/personal-shopper/": "/en/buy/",
+    "/financiacion/": "/en/mortgage/",
+    "/cita/": "/en/contact/"
+  },
+  "fichas": [
+    "/inmuebles/",
+    "/en/properties/"
+  ]
+}
