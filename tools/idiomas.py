@@ -4,8 +4,9 @@
 Una sola fuente para saber qué página en español tiene su pareja en inglés:
   - el selector de idioma (bandera ES/EN) de la cabecera, que lo pone tools/marco.py
   - las etiquetas hreflang de cada página (para Google)
-  - el Worker src/idioma.js, que manda a la versión en inglés a quien entra desde fuera
-    de un país de habla hispana (lee src/pares.json, que se escribe desde aquí)
+  - el paso automático al inglés de quien entra desde fuera de un país de habla hispana:
+    hoy lo hace assets/js/site.js en el navegador (la web la sirve GitHub Pages); el Worker
+    src/idioma.js hace lo mismo en el servidor si la web pasa a Cloudflare (lee src/pares.json)
 
 Las páginas en inglés viven en /en/. Las fijas (portada, comprar, hipoteca, contacto) se
 editan a mano; el catálogo y las fichas de /en/properties/ las hace tools/ingles.py.
@@ -56,11 +57,13 @@ def pareja(url):
 
 def selector(url):
     """Botón de la cabecera: lleva a la otra versión (o a la portada del otro idioma)."""
+    otra = pareja(url)
     if es_ingles(url):
-        destino, lang, texto, nombre = pareja(url) or '/', 'es', 'ES', 'Ver en español'
+        destino, lang, texto, nombre = otra or '/', 'es', 'ES', 'Ver en español'
     else:
-        destino, lang, texto, nombre = pareja(url) or '/en/', 'en', 'EN', 'View in English'
-    return (f'<a class="b-idioma" href="{destino}" hreflang="{lang}" lang="{lang}" data-idioma="{lang}" aria-label="{nombre}">'
+        destino, lang, texto, nombre = otra or '/en/', 'en', 'EN', 'View in English'
+    marca = ' data-pareja' if otra else ''  # la página tiene su gemela: assets/js/site.js puede llevar al inglés solo
+    return (f'<a class="b-idioma" href="{destino}" hreflang="{lang}" lang="{lang}" data-idioma="{lang}"{marca} aria-label="{nombre}">'
             f'<img src="{BANDERA[lang]}" alt="" width="18" height="12">{texto}</a>')
 
 
