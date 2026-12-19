@@ -9,3 +9,5 @@ README.md
 wrangler.jsonc
 tools
 node_modules
+src
+test

@@ -1,0 +1,21 @@
+# Pruebas del Worker que elige idioma (src/idioma.js) y de que las páginas en inglés se generan sin errores.
+name: Pruebas
+on:
+  push:
+    branches: ['**']
+  pull_request:
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test test/*.test.mjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install markdown Pillow
+      - name: El generador funciona (español e inglés)
+        run: python3 tools/generar.py && test -f en/properties/index.html

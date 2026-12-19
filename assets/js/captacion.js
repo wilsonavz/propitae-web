@@ -5,11 +5,14 @@
 //   POST /l/reservar   → { t, inicio } reserva la llamada en la agenda del CRM
 // Si la puerta no responde, el formulario se manda por email (FormSubmit, el mismo de la portada) para no perder a nadie.
 // Las consultas que no son de propietarios (comprar, financiar…) van solo por email: el CRM no tiene todavía puerta para ellas.
+// En inglés (/en/, <html lang="en">) todo va por email, con el teléfono tal cual (puede ser de fuera de España).
 (function () {
   'use strict';
   var ALTA = document.body.getAttribute('data-alta') || 'https://alta.propitae.es';
   var EMAIL = 'https://formsubmit.co/ajax/hola@propitae.es';
-  var WA = 'https://wa.me/34665288919?text=' + encodeURIComponent('Hola, os escribo desde la web propitae.es y me gustaría recibir información.');
+  var EN = document.documentElement.lang === 'en';
+  function T(es, en) { return EN ? en : es; }
+  var WA = 'https://wa.me/34665288919?text=' + encodeURIComponent(T('Hola, os escribo desde la web propitae.es y me gustaría recibir información.', 'Hello, I am writing from propitae.es and would like more information.'));
   var inicio = Date.now();
 
   // ---------- utilidades ----------
@@ -21,7 +24,10 @@
     if (d.length === 11 && d.indexOf('34') === 0) d = d.slice(2);
     return d;
   }
-  function telValido(t) { return /^[6789]\d{8}$/.test(normTel(t)); }
+  function telValido(t) {
+    if (EN) { var d = String(t || '').replace(/\D/g, ''); return d.length >= 8 && d.length <= 15; }  // cualquier país
+    return /^[6789]\d{8}$/.test(normTel(t));
+  }
   function valor(form, nombre) {
     var el = form.elements[nombre];
     if (!el) return '';
@@ -45,7 +51,7 @@
     if (telValido(valor(form, 'tel'))) return true;
     telefono.setAttribute('aria-invalid', 'true');
     telefono.setAttribute('aria-describedby', estado.id);
-    aviso(estado, 'Revisa el teléfono: tiene que ser un número español de 9 cifras.');
+    aviso(estado, T('Revisa el teléfono: tiene que ser un número español de 9 cifras.', 'Please check the phone number, including the country code.'));
     telefono.focus();
     return false;
   }
@@ -172,8 +178,8 @@
     var n = nombre.split(/\s+/)[0];
     form.hidden = true; hecho.hidden = false;
     if (r.respaldo) {
-      titulo.innerHTML = 'Gracias, <span class="serif"></span>'; $('.serif', titulo).textContent = n + '.';
-      texto.textContent = 'Hemos recibido tus datos. Te llamamos en menos de 24 horas.';
+      titulo.innerHTML = T('Gracias, ', 'Thank you, ') + '<span class="serif"></span>'; $('.serif', titulo).textContent = n + '.';
+      texto.textContent = T('Hemos recibido tus datos. Te llamamos en menos de 24 horas.', 'We have your details. We will get back to you within 24 hours.');
     } else if (r.nivel === 'referido') {
       titulo.innerHTML = 'Gracias, <span class="serif"></span>'; $('.serif', titulo).textContent = n + '.';
       texto.textContent = 'Tu vivienda está fuera de la zona que trabajamos a diario. Te pondremos en contacto con un compañero de la red Huspy que la conozca bien.';
@@ -256,19 +262,21 @@
       var tel = valor(fc, 'tel');
       var nombre = valor(fc, 'nombre'), m = motivo();
       var textos = { vender: 'Vender mi casa', comprar: 'Comprar', shopper: 'Personal Shopper', financiar: 'Financiar', otro: 'Otra consulta' };
-      function reponer() { bc.disabled = false; bc.textContent = 'Pedir la llamada'; }
+      function reponer() { bc.disabled = false; bc.textContent = T('Pedir la llamada', 'Request a call'); }
       function email() {
-        return porEmail('Petición de llamada desde propitae.es/cita', {
-          nombre: nombre, telefono: normTel(tel), motivo: textos[m] || m, 'código postal': m === 'vender' ? valor(fc, 'cp') : '',
-          'mejor momento': valor(fc, 'momento'), mensaje: valor(fc, 'mensaje'), whatsapp: valor(fc, 'whatsapp') ? 'Acepta' : 'No', origen: marcas().utm_source || 'web'
+        return porEmail(T('Petición de llamada desde propitae.es/cita', 'EN · Petición de llamada en inglés desde propitae.es' + location.pathname), {
+          nombre: nombre, telefono: EN ? tel : normTel(tel), email: valor(fc, 'email'), idioma: EN ? 'Inglés: responder en inglés' : '',
+          motivo: textos[m] || m, 'código postal': m === 'vender' ? valor(fc, 'cp') : '',
+          'mejor momento': valor(fc, 'momento'), mensaje: valor(fc, 'mensaje'), whatsapp: valor(fc, 'whatsapp') ? 'Acepta' : 'No', origen: marcas().utm_source || 'web',
+          aviso: EN && m === 'vender' ? 'Propietario desde la web en inglés: dar de alta a mano en el CRM.' : ''
         }).then(function (ok) {
           if (ok) return respuesta(fc, nombre, { respaldo: true });
-          aviso(ec, 'No se ha podido enviar. Llámanos al 665 288 919 o escríbenos por WhatsApp.'); reponer();
+          aviso(ec, T('No se ha podido enviar. Llámanos al 665 288 919 o escríbenos por WhatsApp.', 'It could not be sent. Call us on +34 665 288 919 or message us on WhatsApp.')); reponer();
         });
       }
       if (valor(fc, 'web')) { return respuesta(fc, nombre, { respaldo: true }); }   // campo trampa: al robot se le dice que sí
-      bc.disabled = true; bc.textContent = 'Enviando…';
-      if (m !== 'vender') return email();
+      bc.disabled = true; bc.textContent = T('Enviando…', 'Sending…');
+      if (m !== 'vender' || EN) return email();
       postJSON(ALTA + '/l/lead', {
         nombre: nombre, tel: normTel(tel), cp: valor(fc, 'cp'), quiere: 'vender', propietario: 'si', mensaje: valor(fc, 'mensaje'), momento: valor(fc, 'momento'),
         consent: { privacidad: !!valor(fc, 'privacidad'), whatsapp: !!valor(fc, 'whatsapp'), comercial: false, medicion: false },
@@ -276,7 +284,7 @@
         segundos: Math.round((Date.now() - inicio) / 1000), event_id: idEvento(), web: ''
       }).then(function (res) {
         if (res.j.ok) return respuesta(fc, nombre, res.j);
-        if (res.status >= 400 && res.status < 500) { aviso(ec, res.j.error || 'Revisa los datos, por favor.'); reponer(); return; }
+        if (res.status >= 400 && res.status < 500) { aviso(ec, res.j.error || T('Revisa los datos, por favor.', 'Please check your details.')); reponer(); return; }
         return email();
       }).catch(email);
     });

@@ -1,6 +1,6 @@
 # propitae.es
 
-Web estática de Propitae. Desde el 13/12/2026 la publica Cloudflare (Worker `propitae-web`, solo archivos estáticos, plan gratis): cada push a `main` sale solo (Workers Builds). No necesita instalar nada ni compilar. El repositorio es privado.
+Web estática de Propitae. Desde el 13/12/2026 la publica Cloudflare (Worker `propitae-web`, archivos estáticos y un Worker mínimo de idioma, plan gratis): cada push a `main` sale solo (Workers Builds). No necesita instalar nada ni compilar. El repositorio es privado.
 
 - `wrangler.jsonc`: configuración de Cloudflare (404 propio y barras finales como antes).
 - `.assetsignore`: lo que no se publica (`tools/`, `.github/`, este README…).
@@ -36,6 +36,13 @@ Web estática de Propitae. Desde el 13/12/2026 la publica Cloudflare (Worker `pr
 
 Cada página vive en su carpeta como `index.html`, así las direcciones quedan limpias:
 `propitae.es/equipo/wilson-vasquez/`.
+
+## Inglés (desde el 19/12/2026)
+
+- **Versión en inglés en `/en/`**: portada (`en/index.html`), comprar (`en/buy/`), hipoteca (`en/mortgage/`) y contacto (`en/contact/`) se editan a mano; el catálogo y las fichas (`en/properties/`) los hace `tools/ingles.py` desde los mismos datos (red.json se traduce solo; los inmuebles propios llevan su bloque `"en"` en `inmuebles.json`). Las fotos son las de `/inmuebles/`.
+- **Bandera ES/EN** en la cabecera de todas las páginas: lleva a la misma página en el otro idioma si existe (`tools/idiomas.py`, que también pone las etiquetas `hreflang`). Al pulsarla se guarda la cookie técnica `idioma` (1 año).
+- **Por país**: el Worker `src/idioma.js` corre solo en las páginas en español con pareja. Quien entra desde un país que no habla español (y con el navegador en otro idioma) va a la versión en inglés; la bandera siempre manda. Buscadores y vistas previas de WhatsApp no se tocan. Pruebas: `node --test test/*.test.mjs`.
+- Para añadir una página en inglés: créala en `/en/…`, añade la pareja en `PARES` de `tools/idiomas.py` y su ruta en `run_worker_first` de `wrangler.jsonc`.
 
 ## Publicar un artículo
 

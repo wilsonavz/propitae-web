@@ -16,3 +16,13 @@ if (/Android/i.test(navigator.userAgent)) document.documentElement.classList.add
     try { localStorage.setItem('avisoCookies', '1'); } catch (e) {}
   });
 })();
+
+// Idioma: la bandera de la cabecera guarda la elección (cookie técnica «idioma», 1 año).
+// Así el servidor ya no cambia de idioma solo por el país desde el que se entra (src/idioma.js).
+(function () {
+  var enlace = document.querySelector('.b-idioma[data-idioma]');
+  if (!enlace) return;
+  enlace.addEventListener('click', function () {
+    document.cookie = 'idioma=' + enlace.getAttribute('data-idioma') + '; Max-Age=31536000; Path=/; SameSite=Lax; Secure';
+  });
+})();

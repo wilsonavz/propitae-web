@@ -310,6 +310,8 @@ def catalogo():
     visibles = [i for i in datos if i['estado'] != 'Vendido'] + [i for i in datos if i['estado'] == 'Vendido']
     for i in datos:
         ficha_inmueble(i, datos)
+    import ingles  # el mismo catálogo en inglés, en /en/properties/
+    ingles.catalogo(datos)
     indexar = any(i.get('indexar') for i in datos)
     d = 1
     mig = [('Inicio', '/'), ('Inmuebles', None)]
@@ -554,7 +556,7 @@ def blog():
 
 
 # ---------------------------------------------------------------- mapas para buscadores e IA
-ESTATICAS = [('/', None), ('/inmuebles/', 'cat'), ('/blog/', None), ('/equipo/', None), ('/equipo/wilson-vasquez/', None), ('/equipo/alexandra-pilapanta/', None), ('/vender/', None), ('/personal-shopper/', None), ('/financiacion/', None), ('/gestiones/', None),
+ESTATICAS = [('/en/', None), ('/en/buy/', None), ('/en/mortgage/', None), ('/en/properties/', 'cat'), ('/', None), ('/inmuebles/', 'cat'), ('/blog/', None), ('/equipo/', None), ('/equipo/wilson-vasquez/', None), ('/equipo/alexandra-pilapanta/', None), ('/vender/', None), ('/personal-shopper/', None), ('/financiacion/', None), ('/gestiones/', None),
              ('/aviso-legal/', None), ('/privacidad/', None), ('/cookies/', None)]
 
 
@@ -563,6 +565,7 @@ def mapas(inms, arts):
     urls = [(u, HOY) for u, k in ESTATICAS if not (k == 'cat' and not hay_cat)]
     urls += [(f"/blog/{a['slug']}/", a['modificado']) for a in arts]
     urls += [(f"/inmuebles/{i['slug']}/", HOY) for i in inms if i.get('indexar')]
+    urls += [(f"/en/properties/{i['slug']}/", HOY) for i in inms if i.get('indexar')]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<!-- Generado por tools/generar.py: no editar a mano. -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     sm += ''.join(f'  <url><loc>{WEB}{u}</loc><lastmod>{l}</lastmod></url>\n' for u, l in urls) + '</urlset>\n'
     escribir('sitemap.xml', sm)
@@ -583,6 +586,8 @@ def mapas(inms, arts):
 
 
 if __name__ == '__main__':
+    import idiomas
+    idiomas.escribir_pares()  # src/pares.json, para el Worker que elige idioma
     inms = catalogo()
     arts = blog()
     mapas(inms, arts)
