@@ -213,7 +213,8 @@ h1 em,h2 em,h3 em,.pp em,.serif{font-family:var(--font-sans)!important;font-styl
 
 /* Accesibilidad */
 .p-solo-lector{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+/* Una sola vez: a .01 ms y sin fin, los gráficos tiemblan. La planta con el movimiento encendido (.nv-mov) va a su velocidad */
+@media (prefers-reduced-motion:reduce){:where(body:not(.nv-mov)) *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
 /* Reglas de la Biblioteca que mandan sobre los componentes antiguos */
 body{font-family:var(--font-sans);font-optical-sizing:auto;letter-spacing:-.01em;color:var(--tinta);background:var(--fondo)}
