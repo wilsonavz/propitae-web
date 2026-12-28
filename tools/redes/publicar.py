@@ -315,13 +315,20 @@ def datos():
         v = prueba(f'/{m["id"]}/insights?metric=views', token)
         n = v['data'][0]['values'][0]['value'] if v.get('data') else v.get('error', '')[:160]
         print('IGM', m['timestamp'][:16], m['media_type'], n, m.get('like_count'), m.get('comments_count'), repr((m.get('caption') or '')[:45]), sep='|')
-    r = prueba(f'/{pag["id"]}/video_reels?fields=id,created_time,views,description,likes.summary(true).limit(0),comments.summary(true).limit(0)&limit=8', tok)
-    if 'error' in r: print('FB lista', r['error'])
-    reels = r.get('data', [])
-    while (r.get('paging') or {}).get('next') and len(reels) < 60:
-        r = prueba(r['paging']['next'].split('&access_token')[0].replace('access_token=' + tok, ''), tok); reels += r.get('data', [])
+    lista = f'/{pag["id"]}/video_reels?fields=id,created_time,views,description,likes.summary(true).limit(0),comments.summary(true).limit(0)&limit=8'
+    reels, despues = [], ''
+    while len(reels) < 48:
+        r = prueba(lista + (f'&after={despues}' if despues else ''), tok)
+        if 'error' in r: print('FB lista', r['error']); break
+        reels += r['data']
+        despues = ((r.get('paging') or {}).get('cursors') or {}).get('after')
+        if not despues or not r['data'] or not r['paging'].get('next'): break
     for m in reels:
         print('FBM', m['created_time'][:16], 'REEL', m.get('views'), *(m.get(k, {}).get('summary', {}).get('total_count') for k in ('likes', 'comments')), repr((m.get('description') or '')[:45]), sep='|')
+    r = prueba(f'/{pag["id"]}/published_posts?fields=created_time,privacy,is_published,application,shares,message&limit=12', tok)
+    for m in r.get('data', [r]):
+        print('FBP', json.dumps(m, ensure_ascii=False)[:330])
+    print('APP', json.dumps(prueba('/app?fields=id,name,link,privacy_policy_url', token)))
     return 0
 
 
