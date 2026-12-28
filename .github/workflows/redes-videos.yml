@@ -17,6 +17,10 @@ on:
         description: 'Solo para TikTok: rodar este vídeo de hoy y guardarlo, sin publicarlo en Meta (recorrido, cual o adivinanza)'
         type: string
         default: ''
+      datos:
+        description: 'Solo leer seguidores, visualizaciones, me gusta y comentarios (no publica nada)'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -29,10 +33,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ inputs.datos && github.ref || 'main' }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
+      - name: Datos de las redes
+        if: inputs.datos
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: python3 tools/redes/publicar.py datos
       - name: Portadas de los destacados
         if: inputs.portadas
         env:
@@ -40,7 +49,7 @@ jobs:
         run: python3 tools/redes/publicar.py historias
       - name: ¿Toca alguno?
         id: toca
-        if: ${{ !inputs.portadas }}
+        if: ${{ !inputs.portadas && !inputs.datos }}
         env:
           SOLO_TIKTOK: ${{ inputs.tiktok }}
         run: |

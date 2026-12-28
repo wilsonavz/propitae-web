@@ -292,8 +292,40 @@ def publicar(solo_comprobar=False):
     return 0
 
 
+# ---------- datos ----------
+
+def datos():
+    """Lo que ya se ve en público de cada publicación (visualizaciones, me gusta, comentarios) y los seguidores.
+    Solo lee. El repositorio es público: aquí no se imprime alcance, guardados ni nada interno."""
+    token = os.environ.get('META_TOKEN', '').strip()
+    pag, ig = cuentas(token)
+    tok = pag['access_token']
+
+    def prueba(ruta, t):
+        try:
+            return llamar(ruta, token=t)
+        except Exception as e:
+            return {'error': str(e)[:260]}
+
+    print('IG', json.dumps(prueba(f'/{ig}?fields=followers_count,follows_count,media_count', token)))
+    print('FB', json.dumps(prueba(f'/{pag["id"]}?fields=followers_count,fan_count', tok)))
+    r = prueba(f'/{ig}/media?fields=id,timestamp,media_type,media_product_type,like_count,comments_count,caption&limit=100', token)
+    if 'error' in r: print('IG lista', r['error'])
+    for m in r.get('data', []):
+        v = prueba(f'/{m["id"]}/insights?metric=views', token)
+        n = v['data'][0]['values'][0]['value'] if v.get('data') else v.get('error', '')[:160]
+        print('IGM', m['timestamp'][:16], m['media_type'], n, m.get('like_count'), m.get('comments_count'), repr((m.get('caption') or '')[:45]), sep='|')
+    r = prueba(f'/{pag["id"]}/video_reels?fields=id,created_time,views,description,likes.summary(true).limit(0),comments.summary(true).limit(0)&limit=60', tok)
+    if 'error' in r: print('FB lista', r['error'])
+    for m in r.get('data', []):
+        print('FBM', m['created_time'][:16], 'REEL', m.get('views'), *(m.get(k, {}).get('summary', {}).get('total_count') for k in ('likes', 'comments')), repr((m.get('description') or '')[:45]), sep='|')
+    return 0
+
+
 if __name__ == '__main__':
     a = sys.argv[1:]
+    if a and a[0] == 'datos':
+        sys.exit(datos())
     if a and a[0] == 'calendario':
         calendario(a[1], a[2])
     elif a and a[0] == 'video-toca':
