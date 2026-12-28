@@ -17,5 +17,7 @@ jobs:
         with:
           python-version: '3.13'
       - run: pip install markdown Pillow
+      - name: Las redes no se repiten
+        run: python3 test/redes_test.py
       - name: El generador funciona (español e inglés)
         run: python3 tools/generar.py && test -f en/properties/index.html

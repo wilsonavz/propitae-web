@@ -13,10 +13,12 @@ llegado y que aún no está publicado. Así nunca salen varios de golpe.
         añade un lote al calendario a partir de ese día (5 al día) y copia
         las fotos del carrusel a assets/redes/ para que Meta pueda leerlas.
 
-Los vídeos (acción «Vídeos del día»): tres al día, cada uno una hora antes de una punta
-de uso de las redes en España. Horas e interruptor en tools/redes/videos.json.
-  python3 tools/redes/publicar.py video-toca       dice qué vídeo toca ahora (o nada); no necesita llave
-  python3 tools/redes/publicar.py video CARPETA    sube el vídeo rodado en CARPETA (video.json de redes.py)
+Las piezas del día (acción «Vídeos del día»): una foto, un carrusel y un vídeo, cada uno antes de una punta
+de uso de las redes en España. Horas, qué toca cada día de la semana e interruptor en tools/redes/videos.json.
+  python3 tools/redes/publicar.py video-toca       dice qué pieza toca ahora (o nada); no necesita llave
+  python3 tools/redes/publicar.py video CARPETA    sube la pieza hecha en CARPETA (video.json de redes.py)
+  python3 tools/redes/publicar.py ensayo CARPETA   comprueba que Meta acepta las fotos, sin publicar
+  python3 tools/redes/publicar.py datos            seguidores, visualizaciones, me gusta y comentarios (solo lee)
 
 La llave va en el secreto META_TOKEN de GitHub (token de usuario del sistema
 de la cartera de Propitae). Nunca en el repositorio.
@@ -168,15 +170,20 @@ VIDEOS = RAIZ / 'tools/redes/videos.json'
 MARGEN_H = 3   # si la acción llega más de 3 h tarde, ese vídeo se salta: nunca dos seguidos para recuperar
 
 
+def horas_de(conf, fecha):
+    """{tipo: hora} de ese día. Cada día una foto, un carrusel y un vídeo; lo que toca cada día de la semana, en videos.json."""
+    return dict(zip(conf['semana'][datetime.strptime(fecha, '%Y-%m-%d').weekday()], conf['horas']))
+
+
 def video_toca(ahora=None, hecho=None):
-    """(tipo, fecha) del vídeo que toca ahora, o None. Uno por vuelta."""
+    """(tipo, fecha) de la pieza que toca ahora, o None. Uno por vuelta."""
     conf = leer(VIDEOS, {})
     if not conf.get('encendido'):
         return None
     ahora = ahora or datetime.now(MADRID)
     fecha = ahora.strftime('%Y-%m-%d')
     dia = (leer(HECHO, {}) if hecho is None else hecho).get('_videos', {}).get(fecha, {})
-    for tipo, hora in sorted(conf['horas'].items(), key=lambda x: x[1]):
+    for tipo, hora in sorted(horas_de(conf, fecha).items(), key=lambda x: x[1]):
         h, m = map(int, hora.split(':'))
         tarde = (ahora - ahora.replace(hour=h, minute=m, second=0, microsecond=0)).total_seconds()
         if 0 <= tarde < MARGEN_H * 3600 and not {'instagram', 'facebook'} <= set(dia.get(tipo, {})):
@@ -228,25 +235,98 @@ def historia_facebook(v, pag):
     return r.get('post_id') or c['video_id']
 
 
+def foto_instagram(v, ig, token, ensayo=False):
+    """Una foto o un carrusel. Con ensayo, Instagram prepara todo pero no se publica."""
+    urls = [v['base'] + Path(f).relative_to(v['carpeta']).as_posix() for f in v['fotos']]
+    if len(urls) == 1:
+        c = llamar(f'/{ig}/media', {'image_url': urls[0], 'caption': v['instagram']}, token)['id']
+    else:
+        hijos = [llamar(f'/{ig}/media', {'image_url': u, 'is_carousel_item': 'true'}, token)['id'] for u in urls]
+        for h in hijos:
+            esperar(h, token)
+        c = llamar(f'/{ig}/media', {'media_type': 'CAROUSEL', 'children': ','.join(hijos), 'caption': v['instagram']}, token)['id']
+    esperar(c, token)
+    return c if ensayo else llamar(f'/{ig}/media_publish', {'creation_id': c}, token)['id']
+
+
+def foto_facebook(v, pag, ensayo=False):
+    tok = pag['access_token']
+    ids = [llamar(f'/{pag["id"]}/photos', {'url': v['base'] + Path(f).relative_to(v['carpeta']).as_posix(), 'published': 'false'}, tok)['id']
+           for f in v['fotos']]
+    if ensayo:
+        return ids[0]
+    return llamar(f'/{pag["id"]}/feed', {'message': v['facebook'],
+                  **{f'attached_media[{n}]': json.dumps({'media_fbid': i}) for n, i in enumerate(ids)}}, tok)['id']
+
+
+def foto_historia_instagram(v, ig, token):
+    c = llamar(f'/{ig}/media', {'media_type': 'STORIES', 'image_url': v['base'] + Path(v['historia']).relative_to(v['carpeta']).as_posix()}, token)['id']
+    esperar(c, token)
+    return llamar(f'/{ig}/media_publish', {'creation_id': c}, token)['id']
+
+
+def foto_historia_facebook(v, pag):
+    tok = pag['access_token']
+    f = llamar(f'/{pag["id"]}/photos', {'url': v['base'] + Path(v['historia']).relative_to(v['carpeta']).as_posix(), 'published': 'false'}, tok)['id']
+    r = llamar(f'/{pag["id"]}/photo_stories', {'photo_id': f}, tok)
+    return r.get('post_id') or f
+
+
+def leer_pieza(carpeta):
+    v = json.loads((Path(carpeta) / 'video.json').read_text())
+    v['carpeta'], v['base'] = str(carpeta), os.environ.get('BASE_FOTOS', '').rstrip('/') + '/'
+    if v.get('fotos') and not v['base'].startswith('https://'):
+        raise RuntimeError('Falta BASE_FOTOS: Instagram solo coge las fotos de una dirección pública.')
+    return v
+
+
+def ensayo(carpeta):
+    """Comprueba que Instagram y Facebook aceptan las fotos, sin publicar nada."""
+    token = os.environ['META_TOKEN'].strip()
+    v = leer_pieza(carpeta)
+    pag, ig = cuentas(token)
+    print('Instagram la acepta:', foto_instagram(v, ig, token, ensayo=True))
+    print('Facebook la acepta:', foto_facebook(v, pag, ensayo=True))
+    return 0
+
+
+def apuntar_seguidores(hecho, pag, ig, token):
+    """Una vez al día, los seguidores de las dos cuentas: así se ve si crecen."""
+    dia = datetime.now(MADRID).strftime('%Y-%m-%d')
+    s = hecho.setdefault('_seguidores', {})
+    if dia in s:
+        return
+    try:
+        s[dia] = {'instagram': llamar(f'/{ig}?fields=followers_count', token=token)['followers_count'],
+                  'facebook': llamar(f'/{pag["id"]}?fields=followers_count', token=pag['access_token'])['followers_count']}
+    except Exception as e:
+        print('Seguidores:', e)
+
+
 def video(carpeta):
     token = os.environ.get('META_TOKEN', '').strip()
     if not token:
         print('Falta el secreto META_TOKEN: no se publica nada.')
         return 1
-    v = json.loads((Path(carpeta) / 'video.json').read_text())
+    v = leer_pieza(carpeta)
     pag, ig = cuentas(token)
     hecho = leer(HECHO, {})
-    h = hecho.setdefault('_videos', {}).setdefault(v['fecha'], {}).setdefault(v['tipo'], {'ref': v['ref']})
+    apuntar_seguidores(hecho, pag, ig, token)
+    h = hecho.setdefault('_videos', {}).setdefault(v['fecha'], {}).setdefault(v['tipo'], {'ref': v['ref'], **({'refs': v['refs']} if v.get('refs') else {})})
     fallos = []
     # primero los dos reels; después, el mismo vídeo como historia en las dos (si una historia falla no se repite el reel)
-    for red, fn in (('instagram', lambda: reel_instagram(v, ig, token)), ('facebook', lambda: reel_facebook(v, pag)),
-                    ('historia_instagram', lambda: historia_instagram(v, ig, token)),
-                    ('historia_facebook', lambda: historia_facebook(v, pag))):
+    pasos = ((('instagram', lambda: foto_instagram(v, ig, token)), ('facebook', lambda: foto_facebook(v, pag)),
+              ('historia_instagram', lambda: foto_historia_instagram(v, ig, token)),
+              ('historia_facebook', lambda: foto_historia_facebook(v, pag))) if v.get('fotos') else
+             (('instagram', lambda: reel_instagram(v, ig, token)), ('facebook', lambda: reel_facebook(v, pag)),
+              ('historia_instagram', lambda: historia_instagram(v, ig, token)),
+              ('historia_facebook', lambda: historia_facebook(v, pag))))
+    for red, fn in pasos:
         if red in h:
             continue
         try:
             h[red] = {'id': fn(), 'fecha': datetime.now(MADRID).strftime('%Y-%m-%d %H:%M')}
-            print(f'Vídeo {v["tipo"]} ({v["ref"]}) publicado en {red}')
+            print(f'{v["tipo"]} ({v["ref"]}) publicado en {red}')
         except Exception as e:
             fallos.append(f'{red}: {e}')
         guardar(HECHO, hecho)
@@ -292,8 +372,46 @@ def publicar(solo_comprobar=False):
     return 0
 
 
+# ---------- datos ----------
+
+def datos():
+    """Lo que ya se ve en público de cada publicación (visualizaciones, me gusta, comentarios) y los seguidores.
+    Solo lee. El repositorio es público: aquí no se imprime alcance, guardados ni nada interno."""
+    token = os.environ.get('META_TOKEN', '').strip()
+    pag, ig = cuentas(token)
+    tok = pag['access_token']
+
+    def prueba(ruta, t):
+        try:
+            return llamar(ruta, token=t)
+        except Exception as e:
+            return {'error': str(e)[:260]}
+
+    print('IG', json.dumps(prueba(f'/{ig}?fields=followers_count,follows_count,media_count', token)))
+    print('FB', json.dumps(prueba(f'/{pag["id"]}?fields=followers_count,fan_count', tok)))
+    r = prueba(f'/{ig}/media?fields=id,timestamp,media_type,media_product_type,like_count,comments_count,caption&limit=100', token)
+    if 'error' in r: print('IG lista', r['error'])
+    for m in r.get('data', []):
+        v = prueba(f'/{m["id"]}/insights?metric=views', token)
+        n = v['data'][0]['values'][0]['value'] if v.get('data') else v.get('error', '')[:160]
+        print('IGM', m['timestamp'][:16], m['media_type'], n, m.get('like_count'), m.get('comments_count'), repr((m.get('caption') or '')[:45]), sep='|')
+    lista = f'/{pag["id"]}/video_reels?fields=id,created_time,views,description,likes.summary(true).limit(0),comments.summary(true).limit(0)&limit=8'
+    reels, despues = [], ''
+    while len(reels) < 48:
+        r = prueba(lista + (f'&after={despues}' if despues else ''), tok)
+        if 'error' in r: print('FB lista', r['error']); break
+        reels += r['data']
+        despues = ((r.get('paging') or {}).get('cursors') or {}).get('after')
+        if not despues or not r['data'] or not r['paging'].get('next'): break
+    for m in reels:
+        print('FBM', m['created_time'][:16], 'REEL', m.get('views'), *(m.get(k, {}).get('summary', {}).get('total_count') for k in ('likes', 'comments')), repr((m.get('description') or '')[:45]), sep='|')
+    return 0
+
+
 if __name__ == '__main__':
     a = sys.argv[1:]
+    if a and a[0] == 'datos':
+        sys.exit(datos())
     if a and a[0] == 'calendario':
         calendario(a[1], a[2])
     elif a and a[0] == 'video-toca':
@@ -301,5 +419,7 @@ if __name__ == '__main__':
         print(' '.join(t) if t else '')
     elif a and a[0] == 'video':
         sys.exit(video(a[1]))
+    elif a and a[0] == 'ensayo':
+        sys.exit(ensayo(a[1]))
     else:
         sys.exit(publicar('historias' if a and a[0] == 'historias' else bool(a and a[0] == 'comprobar')))

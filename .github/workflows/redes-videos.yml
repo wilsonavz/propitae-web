@@ -1,7 +1,8 @@
-# Vídeos del día: tres al día en Instagram y Facebook de Propitae, cada uno con hora y media de margen antes de una punta
-# de uso (07:00 recorrido, 12:30 «¿Cuál te quedas?», 19:30 adivinanza: hora y media antes de las puntas de las 8:30, las 14:00 y las 21:00; hora de Madrid, en tools/redes/videos.json).
-# Cada vuelta mira si toca alguno; solo entonces monta el rodaje, lo rueda con las fotos de la web y lo sube
-# por la API oficial de Meta, como reel y como historia, con música propia de fondo. Como mucho uno por vuelta. La llave va en el secreto META_TOKEN.
+# Las piezas del día en Instagram y Facebook de Propitae: una foto, un carrusel y un vídeo (28/12/2026; antes eran tres vídeos),
+# cada una hora y media antes de una punta de uso (07:00, 12:30 y 19:30, hora de Madrid). Qué toca cada día de la semana está
+# en tools/redes/videos.json; la casa la elige redes.py: la que más tiempo lleva sin salir, sin repetir barrio ni música.
+# Cada vuelta mira si toca alguna; solo entonces la hace con las fotos de la web y la sube por la API oficial de Meta,
+# como publicación y como historia. Como mucho una por vuelta. La llave va en el secreto META_TOKEN.
 # Para pararlo: "encendido": false en tools/redes/videos.json.
 name: Vídeos del día
 on:
@@ -17,6 +18,14 @@ on:
         description: 'Solo para TikTok: rodar este vídeo de hoy y guardarlo, sin publicarlo en Meta (recorrido, cual o adivinanza)'
         type: string
         default: ''
+      ensayo:
+        description: 'Hacer esta pieza (foto o carrusel) y comprobar que Meta la acepta, sin publicarla'
+        type: string
+        default: ''
+      datos:
+        description: 'Solo leer seguidores, visualizaciones, me gusta y comentarios (no publica nada)'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -29,10 +38,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ (inputs.datos || inputs.ensayo) && github.ref || 'main' }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
+      - name: Datos de las redes
+        if: inputs.datos
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: python3 tools/redes/publicar.py datos
       - name: Portadas de los destacados
         if: inputs.portadas
         env:
@@ -40,10 +54,15 @@ jobs:
         run: python3 tools/redes/publicar.py historias
       - name: ¿Toca alguno?
         id: toca
-        if: ${{ !inputs.portadas }}
+        if: ${{ !inputs.portadas && !inputs.datos }}
         env:
           SOLO_TIKTOK: ${{ inputs.tiktok }}
+          ENSAYO: ${{ inputs.ensayo }}
         run: |
+          if [ -n "$ENSAYO" ]; then
+            case "$ENSAYO" in foto|carrusel) ;; *) echo "Tipo no válido: $ENSAYO"; exit 1;; esac
+            echo "tipo=$ENSAYO" >> "$GITHUB_OUTPUT"; echo "fecha=$(TZ=Europe/Madrid date +%F)" >> "$GITHUB_OUTPUT"; exit 0
+          fi
           if [ -n "$SOLO_TIKTOK" ]; then
             case "$SOLO_TIKTOK" in recorrido|cual|adivinanza) ;; *) echo "Tipo no válido: $SOLO_TIKTOK"; exit 1;; esac
             echo "tipo=$SOLO_TIKTOK" >> "$GITHUB_OUTPUT"; echo "fecha=$(TZ=Europe/Madrid date +%F)" >> "$GITHUB_OUTPUT"; exit 0
@@ -59,14 +78,14 @@ jobs:
           sudo apt-get install -y -qq ffmpeg fonts-inter
           npm install --no-save --silent playwright
           npx playwright install --with-deps chromium
-      - name: Rodar
+      - name: Hacer la pieza
         if: steps.toca.outputs.tipo != ''
-        run: python3 tools/redes/redes.py video ${{ steps.toca.outputs.tipo }} ${{ steps.toca.outputs.fecha }} "$RUNNER_TEMP/video"
+        run: python3 tools/redes/redes.py pieza ${{ steps.toca.outputs.tipo }} ${{ steps.toca.outputs.fecha }} "$RUNNER_TEMP/video"
       # El vídeo del día queda también en la versión «videos» del repositorio (archivos sueltos, fuera del código):
       # de ahí lo coge equipo.propitae.es › TikTok para publicarlo a mano desde el móvil. Se guardan los de los últimos 7 días.
       - name: Guardar el vídeo para TikTok
         continue-on-error: true
-        if: steps.toca.outputs.tipo != ''
+        if: contains(fromJSON('["recorrido","cual","adivinanza"]'), steps.toca.outputs.tipo)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -79,19 +98,41 @@ jobs:
           gh release view videos --json assets --jq '.assets[].name' | while read -r a; do
             [ "${a:0:10}" \< "$limite" ] && gh release delete-asset videos "$a" -y || true
           done
-      - name: Publicar
-        if: steps.toca.outputs.tipo != '' && !inputs.tiktok
+      # Instagram solo coge las fotos de una dirección pública: van a la rama «redes-fotos», que se rehace entera cada vez
+      # (un solo commit, así el repositorio no engorda ni se vuelve a publicar la web).
+      - name: Dejar las fotos a la vista de Meta
+        id: fotos
+        if: steps.toca.outputs.tipo == 'foto' || steps.toca.outputs.tipo == 'carrusel'
         env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir "$RUNNER_TEMP/fotos" && cd "$RUNNER_TEMP/fotos"
+          cp -r "$RUNNER_TEMP/video/carrusel" "$RUNNER_TEMP/video/video" .
+          git init -q -b redes-fotos
+          git -c user.name=propitae-bot -c user.email=hola@propitae.es add -A
+          git -c user.name=propitae-bot -c user.email=hola@propitae.es commit -q -m "Fotos de la pieza del día"
+          git push -q -f "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" redes-fotos
+          echo "base=https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Ensayo
+        if: inputs.ensayo
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          BASE_FOTOS: ${{ steps.fotos.outputs.base }}
+        run: python3 tools/redes/publicar.py ensayo "$RUNNER_TEMP/video"
+      - name: Publicar
+        if: steps.toca.outputs.tipo != '' && !inputs.tiktok && !inputs.ensayo
+        env:
+          BASE_FOTOS: ${{ steps.fotos.outputs.base }}
           META_TOKEN: ${{ secrets.META_TOKEN }}
         run: python3 tools/redes/publicar.py video "$RUNNER_TEMP/video"
       - name: Apuntar lo publicado
-        if: always() && !inputs.tiktok && (steps.toca.outputs.tipo != '' || inputs.portadas)
+        if: always() && !inputs.tiktok && !inputs.ensayo && (steps.toca.outputs.tipo != '' || inputs.portadas)
         run: |
           git config user.name "propitae-bot"
           git config user.email "hola@propitae.es"
           git add tools/redes/publicado-meta.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
-          git commit -m "Redes: vídeo publicado"
+          git commit -m "Redes: pieza publicada"
           for i in 1 2 3 4 5; do
             git pull --rebase -q && git push && exit 0
             sleep $((i * 10))
