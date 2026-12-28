@@ -315,9 +315,12 @@ def datos():
         v = prueba(f'/{m["id"]}/insights?metric=views', token)
         n = v['data'][0]['values'][0]['value'] if v.get('data') else v.get('error', '')[:160]
         print('IGM', m['timestamp'][:16], m['media_type'], n, m.get('like_count'), m.get('comments_count'), repr((m.get('caption') or '')[:45]), sep='|')
-    r = prueba(f'/{pag["id"]}/video_reels?fields=id,created_time,views,description,likes.summary(true).limit(0),comments.summary(true).limit(0)&limit=60', tok)
+    r = prueba(f'/{pag["id"]}/video_reels?fields=id,created_time,views,description,likes.summary(true).limit(0),comments.summary(true).limit(0)&limit=8', tok)
     if 'error' in r: print('FB lista', r['error'])
-    for m in r.get('data', []):
+    reels = r.get('data', [])
+    while (r.get('paging') or {}).get('next') and len(reels) < 60:
+        r = prueba(r['paging']['next'].split('&access_token')[0].replace('access_token=' + tok, ''), tok); reels += r.get('data', [])
+    for m in reels:
         print('FBM', m['created_time'][:16], 'REEL', m.get('views'), *(m.get(k, {}).get('summary', {}).get('total_count') for k in ('likes', 'comments')), repr((m.get('description') or '')[:45]), sep='|')
     return 0
 
