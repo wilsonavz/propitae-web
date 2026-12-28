@@ -12,7 +12,7 @@ const { chromium } = require('playwright');
 const FPS = 30;
 const [rodajes, plantilla] = process.argv.slice(2);
 const lista = JSON.parse(readFileSync(rodajes, 'utf8'));
-const MUSICA = existsSync(new URL('./musica.m4a', import.meta.url)) ? fileURLToPath(new URL('./musica.m4a', import.meta.url)) : null;
+const musica = n => { const u = new URL('./' + n, import.meta.url); return n && existsSync(u) ? fileURLToPath(u) : null; };
 const navegador = await chromium.launch();
 const pagina = await navegador.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
 await pagina.goto(pathToFileURL(resolve(plantilla)).href);
@@ -23,7 +23,8 @@ for (const r of lista) {
     await pagina.evaluate(t => window.cuadro(t), r.portada);
     await pagina.screenshot({ path: r.salida.replace(/\.mp4$/, '-portada.jpg'), type: 'jpeg', quality: 92, clip: { x: 0, y: 0, width: 1080, height: 1920 } });
   }
-  // con música de fondo propia (tools/redes/musica.m4a, hecha con musica.py; sin derechos de nadie). Si falta, silencio.
+  // con música de fondo propia (tools/redes/musica*.m4a, hechas con musica.py; sin derechos de nadie), una distinta cada vez. Si falta, silencio.
+  const MUSICA = musica(r.musica || 'musica.m4a');
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
     ...(MUSICA ? ['-stream_loop', '-1', '-i', MUSICA, '-af', `volume=0.6,afade=t=in:d=0.4,afade=t=out:st=${Math.max(0, r.total - 1.6).toFixed(2)}:d=1.6`]
                : ['-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo']), '-shortest',

@@ -81,7 +81,7 @@ window.pintar = d => {
     L.innerHTML = `<div class="portada"><img class="foto" src="${d.foto}"><span class="pildora sobre chip">${chip}</span>
       <div class="cuerpo"><div class="precio">${e(d.precio)}</div><h1>${e(d.nombre)}.</h1><div class="lugar">${e(d.lugar)}</div>
       <div class="datos">${datos}</div></div>
-      <div class="pie"><img src="${NOMBRE}" alt="Propitae"><span>${d.formato === "c" ? "Desliza ›" : "propitae.es"}</span></div></div>`;
+      <div class="pie"><img src="${NOMBRE}" alt="Propitae"><span>${d.formato === "c" && !d.sola ? "Desliza ›" : "propitae.es"}</span></div></div>`;
   } else if (d.modo === 'foto') {
     L.innerHTML = `<img class="foto" src="${d.foto}">
       <span class="pildora sobre cuenta">${d.n} / ${d.total}</span>

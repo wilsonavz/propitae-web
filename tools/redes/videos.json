@@ -1,8 +1,13 @@
 {
  "encendido": true,
- "horas": {
-  "recorrido": "07:00",
-  "cual": "12:30",
-  "adivinanza": "19:30"
- }
+ "horas": ["07:00", "12:30", "19:30"],
+ "semana": [
+  ["carrusel", "foto", "adivinanza"],
+  ["foto", "recorrido", "carrusel"],
+  ["carrusel", "foto", "cual"],
+  ["foto", "adivinanza", "carrusel"],
+  ["carrusel", "foto", "recorrido"],
+  ["foto", "cual", "carrusel"],
+  ["carrusel", "foto", "recorrido"]
+ ]
 }
