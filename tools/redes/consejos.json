@@ -1,0 +1,122 @@
+[
+ {
+  "id": "preguntas",
+  "instagram": "Lleva estas seis preguntas a la próxima inmobiliaria que vaya a tu casa. Si se molestan, ya sabes algo.\n\n¿Qué otra harías tú? Déjala en los comentarios.\n\n#venderpiso #madrid #inmobiliaria",
+  "laminas": [
+   {
+    "portada": true,
+    "sobre": "Vas a vender tu casa",
+    "titulo": "Seis preguntas antes de firmar con una inmobiliaria."
+   },
+   {
+    "n": 1,
+    "titulo": "¿De dónde sale este precio?",
+    "texto": "Pide ver por cuánto se han vendido casas parecidas."
+   },
+   {
+    "n": 2,
+    "titulo": "¿Cuándo os pago?",
+    "texto": "Nosotros cobramos solo si se vende. El porcentaje lo sabes antes de firmar."
+   },
+   {
+    "n": 3,
+    "titulo": "¿Quién toca el dinero?",
+    "texto": "Con nosotros, el dinero de la venta va directo a ti."
+   },
+   {
+    "n": 4,
+    "titulo": "¿Quién viene a mi casa?",
+    "texto": "Pregunta quién la enseña y qué sabe del comprador antes de abrirle la puerta."
+   },
+   {
+    "n": 5,
+    "titulo": "¿Cómo me entero de lo que pasa?",
+    "texto": "Cada cuánto te escriben y qué te cuentan de las visitas."
+   },
+   {
+    "n": 6,
+    "titulo": "¿Hasta cuándo firmo?",
+    "texto": "Busca la fecha de fin y cómo se sale. Si no la encuentras, no firmes ese día."
+   },
+   {
+    "gris": true,
+    "titulo": "Guárdalas para la próxima visita.",
+    "texto": "¿Quieres hacérnoslas a nosotros? Escríbenos y vamos.",
+    "boton": "WhatsApp 665 288 919"
+   }
+  ]
+ },
+ {
+  "id": "papeles",
+  "instagram": "Cinco papeles que conviene tener antes de poner el anuncio. Hay casos que piden alguno más, como una herencia o un piso alquilado, y están en la guía.\n\nEscribe PAPEL en los comentarios y te la mandamos.\n\n#venderpiso #madrid #inmobiliaria",
+  "laminas": [
+   {
+    "portada": true,
+    "gris": true,
+    "sobre": "Guía rápida",
+    "titulo": "Los papeles para vender tu casa."
+   },
+   {
+    "n": 1,
+    "titulo": "Nota simple",
+    "texto": "Dice de quién es la casa y qué cargas tiene. Se pide al Registro de la Propiedad."
+   },
+   {
+    "n": 2,
+    "titulo": "Certificado energético",
+    "texto": "Hace falta para vender, y la etiqueta va también en el anuncio. Lo firma un técnico."
+   },
+   {
+    "n": 3,
+    "titulo": "Certificado de la comunidad",
+    "texto": "Acredita que estás al día con los recibos. Pídeselo a quien lleve la administración."
+   },
+   {
+    "n": 4,
+    "titulo": "Último recibo del IBI",
+    "texto": "Lleva la referencia catastral, y la notaría lo pide."
+   },
+   {
+    "n": 5,
+    "titulo": "Si queda hipoteca",
+    "texto": "Un certificado del banco con lo que debes hoy."
+   },
+   {
+    "gris": true,
+    "titulo": "¿Quieres la lista completa?",
+    "texto": "Escribe PAPEL en comentarios y te mandamos la guía de una página, gratis.",
+    "boton": "Escribe PAPEL"
+   }
+  ]
+ },
+ {
+  "id": "equipo",
+  "instagram": "Cuando dejas tu casa en venta, está bien saber quién coge el teléfono. Somos dos, Alexandra y Wilson, y tenemos detrás a un especialista en hipotecas y a la red de Huspy.\n\n¿A quién le preguntarías algo primero? Escríbenos y te contesta uno de los dos.\n\n#venderpiso #madrid #inmobiliaria",
+  "laminas": [
+   {
+    "portada": true,
+    "caras": [
+     "wilson",
+     "alexandra"
+    ],
+    "titulo": "¿Quién trabaja para vender tu casa?"
+   },
+   {
+    "n_pie": 1,
+    "caras": [
+     "wilson"
+    ],
+    "titulo": "Wilson",
+    "texto": "Va a ver la casa, la mide y se fija en lo que no sale en las fotos."
+   },
+   {
+    "n_pie": 2,
+    "caras": [
+     "alexandra"
+    ],
+    "titulo": "Alexandra",
+    "texto": "Ordena los papeles y las cuentas. Más de veinte años llevando documentación."
+   }
+  ]
+ }
+]

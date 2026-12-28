@@ -353,19 +353,46 @@ def _json(dest, d):
     (dest / 'video.json').write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding='utf-8')
 
 
+def consejo_del_dia(hecho):
+    """El primer carrusel de consejos.json que aún no ha salido; None si ya han salido todos. Un consejo no se repite."""
+    ya = {r for _, tipo, refs in usos(hecho) if tipo == 'consejo' for r in refs}
+    return next((c for c in json.loads((AQUI / 'consejos.json').read_text()) if c['id'] not in ya), None)
+
+
+def pieza_consejo(c, fecha, dest):
+    """Las láminas de un consejo para quien vende y su portada en vertical, que es la historia."""
+    (dest / 'carrusel').mkdir(exist_ok=True); (dest / 'video').mkdir(exist_ok=True)
+    n = lambda x: x.get('n') or x.get('n_pie')
+    total, trabajos = max(n(x) or 0 for x in c['laminas']), []
+    for i, x in enumerate(c['laminas'], 1):
+        pie = 'Desliza ›' if x.get('portada') else f'{n(x)} / {total}' if n(x) else WEB
+        trabajos.append({**x, 'pie': pie, 'foto': str(AQUI / 'propitae-tinta.svg'), 'salida': str(dest / f'carrusel/{i:02d}.jpg')})
+    historia = {**trabajos[0], 'alto': True, 'pie': WEB, 'salida': str(dest / 'video/01.jpg')}
+    (dest / 'trabajos.json').write_text(json.dumps(trabajos + [historia], ensure_ascii=False), encoding='utf-8')
+    subprocess.run(['node', str(AQUI / 'pintar.mjs'), str(dest / 'trabajos.json'), str(AQUI / 'consejo.html')], check=True)
+    (dest / 'trabajos.json').unlink()
+    _json(dest, {'tipo': 'consejo', 'fecha': fecha, 'ref': c['id'], 'fotos': [t['salida'] for t in trabajos], 'historia': historia['salida'],
+                 'instagram': c['instagram'], 'facebook': re.sub(r'\n+#.*$', '', c['instagram'])})
+    print('consejo', fecha, c['id'], len(trabajos), 'imágenes')
+
+
 def pieza_del_dia(tipo, fecha, salida, hecho=None, ref=None):
     """Hace UNA pieza para ese día y deja video.json con los archivos y los textos.
-    tipo: recorrido | cual | adivinanza (vídeos) · foto (una imagen) · carrusel (siete)."""
+    tipo: recorrido | cual | adivinanza (vídeos) · foto (una imagen) · carrusel (siete) · consejo (para quien vende;
+    cuando no quedan consejos nuevos, ese hueco lo ocupa el carrusel de otra casa)."""
     fichas = sorted([f for f in preparar() if len(f['fotos']) >= 4], key=lambda f: f['ref'])
     if hecho is None: hecho = json.loads(HECHO.read_text()) if HECHO.exists() else {}
     dest = pathlib.Path(salida); dest.mkdir(parents=True, exist_ok=True)
+    if tipo == 'consejo':
+        c = next((x for x in json.loads((AQUI / 'consejos.json').read_text()) if x['id'] == ref), None) if ref else consejo_del_dia(hecho)
+        if c: return pieza_consejo(c, fecha, dest)
     orden = [f for f in fichas if f['ref'] == ref] if ref else casa_del_dia(tipo, fichas, hecho, fecha)
-    if tipo in ('foto', 'carrusel'):
+    if tipo in ('foto', 'carrusel', 'consejo'):
         f = orden[0]; tx = textos(f)
         (dest / 'carrusel').mkdir(exist_ok=True); (dest / 'video').mkdir(exist_ok=True)
         todas = piezas(f, dest)
         # del vertical solo hace falta la portada: es la historia
-        trabajos = [t for t in todas if (t['formato'] == 'c' and (tipo == 'carrusel' or t['modo'] == 'portada'))
+        trabajos = [t for t in todas if (t['formato'] == 'c' and (tipo != 'foto' or t['modo'] == 'portada'))
                     or (t['formato'] == 'v' and t['modo'] == 'portada')]
         if tipo == 'foto': trabajos[0]['sola'] = True
         (dest / 'trabajos.json').write_text(json.dumps(trabajos, ensure_ascii=False), encoding='utf-8')
