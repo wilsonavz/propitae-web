@@ -3,11 +3,11 @@
  "horas": ["07:00", "12:30", "19:30"],
  "semana": [
   ["carrusel", "foto", "adivinanza"],
-  ["foto", "recorrido", "carrusel"],
+  ["foto", "carrusel", "recorrido"],
+  ["carrusel", "cual", "foto"],
+  ["carrusel", "consejo", "adivinanza"],
+  ["recorrido", "carrusel", "foto"],
   ["carrusel", "foto", "cual"],
-  ["foto", "adivinanza", "carrusel"],
-  ["carrusel", "foto", "recorrido"],
-  ["foto", "cual", "carrusel"],
-  ["carrusel", "foto", "recorrido"]
+  ["adivinanza", "carrusel", "recorrido"]
  ]
 }

@@ -13,7 +13,7 @@ llegado y que aún no está publicado. Así nunca salen varios de golpe.
         añade un lote al calendario a partir de ese día (5 al día) y copia
         las fotos del carrusel a assets/redes/ para que Meta pueda leerlas.
 
-Las piezas del día (acción «Vídeos del día»): una foto, un carrusel y un vídeo, cada uno antes de una punta
+Las piezas del día (acción «Vídeos del día»): fotos, carruseles y vídeos, tres al día, cada uno antes de una punta
 de uso de las redes en España. Horas, qué toca cada día de la semana e interruptor en tools/redes/videos.json.
   python3 tools/redes/publicar.py video-toca       dice qué pieza toca ahora (o nada); no necesita llave
   python3 tools/redes/publicar.py video CARPETA    sube la pieza hecha en CARPETA (video.json de redes.py)
@@ -171,7 +171,8 @@ MARGEN_H = 3   # si la acción llega más de 3 h tarde, ese vídeo se salta: nun
 
 
 def horas_de(conf, fecha):
-    """{tipo: hora} de ese día. Cada día una foto, un carrusel y un vídeo; lo que toca cada día de la semana, en videos.json."""
+    """{tipo: hora} de ese día. A la semana, 8 vídeos, 8 carruseles y 5 fotos (28/12/2026). El mismo tipo no puede ir dos veces
+    el mismo día; lo que toca cada día de la semana, en videos.json."""
     return dict(zip(conf['semana'][datetime.strptime(fecha, '%Y-%m-%d').weekday()], conf['horas']))
 
 

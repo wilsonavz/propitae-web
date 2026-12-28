@@ -1,0 +1,26 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Consejos para quien vende</title><style>
+*{margin:0;box-sizing:border-box}body{font-family:Inter,sans-serif;color:#1d1d1f;-webkit-font-smoothing:antialiased}
+#lienzo{width:1080px;height:1350px;position:relative;overflow:hidden;background:#fff}#lienzo.v{height:1920px}#lienzo.gris{background:#f5f5f7}
+.logo{height:36px;display:block}.pie{position:absolute;left:88px;right:88px;bottom:80px;display:flex;justify-content:space-between;align-items:center;font-size:28px;color:#6e6e73}.v .pie{bottom:300px}
+.sobre{font-size:34px;font-weight:500;color:#6e6e73;margin-bottom:28px}
+h1{font-size:118px;line-height:1.02;letter-spacing:-.045em;font-weight:600}.caras+.abajo h1{font-size:104px}
+h2{font-size:92px;line-height:1.05;letter-spacing:-.04em;font-weight:600}p{font-size:42px;line-height:1.38;color:#6e6e73;margin-top:40px;letter-spacing:-.012em}
+.medio{position:absolute;left:88px;right:88px;top:50%;transform:translateY(-50%)}
+.n{font-size:300px;font-weight:600;letter-spacing:-.06em;line-height:.8;color:#d2d2d7;margin-bottom:84px}
+.boton{display:inline-block;margin-top:56px;background:#0071e3;color:#fff;border-radius:980px;padding:30px 44px;font-size:38px;font-weight:500}
+.caras{position:absolute;left:0;right:0;top:60px;height:700px;display:flex;gap:6px}.caras img{height:100%;object-fit:cover;object-position:50% 15%;flex:1;min-width:0}
+.cara{position:absolute;left:0;top:70px;width:100%;height:750px;object-fit:contain;object-position:50% 100%}
+.abajo{position:absolute;left:88px;right:88px;top:828px}.cara+.abajo{top:884px}.abajo p{margin-top:24px}.v .caras{top:300px}.v .abajo{top:1068px}
+</style><div id="lienzo"></div><script>
+// d = una lámina de consejos.json, más { pie, alto }. Los textos se escriben como texto, nunca como HTML.
+const nodo = (etiqueta, clase, texto, ...hijos) => { const e = document.createElement(etiqueta); if (clase) e.className = clase; if (texto) e.textContent = texto; e.append(...hijos.filter(Boolean)); return e; };
+const imagen = (clase, src) => { const i = nodo('img', clase); i.src = src; return i; };
+window.pintar = d => {
+  const L = document.getElementById('lienzo'), foto = n => imagen('', `../../assets/img/${n}.webp`), caras = d.caras || [];
+  L.className = (d.alto ? 'v ' : '') + (d.gris ? 'gris' : '');
+  const texto = [d.sobre && nodo('div', 'sobre', d.sobre), d.n && nodo('div', 'n', String(d.n)), nodo(d.portada ? 'h1' : 'h2', '', d.titulo), d.texto && nodo('p', '', d.texto), d.boton && nodo('span', 'boton', d.boton)];
+  const arriba = caras.length > 1 ? [nodo('div', 'caras', '', ...caras.map(foto))] : caras.length ? [imagen('cara', `../../assets/img/${caras[0]}.webp`)] : [];
+  L.replaceChildren(...arriba, nodo('div', arriba.length ? 'abajo' : 'medio', '', ...texto), nodo('div', 'pie', '', imagen('logo', 'propitae-tinta.svg'), nodo('span', '', d.pie)));
+  return Promise.all([...document.images].map(i => i.decode())).then(() => {});
+};
+</script></html>

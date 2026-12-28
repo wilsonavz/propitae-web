@@ -1,4 +1,5 @@
-# Las piezas del día en Instagram y Facebook de Propitae: una foto, un carrusel y un vídeo (28/12/2026; antes eran tres vídeos),
+# Las piezas del día en Instagram y Facebook de Propitae: tres al día; a la semana, 8 vídeos,
+# 8 carruseles (uno de consejos para quien vende) y 5 fotos (28/12/2026; antes eran todo vídeos),
 # cada una hora y media antes de una punta de uso (07:00, 12:30 y 19:30, hora de Madrid). Qué toca cada día de la semana está
 # en tools/redes/videos.json; la casa la elige redes.py: la que más tiempo lleva sin salir, sin repetir barrio ni música.
 # Cada vuelta mira si toca alguna; solo entonces la hace con las fotos de la web y la sube por la API oficial de Meta,
@@ -19,7 +20,7 @@ on:
         type: string
         default: ''
       ensayo:
-        description: 'Hacer esta pieza (foto o carrusel) y comprobar que Meta la acepta, sin publicarla'
+        description: 'Hacer esta pieza (foto, carrusel o consejo) y comprobar que Meta la acepta, sin publicarla'
         type: string
         default: ''
       datos:
@@ -60,7 +61,7 @@ jobs:
           ENSAYO: ${{ inputs.ensayo }}
         run: |
           if [ -n "$ENSAYO" ]; then
-            case "$ENSAYO" in foto|carrusel) ;; *) echo "Tipo no válido: $ENSAYO"; exit 1;; esac
+            case "$ENSAYO" in foto|carrusel|consejo) ;; *) echo "Tipo no válido: $ENSAYO"; exit 1;; esac
             echo "tipo=$ENSAYO" >> "$GITHUB_OUTPUT"; echo "fecha=$(TZ=Europe/Madrid date +%F)" >> "$GITHUB_OUTPUT"; exit 0
           fi
           if [ -n "$SOLO_TIKTOK" ]; then
@@ -102,7 +103,7 @@ jobs:
       # (un solo commit, así el repositorio no engorda ni se vuelve a publicar la web).
       - name: Dejar las fotos a la vista de Meta
         id: fotos
-        if: steps.toca.outputs.tipo == 'foto' || steps.toca.outputs.tipo == 'carrusel'
+        if: contains(fromJSON('["foto","carrusel","consejo"]'), steps.toca.outputs.tipo)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
