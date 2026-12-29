@@ -114,6 +114,34 @@ def motivo_fuera(x, permisos, conocidos):
     return ''
 
 
+def euros(n):
+    p = f'{n:,}'
+    return p.replace(',', '.') + ' €', '€' + p
+
+
+def propios(precios, raiz=None):
+    """Precio nuevo en la cartera propia: inmuebles.json (también en sus textos), la lista de dosieres y las dos portadas."""
+    raiz = raiz or red.DATOS.parents[1]
+    ruta = raiz / 'inmuebles/inmuebles.json'
+    doc, hechos = json.loads(ruta.read_text(encoding='utf-8')), []
+    for n, e in enumerate(doc['inmuebles']):
+        p, antes = precios.get(e['ref']), e['precio']
+        if type(p) is not int or p <= 0 or p == antes: continue
+        cambia = lambda t: t.replace(euros(antes)[0], euros(p)[0]).replace(euros(antes)[1], euros(p)[1])
+        doc['inmuebles'][n] = {**json.loads(cambia(json.dumps(e, ensure_ascii=False))), 'precio': p}
+        lista = raiz / 'dossier/lista.json'
+        L = json.loads(lista.read_text(encoding='utf-8'))
+        for x in L:
+            if e.get('dossier', '').endswith('/' + x['archivo']): x['precio'] = euros(p)[0]
+        lista.write_text(json.dumps(L, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+        for f in ('index.html', 'en/index.html'):
+            h = (raiz / f).read_text(encoding='utf-8').split('\n')
+            (raiz / f).write_text('\n'.join(cambia(l) if e['slug'] in l else l for l in h), encoding='utf-8')
+        hechos.append({'ref': e['ref'], 'antes': antes, 'precio': p})
+    if hechos: ruta.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    return hechos
+
+
 PRIVADO = {'huspy_id', 'tel_companero', 'companero', 'sku', 'desc', 'pol', 'st'}
 
 
@@ -168,11 +196,13 @@ def main():
     lista = doc['inmuebles']
     if a.publico:
         import os
-        res = publico(lista, json.loads(os.environ.get('CAMBIOS') or '{}'))
+        cambios = json.loads(os.environ.get('CAMBIOS') or '{}')
+        res = publico(lista, cambios)
         err = comprobar(lista)
         if err:
             print(json.dumps({'error': err}, ensure_ascii=False, indent=1)); sys.exit(1)
         red.DATOS.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+        res['precios'] += propios(cambios.get('precios') or {})
         res['publicados'] = len(lista)
         print(json.dumps(res, ensure_ascii=False, indent=1))
         return
