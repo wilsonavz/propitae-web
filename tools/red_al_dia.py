@@ -8,7 +8,8 @@
   python3 tools/red_al_dia.py --publico   (con el JSON en la variable de entorno CAMBIOS)
       Lo usa la acción «Red al día» cuando la lanza el programa del CRM (19/12/2026, sin Claude): el CRM ya ha
       aplicado permisos, privados y vendidos con sus datos privados, y aquí solo llegan datos que salen en la web:
-      {"altas": [ficha sin id de Huspy ni compañero], "bajas": ["PT-XXX-NN"], "usadas": {"refs": [], "slugs": []}}.
+      {"altas": [ficha sin id de Huspy ni compañero], "bajas": ["PT-XXX-NN"], "precios": {"PT-XXX-NN": euros},
+      "usadas": {"refs": [], "slugs": []}}. «precios» (29/12/2026): los que han cambiado en Huspy.
       El CRM sabe qué ref le tocó a cada alta por su primera foto.
 
 CAMBIOS.json = {"altas": [ficha, …], "bajas": ["<id de Huspy o ref PT>", …], "comprobados": ["<id de Huspy>", …]}
@@ -118,12 +119,18 @@ PRIVADO = {'huspy_id', 'tel_companero', 'companero', 'sku', 'desc', 'pol', 'st'}
 
 def publico(lista, cambios):
     """Altas y bajas que manda el CRM (solo datos públicos). Devuelve el resumen; cambia «lista»."""
-    res = {'altas': [], 'bajas': [], 'fuera': []}
+    res = {'altas': [], 'bajas': [], 'precios': [], 'fuera': []}
     quitar = {str(r) for r in cambios.get('bajas', [])}
     if quitar:
         antes = {e['ref'] for e in lista}
         lista[:] = [e for e in lista if e['ref'] not in quitar]
         res['bajas'] = sorted(antes - {e['ref'] for e in lista})
+    nuevos = cambios.get('precios') or {}
+    for e in lista:
+        p = nuevos.get(e['ref'])
+        if type(p) is int and p > 0 and p != e['precio']:
+            res['precios'].append({'ref': e['ref'], 'antes': e['precio'], 'precio': p})
+            e['precio'] = p
     usadas = cambios.get('usadas') or {}
     usados = {e['slug'] for e in lista} | set(usadas.get('slugs') or [])
     todas = [e['ref'] for e in lista] + [r for r in (usadas.get('refs') or []) if REF.match(str(r))]
