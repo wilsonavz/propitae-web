@@ -10,6 +10,7 @@ on:
       - 'tools/blog/**'
       - 'tools/generar.py'
       - 'tools/dosier.py'
+      - 'tools/portales.py'
       - 'tools/llms-base.md'
   schedule:
     - cron: '30 4 * * 1'   # los lunes, para traer los cambios de la Biblioteca
@@ -38,6 +39,8 @@ jobs:
       - name: Dosieres en PDF (solo los nuevos o cambiados)
         run: python3 tools/dosier.py
       - run: python3 tools/generar.py
+      - name: Ficheros para portales y Pinterest (portales/)
+        run: python3 tools/portales.py
       - name: Guardar las páginas generadas
         run: |
           git config user.name "propitae-bot"

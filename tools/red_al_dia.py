@@ -28,7 +28,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import red  # noqa: E402
 
 CLAVES = {'ref', 'slug', 'estado', 'indexar', 'calle', 'barrio', 'zona', 'tipo', 'padre', 'precio', 'm2', 'dorm', 'banos', 'ano',
-          'cond', 'disp', 'vista', 'amen', 'ori', 'ener', 'ibi', 'com', 'alta', 'fotos', 'cal', 'pies', 'tags'}
+          'cond', 'disp', 'vista', 'amen', 'ori', 'ener', 'ibi', 'com', 'alta', 'fotos', 'cal', 'pies', 'tags', 'planta'}
 COD = {'Madrid': 'MAD', 'Alcalá de Henares': 'ALC', 'San Sebastián de los Reyes': 'SSR', 'Tres Cantos': 'TRC', 'Coslada': 'COS',
        'El Escorial': 'ESC', 'San Lorenzo de El Escorial': 'SLE', 'Las Rozas de Madrid': 'LRZ', 'Villanueva de la Cañada': 'VCA',
        'Pozuelo de Alarcón': 'POZ', 'Torrejón de Ardoz': 'TOR', 'Parla': 'PAR', 'Campo Real': 'CRE', 'Getafe': 'GET',
