@@ -43,7 +43,7 @@ jobs:
           if [ $((ANTES - AHORA)) -gt 15 ]; then echo "Quita $((ANTES - AHORA)) de golpe: demasiados para un día, se revisa a mano"; exit 1; fi
           git config user.name "propitae-bot"
           git config user.email "hola@propitae.es"
-          git add inmuebles/red.json
+          git add inmuebles/red.json inmuebles/inmuebles.json dossier/lista.json index.html en/index.html
           git diff --cached --quiet && exit 0
           MSG=$(python3 -c "import json,sys,datetime;r=json.load(open(sys.argv[1]));print(f\"Red al día {datetime.date.today()}: +{len(r['altas'])} −{len(r['bajas'])}, {len(r['precios'])} precios\")" "$RUNNER_TEMP/res.json")
           git commit -m "$MSG"
