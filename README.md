@@ -51,7 +51,7 @@ Cada página vive en su carpeta como `index.html`, así las direcciones quedan l
 - **`https://propitae.es/portales/inmuebles.xml`**: formato Kyero 3, para los portales que cargan inmuebles por enlace. Solo casas con letra del certificado energético (obligatoria en un anuncio), con 5 fotos o más y terminadas. Sin validar todavía con ningún portal: el primero que se conecte confirma el formato.
 - **`https://propitae.es/portales/pinterest.xml`**: RSS con una imagen vertical por casa. Sin precio, porque un pin no se actualiza. Las de `tools/redes/fotos-flojas.json` no entran.
 
-**Precios**: la revisión diaria de Huspy manda también el precio y `tools/red_al_dia.py` lo corrige en `red.json`. Un cambio de más del 40 % no se publica: se avisa para mirarlo a mano. Prueba: `python3 test/portales_test.py`.
+Prueba: `python3 test/portales_test.py`.
 
 ## Publicar un artículo
 

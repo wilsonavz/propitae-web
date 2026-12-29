@@ -8,8 +8,8 @@
   python3 tools/red_al_dia.py --publico   (con el JSON en la variable de entorno CAMBIOS)
       Lo usa la acción «Red al día» cuando la lanza el programa del CRM (19/12/2026, sin Claude): el CRM ya ha
       aplicado permisos, privados y vendidos con sus datos privados, y aquí solo llegan datos que salen en la web:
-      {"altas": [ficha sin id de Huspy ni compañero], "bajas": ["PT-XXX-NN"],
-       "precios": {"PT-XXX-NN": 189000}, "usadas": {"refs": [], "slugs": []}}.
+      {"altas": [ficha sin id de Huspy ni compañero], "bajas": ["PT-XXX-NN"], "precios": {"PT-XXX-NN": euros},
+      "usadas": {"refs": [], "slugs": []}}. «precios» (29/12/2026): los que han cambiado en Huspy.
       El CRM sabe qué ref le tocó a cada alta por su primera foto.
 
 CAMBIOS.json = {"altas": [ficha, …], "bajas": ["<id de Huspy o ref PT>", …], "comprobados": ["<id de Huspy>", …]}
@@ -37,7 +37,6 @@ FUERA = [(r'no recibe visitas|sin visitas', 'no recibe visitas'), (r'okupa|ocupa
          (r'nuda propiedad', 'nuda propiedad'), (r'sin cambio de uso|cambio de uso (?:en tr[aá]mite|pendiente|sin terminar)', 'sin cambio de uso'),
          (r'subasta', 'subasta'), (r'jap[oó]n|niseko|hotel101|dub[aá]i|extranjero', 'inversión fuera de España')]
 MIN_FOTOS = 5
-MAX_SALTO = 0.4  # un precio que cambia más de un 40 % de golpe se mira a mano
 MAX_ALTAS = 10  # como mucho 10 fichas de Huspy al día (normas de plataformas, 11/12)
 REF = re.compile(r'^PT-[A-Z]{3}-\d{2,3}$')
 FOTO = re.compile(r'^[0-9A-Za-z_-]{10,64}$')
@@ -118,28 +117,20 @@ def motivo_fuera(x, permisos, conocidos):
 PRIVADO = {'huspy_id', 'tel_companero', 'companero', 'sku', 'desc', 'pol', 'st'}
 
 
-def poner_precios(lista, precios):
-    """Precio de hoy en Huspy de lo ya publicado: {"PT-XXX-NN": 189000}. Un salto de más de MAX_SALTO no se toca."""
-    cambiados, raros = [], []
-    for e in lista:
-        nuevo, viejo = precios.get(e['ref']), e.get('precio')
-        if not isinstance(nuevo, (int, float)) or isinstance(nuevo, bool) or nuevo <= 0 or nuevo == viejo: continue
-        if viejo and abs(nuevo - viejo) / viejo > MAX_SALTO:
-            raros.append({'ref': e['ref'], 'antes': viejo, 'huspy': nuevo}); continue
-        e['precio'] = int(nuevo)
-        cambiados.append({'ref': e['ref'], 'antes': viejo, 'ahora': int(nuevo)})
-    return cambiados, raros
-
-
 def publico(lista, cambios):
-    """Altas, bajas y precios que manda el CRM (solo datos públicos). Devuelve el resumen; cambia «lista»."""
-    res = {'altas': [], 'bajas': [], 'fuera': []}
-    res['precios'], res['precios_raros'] = poner_precios(lista, cambios.get('precios') or {})
+    """Altas y bajas que manda el CRM (solo datos públicos). Devuelve el resumen; cambia «lista»."""
+    res = {'altas': [], 'bajas': [], 'precios': [], 'fuera': []}
     quitar = {str(r) for r in cambios.get('bajas', [])}
     if quitar:
         antes = {e['ref'] for e in lista}
         lista[:] = [e for e in lista if e['ref'] not in quitar]
         res['bajas'] = sorted(antes - {e['ref'] for e in lista})
+    nuevos = cambios.get('precios') or {}
+    for e in lista:
+        p = nuevos.get(e['ref'])
+        if type(p) is int and p > 0 and p != e['precio']:
+            res['precios'].append({'ref': e['ref'], 'antes': e['precio'], 'precio': p})
+            e['precio'] = p
     usadas = cambios.get('usadas') or {}
     usados = {e['slug'] for e in lista} | set(usadas.get('slugs') or [])
     todas = [e['ref'] for e in lista] + [r for r in (usadas.get('refs') or []) if REF.match(str(r))]

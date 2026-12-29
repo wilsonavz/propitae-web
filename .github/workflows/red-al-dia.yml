@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
     inputs:
       cambios:
-        description: 'JSON del CRM: {"altas": [...], "bajas": ["PT-XXX-NN"], "usadas": {...}}'
+        description: 'JSON del CRM: {"altas": [...], "bajas": ["PT-XXX-NN"], "precios": {"PT-XXX-NN": 189000}, "usadas": {...}}'
         type: string
         required: true
 permissions:
@@ -32,7 +32,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
-      - name: Altas y bajas del día
+      - name: Altas, bajas y precios del día
         env:
           CAMBIOS: ${{ inputs.cambios }}
         run: |
@@ -45,7 +45,7 @@ jobs:
           git config user.email "hola@propitae.es"
           git add inmuebles/red.json
           git diff --cached --quiet && exit 0
-          MSG=$(python3 -c "import json,sys,datetime;r=json.load(open(sys.argv[1]));print(f\"Red al día {datetime.date.today()}: +{len(r['altas'])} −{len(r['bajas'])}, {len(r.get('precios', []))} precios\")" "$RUNNER_TEMP/res.json")
+          MSG=$(python3 -c "import json,sys,datetime;r=json.load(open(sys.argv[1]));print(f\"Red al día {datetime.date.today()}: +{len(r['altas'])} −{len(r['bajas'])}, {len(r['precios'])} precios\")" "$RUNNER_TEMP/res.json")
           git commit -m "$MSG"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep $((i * 10)); done
       - name: Generar páginas
