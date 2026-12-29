@@ -25,7 +25,7 @@ Web estática de Propitae. Desde el 13/12/2026 la publica Cloudflare (Worker `pr
 /404.html                  Página de error
 /.well-known/security.txt  Contacto para avisar de fallos de seguridad
 /assets/css/               Estilos (copia propia de la Biblioteca, propitae.css y marca.css)
-/tools/                    Generadores: generar.py (catálogo, blog, sitemap, llms), red.py (inmuebles de la red), red_al_dia.py (altas y bajas diarias de la red; la acción «Red al día» las publica solas), dosier.py, blog/ (un .md por artículo), blog-como-escribir.md (ficha corta para escribir un artículo), cabecera.html y pie.html
+/tools/                    Generadores: generar.py (catálogo, blog, sitemap, llms), red.py (inmuebles de la red), portales.py (ficheros para portales y Pinterest), red_al_dia.py (altas, bajas y precios diarios de la red; la acción «Red al día» las publica solas), dosier.py, blog/ (un .md por artículo), blog-como-escribir.md (ficha corta para escribir un artículo), cabecera.html y pie.html
 /assets/js/main.js         Formulario de contacto
 /assets/img/               Imágenes, logos e iconos
 /assets/fonts/             Tipografías Inter Tight e Instrument Serif (licencia OFL)
@@ -43,6 +43,15 @@ Cada página vive en su carpeta como `index.html`, así las direcciones quedan l
 - **Bandera ES/EN** en la cabecera de todas las páginas: lleva a la misma página en el otro idioma si existe (`tools/idiomas.py`, que también pone las etiquetas `hreflang`). Al pulsarla se guarda la cookie técnica `idioma` (1 año).
 - **Por país**: hoy la web la sirve GitHub Pages, así que lo hace `assets/js/site.js` en el navegador: quien no ha elegido idioma, tiene el navegador en otro idioma y está fuera de España y Latinoamérica (zona horaria del dispositivo) va a la misma página en inglés. La bandera siempre manda; buscadores y vistas previas no se tocan. Si la web pasa a Cloudflare, el Worker `src/idioma.js` hace lo mismo en el servidor, por país (pruebas: `node --test test/*.test.mjs`).
 - Para añadir una página en inglés: créala en `/en/…`, añade la pareja en `PARES` de `tools/idiomas.py` y su ruta en `run_worker_first` de `wrangler.jsonc`.
+
+## Portales y Pinterest (desde el 30/12/2026)
+
+`tools/portales.py` deja dos ficheros que se rehacen solos cada vez que cambia el catálogo:
+
+- **`https://propitae.es/portales/inmuebles.xml`**: formato Kyero 3, para los portales que cargan inmuebles por enlace. Solo casas con letra del certificado energético (obligatoria en un anuncio), con 5 fotos o más y terminadas. Sin validar todavía con ningún portal: el primero que se conecte confirma el formato.
+- **`https://propitae.es/portales/pinterest.xml`**: RSS con una imagen vertical por casa. Sin precio, porque un pin no se actualiza. Las de `tools/redes/fotos-flojas.json` no entran.
+
+**Precios**: la revisión diaria de Huspy manda también el precio y `tools/red_al_dia.py` lo corrige en `red.json`. Un cambio de más del 40 % no se publica: se avisa para mirarlo a mano. Prueba: `python3 test/portales_test.py`.
 
 ## Publicar un artículo
 

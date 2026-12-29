@@ -8,7 +8,8 @@
   python3 tools/red_al_dia.py --publico   (con el JSON en la variable de entorno CAMBIOS)
       Lo usa la acción «Red al día» cuando la lanza el programa del CRM (19/12/2026, sin Claude): el CRM ya ha
       aplicado permisos, privados y vendidos con sus datos privados, y aquí solo llegan datos que salen en la web:
-      {"altas": [ficha sin id de Huspy ni compañero], "bajas": ["PT-XXX-NN"], "usadas": {"refs": [], "slugs": []}}.
+      {"altas": [ficha sin id de Huspy ni compañero], "bajas": ["PT-XXX-NN"],
+       "precios": {"PT-XXX-NN": 189000}, "usadas": {"refs": [], "slugs": []}}.
       El CRM sabe qué ref le tocó a cada alta por su primera foto.
 
 CAMBIOS.json = {"altas": [ficha, …], "bajas": ["<id de Huspy o ref PT>", …], "comprobados": ["<id de Huspy>", …]}
@@ -27,7 +28,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import red  # noqa: E402
 
 CLAVES = {'ref', 'slug', 'estado', 'indexar', 'calle', 'barrio', 'zona', 'tipo', 'padre', 'precio', 'm2', 'dorm', 'banos', 'ano',
-          'cond', 'disp', 'vista', 'amen', 'ori', 'ener', 'ibi', 'com', 'alta', 'fotos', 'cal', 'pies', 'tags'}
+          'cond', 'disp', 'vista', 'amen', 'ori', 'ener', 'ibi', 'com', 'alta', 'fotos', 'cal', 'pies', 'tags', 'planta'}
 COD = {'Madrid': 'MAD', 'Alcalá de Henares': 'ALC', 'San Sebastián de los Reyes': 'SSR', 'Tres Cantos': 'TRC', 'Coslada': 'COS',
        'El Escorial': 'ESC', 'San Lorenzo de El Escorial': 'SLE', 'Las Rozas de Madrid': 'LRZ', 'Villanueva de la Cañada': 'VCA',
        'Pozuelo de Alarcón': 'POZ', 'Torrejón de Ardoz': 'TOR', 'Parla': 'PAR', 'Campo Real': 'CRE', 'Getafe': 'GET',
@@ -36,6 +37,7 @@ FUERA = [(r'no recibe visitas|sin visitas', 'no recibe visitas'), (r'okupa|ocupa
          (r'nuda propiedad', 'nuda propiedad'), (r'sin cambio de uso|cambio de uso (?:en tr[aá]mite|pendiente|sin terminar)', 'sin cambio de uso'),
          (r'subasta', 'subasta'), (r'jap[oó]n|niseko|hotel101|dub[aá]i|extranjero', 'inversión fuera de España')]
 MIN_FOTOS = 5
+MAX_SALTO = 0.4  # un precio que cambia más de un 40 % de golpe se mira a mano
 MAX_ALTAS = 10  # como mucho 10 fichas de Huspy al día (normas de plataformas, 11/12)
 REF = re.compile(r'^PT-[A-Z]{3}-\d{2,3}$')
 FOTO = re.compile(r'^[0-9A-Za-z_-]{10,64}$')
@@ -116,9 +118,23 @@ def motivo_fuera(x, permisos, conocidos):
 PRIVADO = {'huspy_id', 'tel_companero', 'companero', 'sku', 'desc', 'pol', 'st'}
 
 
+def poner_precios(lista, precios):
+    """Precio de hoy en Huspy de lo ya publicado: {"PT-XXX-NN": 189000}. Un salto de más de MAX_SALTO no se toca."""
+    cambiados, raros = [], []
+    for e in lista:
+        nuevo, viejo = precios.get(e['ref']), e.get('precio')
+        if not isinstance(nuevo, (int, float)) or isinstance(nuevo, bool) or nuevo <= 0 or nuevo == viejo: continue
+        if viejo and abs(nuevo - viejo) / viejo > MAX_SALTO:
+            raros.append({'ref': e['ref'], 'antes': viejo, 'huspy': nuevo}); continue
+        e['precio'] = int(nuevo)
+        cambiados.append({'ref': e['ref'], 'antes': viejo, 'ahora': int(nuevo)})
+    return cambiados, raros
+
+
 def publico(lista, cambios):
-    """Altas y bajas que manda el CRM (solo datos públicos). Devuelve el resumen; cambia «lista»."""
+    """Altas, bajas y precios que manda el CRM (solo datos públicos). Devuelve el resumen; cambia «lista»."""
     res = {'altas': [], 'bajas': [], 'fuera': []}
+    res['precios'], res['precios_raros'] = poner_precios(lista, cambios.get('precios') or {})
     quitar = {str(r) for r in cambios.get('bajas', [])}
     if quitar:
         antes = {e['ref'] for e in lista}

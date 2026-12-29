@@ -21,3 +21,5 @@ jobs:
         run: python3 test/redes_test.py
       - name: El generador funciona (español e inglés)
         run: python3 tools/generar.py && test -f en/properties/index.html
+      - name: Precios al día y ficheros para portales
+        run: python3 test/portales_test.py
