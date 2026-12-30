@@ -58,6 +58,20 @@ Prueba: `python3 test/portales_test.py`.
 - `sitemap.xml` lleva la fecha real del último cambio de cada ficha (la huella vive en `tools/mapa.json`, no se edita) y todas sus fotos, para Google Imágenes.
 - `tools/avisar.py` avisa a Bing y a los buscadores que comparten IndexNow de lo que cambia, sin cuenta. Google lee el mapa por su cuenta. Prueba: `python3 test/buscadores_test.py`.
 
+## YouTube (preparado el 30/12/2026, apagado)
+
+`tools/redes/youtube.py` sube al canal de Propitae el vídeo del día, el mismo de Instagram y Facebook, uno al día. Si un día hay dos, sube el recorrido. El precio va en la descripción con su fecha, nunca en el título. Lo subido se apunta en `tools/redes/publicado-youtube.json`.
+
+Para encenderlo:
+
+1. Canal de YouTube de Propitae.
+2. Proyecto en Google Cloud con «YouTube Data API v3», aplicación **en producción** (en pruebas la llave caduca a los 7 días) y permisos `youtube.upload` y `youtube.readonly`.
+3. Secretos `YT_CLIENT_ID`, `YT_CLIENT_SECRET` y `YT_REFRESH_TOKEN` en este repositorio.
+4. Acción «Vídeos del día» con la opción `youtube`: dice a qué canal llega la llave, sin subir nada.
+5. En `tools/redes/youtube.json`, el identificador en `canal` y `"encendido": true`. Si la llave es de otro canal, no sube.
+
+Prueba: `python3 test/youtube_test.py`.
+
 ## Publicar un artículo
 
 **Desde el 15/12/2026 los artículos se escriben y aprueban en Escritos** (app.clickia.io/escritos, repositorio `clickia-app`): al publicar, Escritos deja `tools/blog/<slug>.md` aquí y `tools/generar.py` rehace el blog. Voz: `propitae-empresa/marca/voz-articulos.md`. Los pasos a mano de abajo quedan como respaldo.
