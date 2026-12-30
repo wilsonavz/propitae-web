@@ -455,6 +455,14 @@ def comentarios(destino):
         if n and m['created_time'][:10] >= desde:
             u = m['permalink_url']
             lista.append(aviso('facebook', {'id': m['id'], 'permalink': u if u.startswith('http') else 'https://www.facebook.com' + u, 'fecha': m['created_time']}, hecho_de, n, None))
+    # Los consejos piden comentar y en Facebook no se pueden contar: durante una semana se avisa cada día de que hay que mirarlos.
+    # n = días desde que salió, así que lo marcado como contestado vuelve al día siguiente.
+    hoy = datetime.now(MADRID).date()
+    for dia, piezas in leer(HECHO, {}).get('_videos', {}).items():
+        x, dias = piezas.get('consejo', {}), (hoy - datetime.strptime(dia, '%Y-%m-%d').date()).days + 1
+        if 'facebook' in x and 1 <= dias <= 7:
+            m = {'id': x['facebook']['id'].split('_')[-1], 'permalink': 'https://www.facebook.com/' + x['facebook']['id'], 'fecha': dia}
+            lista.append({**aviso('facebook', m, {m['id']: ('consejo', x['ref'])}, dias, None), 'mirar': True})
     guardar(Path(destino), {'cuando': datetime.now(MADRID).isoformat(timespec='minutes'), 'items': sorted(lista, key=lambda x: x['fecha'], reverse=True)})
     print(len(lista), 'publicaciones con comentarios')
     return 0
