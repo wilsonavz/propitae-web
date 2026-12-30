@@ -44,6 +44,8 @@ seguidas = [d for d in range(len(sueltas) - 3) if grupo(sueltas[d]) in map(grupo
 assert not seguidas, 'dos casas del mismo edificio o barrio demasiado seguidas'
 assert all(t not in trios[i + 1:i + 7] for i, t in enumerate(trios)), 'el mismo trío de casas en menos de tres semanas'
 assert all(a != b for a, b in zip(musicas, musicas[1:])) and len(set(musicas)) >= 5, 'la música se repite'
+otro, nuestro = {'username': 'vecina'}, {'username': 'propitae'}
+assert publicar.sin_contestar([otro, {**otro, 'replies': {'data': [nuestro]}}, {**otro, 'replies': {'data': [otro]}}, nuestro], 'propitae') == 2
 todos = [c['id'] for c in json.loads((RAIZ / 'tools/redes/consejos.json').read_text())]
 assert consejos == todos, 'cada consejo sale una vez y después el hueco es de una casa'
 assert publicar.video_toca(datetime.datetime(2027, 1, 4, 7, 10, tzinfo=publicar.MADRID), {}) == (conf['semana'][0][0], '2027-01-04')
