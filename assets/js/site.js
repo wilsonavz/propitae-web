@@ -41,3 +41,35 @@ if (/Android/i.test(navigator.userAgent)) document.documentElement.classList.add
   }
   if (elegido === 'en' || deFuera()) location.replace(enlace.getAttribute('href') + location.search + location.hash);
 })();
+
+// De qué red viene la visita: el mensaje de WhatsApp lo dice («propitae.es (Instagram)») y el CRM lo cuenta.
+// Sale del propio enlace o del navegador de la app; no se guarda nada en el dispositivo.
+(function () {
+  var REDES = { instagram: 'Instagram', facebook: 'Facebook', tiktok: 'TikTok', youtube: 'YouTube', pinterest: 'Pinterest' };
+  function red() {
+    var ua = navigator.userAgent, q = new URLSearchParams(location.search), de = '';
+    if (/Instagram/i.test(ua)) return 'instagram';
+    if (/FBAN|FBAV/.test(ua)) return 'facebook';
+    if (/musical_ly|BytedanceWebview|TikTok/i.test(ua)) return 'tiktok';
+    de = (q.get('utm_source') || '').toLowerCase();
+    if (REDES[de]) return de;
+    try { de = new URL(document.referrer).hostname; } catch (e) { de = ''; }
+    de = (de.match(/(?:^|\.)(instagram|facebook|tiktok|youtube|pinterest)\.[a-z.]+$/) || [])[1];
+    return de || (q.get('fbclid') ? 'facebook' : '');
+  }
+  var de = red();
+  if (!de) return;
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u; try { u = new URL(a.href); } catch (x) { return; }
+    if (u.hostname === 'wa.me' && u.pathname === '/34665288919') {
+      var t = u.searchParams.get('text') || '';
+      var m = '(' + REDES[de] + ')';
+      if (!t || t.indexOf(m) > 0) return;
+      a.href = 'https://wa.me/34665288919?text=' + encodeURIComponent(t.indexOf('propitae.es') < 0 ? t + '\n\n' + m : t.replace('propitae.es', 'propitae.es ' + m));
+    } else if (u.origin === location.origin && a.getAttribute('href').charAt(0) !== '#' && !a.hasAttribute('download') && !/\.[a-z0-9]{2,5}$/i.test(u.pathname) && !u.searchParams.has('utm_source')) {
+      u.searchParams.set('utm_source', de); a.href = u.href;  // sigue sabiéndose en la página siguiente
+    }
+  }, true);
+})();

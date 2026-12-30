@@ -36,6 +36,8 @@ PORTADAS = json.loads((AQUI / 'portadas.json').read_text()) if (AQUI / 'portadas
 WEB = 'propitae.es'
 WHATSAPP = '665 288 919'
 WA_LINK = 'https://wa.me/34665288919'
+# En Facebook el enlace se pulsa: el mensaje ya dice qué casa es y de dónde viene (lo lee propitae-crm, src/conversaciones.js, llegaDe)
+wa_fb = lambda ref: f'{WA_LINK}?text=Me%20interesa%20{ref}%20%28Facebook%29'
 ESTADO_CORTO = {'Como nuevo': 'Como nuevo', 'Reformado': 'Reformado', 'Obra nueva': 'Obra nueva',
                 'Buen estado': 'Buen estado', 'En reforma': 'Se entrega reformado', 'Para reformar': 'Para reformar'}
 
@@ -193,7 +195,7 @@ def textos(f):
     ig = '\n'.join(cuerpo + ['', '¿Quieres verlo? Escríbenos por WhatsApp al ' + WHATSAPP + '.',
                              'Más fotos y todos los datos en propitae.es (enlace en el perfil).', '', ref, '', ' '.join(tags)])
     fb = '\n'.join(cuerpo + ['', 'Más fotos y todos los datos:', f['url'], '',
-                             '¿Quieres verlo? Escríbenos por WhatsApp: ' + WA_LINK, '', ref])
+                             '¿Quieres verlo? Escríbenos por WhatsApp: ' + wa_fb(f['ref']), '', ref])
     tt = '\n'.join([f'{f["nombre"]} · {precio}', ' · '.join(f['datos_largos']), '',
                     'Ficha completa en propitae.es. Escríbenos y te lo enseñamos.', '', ' '.join(tags + ['#casa', '#pisos'])])
     estado = f'{f["nombre"]} · {precio}\n{f["url"]}'

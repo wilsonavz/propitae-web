@@ -43,7 +43,7 @@
   });
   function datos() {
     var ing = Number(val('ingresos')) || 0, adultos = Number(val('adultos')) || 1;
-    var de = (new URLSearchParams(location.search).get('de') || '').toLowerCase();
+    var q = new URLSearchParams(location.search), de = (q.get('de') || q.get('utm_source') || '').toLowerCase();
     return {
       quiere: val('quiere') || 'nose', zona: f.zona.value.trim(),
       adultos: adultos, ninos: Number(val('ninos')) || 0,
