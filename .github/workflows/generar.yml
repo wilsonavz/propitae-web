@@ -15,6 +15,11 @@ on:
   schedule:
     - cron: '30 4 * * 1'   # los lunes, para traer los cambios de la Biblioteca
   workflow_dispatch:
+    inputs:
+      avisar_todo:
+        description: 'Avisar a los buscadores de todas las páginas, no solo de las de hoy'
+        type: boolean
+        default: false
 permissions:
   contents: write
 jobs:
@@ -47,3 +52,5 @@ jobs:
           git config user.email "hola@propitae.es"
           git add -A
           git diff --cached --quiet || (git commit -m "Páginas generadas" && git push)
+      - name: Avisar a los buscadores de lo que ha cambiado hoy (IndexNow)
+        run: sleep 90 && python3 tools/avisar.py ${{ inputs.avisar_todo && '--todo' || '' }}   # se espera a que GitHub publique las páginas

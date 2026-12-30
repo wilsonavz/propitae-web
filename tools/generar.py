@@ -10,7 +10,7 @@ Uso:  python3 tools/generar.py      (dependencias: pip install markdown Pillow)
 Lo ejecuta solo la acción de GitHub al cambiar los datos. Las páginas generadas
 no se editan a mano: se cambian los datos y se vuelve a generar.
 """
-import json, re, html, datetime, pathlib, unicodedata
+import hashlib, json, re, html, datetime, pathlib, unicodedata
 import markdown
 from PIL import Image
 
@@ -562,12 +562,31 @@ ESTATICAS = [('/en/', None), ('/en/buy/', None), ('/en/mortgage/', None), ('/en/
 
 def mapas(inms, arts):
     hay_cat = any(i.get('indexar') for i in inms)
-    urls = [(u, HOY) for u, k in ESTATICAS if not (k == 'cat' and not hay_cat)]
-    urls += [(f"/blog/{a['slug']}/", a['modificado']) for a in arts]
-    urls += [(f"/inmuebles/{i['slug']}/", HOY) for i in inms if i.get('indexar')]
-    urls += [(f"/en/properties/{i['slug']}/", HOY) for i in inms if i.get('indexar')]
-    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<!-- Generado por tools/generar.py: no editar a mano. -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    sm += ''.join(f'  <url><loc>{WEB}{u}</loc><lastmod>{l}</lastmod></url>\n' for u, l in urls) + '</urlset>\n'
+    # Fecha real del último cambio (30/12/2026): antes salía «hoy» en todo y un buscador deja de fiarse. La huella de cada
+    # inmueble y del catálogo vive en tools/mapa.json; las páginas a mano van sin fecha. Cada ficha lleva sus fotos (Google Imágenes).
+    mapa = RAIZ / 'tools/mapa.json'
+    antes = json.loads(mapa.read_text(encoding='utf-8')) if mapa.exists() else {}
+    ahora = {}
+
+    def cambio(clave, dato, primera=None):
+        h = hashlib.sha256(json.dumps(dato, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
+        v = antes.get(clave)
+        ahora[clave] = v if v and v[0] == h else [h, HOY if v or not primera else primera]
+        return ahora[clave][1]
+
+    vivos = [i for i in inms if i.get('indexar')]
+    f_cat = cambio('catalogo', [[i['slug'], i['precio'], i['estado']] for i in vivos])
+    urls = [(u, f_cat if k == 'cat' else None, []) for u, k in ESTATICAS if not (k == 'cat' and not hay_cat)]
+    urls += [(f"/blog/{a['slug']}/", a['modificado'], []) for a in arts]
+    for pre in ('/inmuebles/', '/en/properties/'):
+        for i in vivos:
+            fotos = [f"{WEB}/inmuebles/{i['slug']}/fotos/{f[0]}.webp" for f in i['fotos']]
+            urls.append((f"{pre}{i['slug']}/", cambio(i['slug'], i, i.get('fecha')), fotos))
+    mapa.write_text(json.dumps(ahora, indent=0, sort_keys=True) + '\n', encoding='utf-8')
+    sm = ('<?xml version="1.0" encoding="UTF-8"?>\n<!-- Generado por tools/generar.py: no editar a mano. -->\n'
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n')
+    sm += ''.join(f'  <url><loc>{WEB}{u}</loc>' + (f'<lastmod>{l}</lastmod>' if l else '')
+                  + ''.join(f'<image:image><image:loc>{x}</image:loc></image:image>' for x in fs) + '</url>\n' for u, l, fs in urls) + '</urlset>\n'
     escribir('sitemap.xml', sm)
 
     plantilla = (RAIZ / 'tools/llms-base.md').read_text(encoding='utf-8')
