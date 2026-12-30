@@ -6,16 +6,17 @@
   "entradilla": "Además del precio, hay que contar impuestos y gastos que el banco no financia. Te los explicamos para que llegues a la notaría sin sorpresas.",
   "categoria": "Comprar",
   "autor": "alexandra",
-  "fecha": "2026-11-14",
+  "fecha": "2026-11-14", "modificado": "2026-12-30",
   "claves": ["gastos comprar piso Madrid", "ITP Madrid 2026", "impuesto transmisiones patrimoniales Madrid", "ahorro para comprar casa"],
   "lugares": ["Comunidad de Madrid"],
   "respuesta": "Al comprar una vivienda de segunda mano en la Comunidad de Madrid pagas el <strong>Impuesto de Transmisiones Patrimoniales (6 %)</strong>, más notaría, registro, gestoría y tasación si pides hipoteca. En total, calcula alrededor de un <strong>10 % del precio</strong>. Como el banco suele financiar hasta el 80 %, para comprar necesitas tener ahorrado cerca del 30 %.",
   "faq": [
     ["¿Cuánto es el ITP en Madrid?", "El tipo general es el 6 % sobre el mayor entre el precio y el valor de referencia del Catastro. Para vivienda habitual de hasta 250.000 € hay una bonificación del 10 % de la cuota, con lo que queda en un 5,4 %."],
-    ["¿Va a bajar el ITP en Madrid?", "El proyecto de presupuestos de la Comunidad para 2027 incluye bajarlo al 4 % en la compra de vivienda habitual de segunda mano de menos de 450.000 €. Tiene que aprobarlo la Asamblea de Madrid; si se aprueba a tiempo, se aplicaría desde el 1 de enero de 2027."],
+    ["¿Va a bajar el ITP en Madrid?", "Sí, para menores de 40 años que compren su vivienda habitual de segunda mano hasta 450.000 €: pagarán el 4 %. La Asamblea de Madrid lo aprobó el 18 de diciembre de 2026, con los presupuestos de 2027, y la fecha prevista es el 1 de enero de 2027. Comprueba en la web de la Comunidad que ya está en vigor antes de firmar."],
     ["¿Quién paga la tasación?", "El comprador, cuando pide hipoteca. El banco la necesita para saber cuánto puede prestar."]
   ],
   "fuentes": [
+    ["Herqles · Presupuestos de Madrid para 2027 (18/12/2026)", "https://herqles.com/2026/12/18/ayuso-presupuestos-madrid-2027-asamblea/"],
     ["Rankia · ITP en Madrid 2026: tipo general y bonificación del 10 %", "https://www.rankia.com/blog/mejores-hipotecas/7380608-itp-madrid"],
     ["Qué! · Presupuestos de la Comunidad de Madrid para 2027 y rebaja del ITP", "https://www.que.es/2026/10/28/presupuestos-madrid-2027-record/"],
     ["Ayuntamiento de Madrid · Compraventa de viviendas de segunda mano (Instituto Municipal de Consumo)", "https://www.madrid.es/UnidadesDescentralizadas/Consumo/Publicaciones/TemasInter%C3%A9s/Vivienda_compraventa%20viviendas%20de%20segunda%20mano_v0.pdf"],
@@ -35,7 +36,7 @@ En una vivienda de segunda mano no hay IVA: se paga el **Impuesto de Transmision
 | Compra general de vivienda usada | 6 % |
 | Vivienda habitual de hasta 250.000 € (bonificación del 10 % de la cuota) | 5,4 % efectivo |
 
-**Lo que puede cambiar en 2027.** La Comunidad de Madrid ha incluido en su proyecto de presupuestos una rebaja del ITP al **4 %** para la vivienda habitual de segunda mano de menos de 450.000 €. Si la Asamblea lo aprueba antes de fin de año, se aplicaría desde el 1 de enero de 2027. En un piso de 300.000 €, el impuesto pasaría de 18.000 a 12.000 €. Si estás a punto de firmar, merece la pena tenerlo en cuenta al fijar la fecha de la escritura.
+**Lo que cambia en 2027.** La Asamblea de Madrid aprobó el 18 de diciembre de 2026 una rebaja del ITP al **4 %** para menores de 40 años que compren su vivienda habitual de segunda mano, hasta 450.000 €. La fecha prevista es el 1 de enero de 2027. En un piso de 300.000 €, el impuesto pasa de 18.000 a 12.000 €. Si es tu caso y estás a punto de firmar, comprueba que ya está en vigor antes de fijar la fecha de la escritura.
 
 ## El resto de gastos
 

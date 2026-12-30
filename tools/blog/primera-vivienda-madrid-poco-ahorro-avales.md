@@ -7,7 +7,7 @@
   "categoria": "Hipotecas",
   "autor": "wilson",
   "fecha": "2026-12-16",
-  "modificado": "2026-12-16",
+  "modificado": "2026-12-30",
   "claves": [
     "comprar primera vivienda Madrid sin ahorros",
     "Mi Primera Vivienda Comunidad de Madrid requisitos",
@@ -123,7 +123,7 @@ No te voy a prometer que con el aval el banco diga que sí. El aval cubre el aho
 
 Tampoco es para todo el mundo. Si la cuota del 100 % te deja sin margen, quizá te convenga una casa más barata o esperar un año.
 
-Ojo también con el impuesto. A 16 de diciembre de 2026, la Comunidad tiene en trámite una rebaja del 6 % al 4 % para menores de 40 años en casas de menos de 450.000 €. Mira si está en vigor el día que firmes: en este ejemplo serían 5.000 € menos.
+Ojo también con el impuesto. La Asamblea de Madrid aprobó el 18 de diciembre de 2026 una rebaja del 6 % al 4 % para menores de 40 años en casas de hasta 450.000 €, prevista para el 1 de enero de 2027. Mira si está en vigor el día que firmes: en este ejemplo serían 5.000 € menos.
 
 ## Tres números para esta semana
 
