@@ -23,3 +23,5 @@ jobs:
         run: python3 tools/generar.py && test -f en/properties/index.html
       - name: Ficheros para portales y Pinterest
         run: python3 test/portales_test.py
+      - name: Mapa para buscadores (fechas reales y fotos)
+        run: python3 test/buscadores_test.py

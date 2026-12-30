@@ -53,6 +53,11 @@ Cada página vive en su carpeta como `index.html`, así las direcciones quedan l
 
 Prueba: `python3 test/portales_test.py`.
 
+## Que nos encuentren (desde el 30/12/2026)
+
+- `sitemap.xml` lleva la fecha real del último cambio de cada ficha (la huella vive en `tools/mapa.json`, no se edita) y todas sus fotos, para Google Imágenes.
+- `tools/avisar.py` avisa a Bing y a los buscadores que comparten IndexNow de lo que cambia, sin cuenta. Google lee el mapa por su cuenta. Prueba: `python3 test/buscadores_test.py`.
+
 ## Publicar un artículo
 
 **Desde el 15/12/2026 los artículos se escriben y aprueban en Escritos** (app.clickia.io/escritos, repositorio `clickia-app`): al publicar, Escritos deja `tools/blog/<slug>.md` aquí y `tools/generar.py` rehace el blog. Voz: `propitae-empresa/marca/voz-articulos.md`. Los pasos a mano de abajo quedan como respaldo.
