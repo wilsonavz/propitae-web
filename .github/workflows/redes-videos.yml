@@ -96,7 +96,7 @@ jobs:
           gh release view videos >/dev/null 2>&1 || gh release create videos --title "Vídeos del día" --notes "Los vídeos de cada día, para publicarlos a mano en TikTok desde equipo.propitae.es. Se renuevan solos." --latest=false
           gh release upload videos "$RUNNER_TEMP/$n.mp4" "$RUNNER_TEMP/$n.json" --clobber
           limite=$(date -u -d '7 days ago' +%F)
-          gh release view videos --json assets --jq '.assets[].name' | while read -r a; do
+          gh release view videos --json assets --jq '.assets[].name' | grep '^20' | while read -r a; do
             [ "${a:0:10}" \< "$limite" ] && gh release delete-asset videos "$a" -y || true
           done
       # Instagram solo coge las fotos de una dirección pública: van a la rama «redes-fotos», que se rehace entera cada vez
@@ -126,6 +126,16 @@ jobs:
           BASE_FOTOS: ${{ steps.fotos.outputs.base }}
           META_TOKEN: ${{ secrets.META_TOKEN }}
         run: python3 tools/redes/publicar.py video "$RUNNER_TEMP/video"
+      # Solo enlaces y recuentos (el repositorio es público); lo lee equipo.propitae.es › Revisión de la mañana.
+      - name: Comentarios sin contestar
+        if: always() && !inputs.tiktok && !inputs.ensayo && !inputs.portadas
+        continue-on-error: true
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 tools/redes/publicar.py comentarios "$RUNNER_TEMP/comentarios.json"
+          gh release upload videos "$RUNNER_TEMP/comentarios.json" --clobber
       - name: Apuntar lo publicado
         if: always() && !inputs.tiktok && !inputs.ensayo && (steps.toca.outputs.tipo != '' || inputs.portadas)
         run: |

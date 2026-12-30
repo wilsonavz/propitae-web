@@ -19,6 +19,7 @@ de uso de las redes en España. Horas, qué toca cada día de la semana e interr
   python3 tools/redes/publicar.py video CARPETA    sube la pieza hecha en CARPETA (video.json de redes.py)
   python3 tools/redes/publicar.py ensayo CARPETA   comprueba que Meta acepta las fotos, sin publicar
   python3 tools/redes/publicar.py datos            seguidores, visualizaciones, me gusta y comentarios (solo lee)
+  python3 tools/redes/publicar.py comentarios ARCHIVO  publicaciones con comentarios (enlaces y recuentos), para el aviso de la mañana
 
 La llave va en el secreto META_TOKEN de GitHub (token de usuario del sistema
 de la cartera de Propitae). Nunca en el repositorio.
@@ -326,7 +327,14 @@ def video(carpeta):
         if red in h:
             continue
         try:
-            h[red] = {'id': fn(), 'fecha': datetime.now(MADRID).strftime('%Y-%m-%d %H:%M')}
+            try:
+                pid = fn()
+            except RuntimeError as e:   # 29/12/2026: Instagram rechazó la subida de una historia. Aún no hay nada publicado: se repite una vez
+                if not str(e).startswith('subida:'):
+                    raise
+                print(f'{red}: {e} · segundo intento'); time.sleep(20)
+                pid = fn()
+            h[red] = {'id': pid, 'fecha': datetime.now(MADRID).strftime('%Y-%m-%d %H:%M')}
             print(f'{v["tipo"]} ({v["ref"]}) publicado en {red}')
         except Exception as e:
             fallos.append(f'{red}: {e}')
@@ -409,8 +417,53 @@ def datos():
     return 0
 
 
+# ---------- comentarios ----------
+
+def sin_contestar(comentarios, yo):
+    """Cuántos comentarios de otras personas no tienen todavía una respuesta nuestra."""
+    return sum(1 for c in comentarios if c.get('username') != yo
+               and not any(r.get('username') == yo for r in (c.get('replies') or {}).get('data', [])))
+
+
+def aviso(red, m, hecho_de, n, sin):
+    tipo, ref = hecho_de.get(m['id'], ('', ''))
+    return {'id': red[:2] + m['id'], 'red': red, 'tipo': tipo, 'ref': ref, 'url': m['permalink'], 'fecha': m['fecha'][:10], 'n': n, 'sin': sin}
+
+
+def comentarios(destino):
+    """Publicaciones de los últimos 30 días con comentarios, para avisar en equipo.propitae.es › Revisión de la mañana.
+    El archivo es público: solo enlaces y recuentos, nunca quién escribe ni qué dice. De las fotos y carruseles de Facebook
+    no hay recuento: a la llave le falta el permiso pages_read_user_content."""
+    token = os.environ['META_TOKEN'].strip()
+    pag, ig = cuentas(token)
+    desde = (datetime.now(MADRID) - timedelta(days=30)).strftime('%Y-%m-%d')
+    hecho_de = {x[red]['id']: (tipo, x['ref']) for piezas in leer(HECHO, {}).get('_videos', {}).values() for tipo, x in piezas.items()
+                for red in ('instagram', 'facebook') if red in x}
+    yo = llamar(f'/{ig}?fields=username', token=token)['username']
+    lista = []
+    for m in llamar(f'/{ig}/media?fields=id,permalink,timestamp,comments_count,comments.limit(50){{username,replies{{username}}}}&limit=100', token=token)['data']:
+        if m.get('comments_count') and m['timestamp'][:10] >= desde:
+            vistos = (m.get('comments') or {}).get('data', [])
+            # si Meta no enseña los comentarios, no se sabe cuáles faltan: decide quien lo abre
+            lista.append(aviso('instagram', {**m, 'fecha': m['timestamp']}, hecho_de, m['comments_count'], sin_contestar(vistos, yo) if vistos else None))
+    try:
+        reels = llamar(f'/{pag["id"]}/video_reels?fields=id,permalink_url,created_time,comments.summary(true).limit(0)&limit=50', token=pag['access_token'])['data']
+    except RuntimeError as e:
+        reels = []; print('Facebook:', e)
+    for m in reels:
+        n = m.get('comments', {}).get('summary', {}).get('total_count') or 0
+        if n and m['created_time'][:10] >= desde:
+            u = m['permalink_url']
+            lista.append(aviso('facebook', {'id': m['id'], 'permalink': u if u.startswith('http') else 'https://www.facebook.com' + u, 'fecha': m['created_time']}, hecho_de, n, None))
+    guardar(Path(destino), {'cuando': datetime.now(MADRID).isoformat(timespec='minutes'), 'items': sorted(lista, key=lambda x: x['fecha'], reverse=True)})
+    print(len(lista), 'publicaciones con comentarios')
+    return 0
+
+
 if __name__ == '__main__':
     a = sys.argv[1:]
+    if a and a[0] == 'comentarios':
+        sys.exit(comentarios(a[1]))
     if a and a[0] == 'datos':
         sys.exit(datos())
     if a and a[0] == 'calendario':
