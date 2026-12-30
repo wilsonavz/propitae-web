@@ -36,6 +36,7 @@
     ]
   ],
   "fuentes": [
+    ["BOCM · Ley 12/2026, de 28 de diciembre, de Presupuestos Generales de la Comunidad de Madrid para 2027 (ITP al 4 % para menores de 40 años)", "https://www.bocm.es/bocm-20261229-1"],
     ["Comunidad de Madrid · Mi Primera Vivienda (Orden de 27 de julio de 2026; página actualizada el 10/11/2026)", "https://www.comunidad.madrid/node/73163"],
     ["La Moncloa · Avales ICO para la compra de la primera vivienda", "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/paginas/2024/solicitar-avales-gobierno-ico-vivienda.aspx"],
     ["El Debate · El Gobierno extiende hasta 2027 los avales para vivienda (14/01/2026)", "https://www.eldebate.com/economia/20260114/gobierno-extiende-hasta-2027-avales-vivienda-pesar-solo-20-han-acogido-ellos_373978.html"],
@@ -123,7 +124,7 @@ No te voy a prometer que con el aval el banco diga que sí. El aval cubre el aho
 
 Tampoco es para todo el mundo. Si la cuota del 100 % te deja sin margen, quizá te convenga una casa más barata o esperar un año.
 
-Ojo también con el impuesto. La Asamblea de Madrid aprobó el 18 de diciembre de 2026 una rebaja del 6 % al 4 % para menores de 40 años en casas de hasta 450.000 €, prevista para el 1 de enero de 2027. Mira si está en vigor el día que firmes: en este ejemplo serían 5.000 € menos.
+Ojo también con el impuesto. Desde el 1 de enero de 2027 baja del 6 % al 4 % para menores de 40 años que compren su vivienda habitual de segunda mano por 450.000 € o menos (Ley 12/2026, publicada en el BOCM el 29 de diciembre). Si cumples, en este ejemplo serían 5.000 € menos.
 
 ## Tres números para esta semana
 
