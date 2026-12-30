@@ -50,3 +50,5 @@ Ningún artículo sin foto. Apaisada, ≥ 1.600 px, real y del tema (Unsplash o 
 ## Publicar
 
 Rama nueva, commit de `tools/blog/<slug>.md` y `assets/img/blog/<slug>*`, pull request en `wilsonavz/propitae-web` y, con las comprobaciones en verde y sin conflictos, fusionar a `main` (aprobación automática de Wilson). La Action rehace blog, sitemap y llms.
+
+**Los que prepara el programa** (30/12/2026): el CRM los deja en «Para aprobar» y, al pulsar Publicar, lanza la acción «Artículo del blog» (`tools/articulo.py`), que escribe aquí el `.md`. Sin pull request. Si ya existe `assets/img/blog/<slug>.jpg`, usa esa foto; si no, la de su categoría.

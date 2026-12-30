@@ -1,0 +1,47 @@
+# Artículo del blog (30/12/2026): publica el que Wilson o Alexandra aprueban en la Revisión del día. Lo lanza el Worker del CRM
+# (src/publicar.js) con su dirección y su texto; tools/articulo.py lo comprueba, y «Generar páginas» rehace el blog.
+name: Artículo del blog
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: 'Dirección del artículo: propitae.es/blog/<slug>/'
+        type: string
+        required: true
+      md:
+        description: 'El archivo entero: cabecera JSON, línea --- y texto'
+        type: string
+        required: true
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: articulo
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Comprobar y escribir el artículo
+        env:
+          SLUG: ${{ inputs.slug }}
+          MD: ${{ inputs.md }}
+        run: python3 tools/articulo.py
+      - name: Llevarlo a la web
+        env:
+          SLUG: ${{ inputs.slug }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "propitae-bot"
+          git config user.email "hola@propitae.es"
+          git add tools/blog
+          git diff --cached --quiet && exit 0
+          git commit -m "Blog: $SLUG"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; [ $i = 5 ] && exit 1; sleep $((i * 10)); done
+          gh workflow run generar.yml --ref main
