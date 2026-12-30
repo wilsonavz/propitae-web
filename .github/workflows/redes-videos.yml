@@ -19,6 +19,10 @@ on:
         description: 'Solo para TikTok: rodar este vídeo de hoy y guardarlo, sin publicarlo en Meta (recorrido, cual o adivinanza)'
         type: string
         default: ''
+      youtube:
+        description: 'Solo decir a qué canal de YouTube llega la llave (no sube nada)'
+        type: boolean
+        default: false
       ensayo:
         description: 'Hacer esta pieza (foto, carrusel o consejo) y comprobar que Meta la acepta, sin publicarla'
         type: string
@@ -48,6 +52,13 @@ jobs:
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
         run: python3 tools/redes/publicar.py datos
+      - name: Canal de YouTube
+        if: inputs.youtube
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 tools/redes/youtube.py comprobar
       - name: Portadas de los destacados
         if: inputs.portadas
         env:
@@ -55,7 +66,7 @@ jobs:
         run: python3 tools/redes/publicar.py historias
       - name: ¿Toca alguno?
         id: toca
-        if: ${{ !inputs.portadas && !inputs.datos }}
+        if: ${{ !inputs.portadas && !inputs.datos && !inputs.youtube }}
         env:
           SOLO_TIKTOK: ${{ inputs.tiktok }}
           ENSAYO: ${{ inputs.ensayo }}
@@ -126,6 +137,16 @@ jobs:
           BASE_FOTOS: ${{ steps.fotos.outputs.base }}
           META_TOKEN: ${{ secrets.META_TOKEN }}
         run: python3 tools/redes/publicar.py video "$RUNNER_TEMP/video"
+      # El mismo vídeo, uno al día, en el canal de YouTube. Apagado hasta que tools/redes/youtube.json diga lo contrario.
+      - name: Subir a YouTube
+        id: youtube
+        if: ${{ !cancelled() && steps.toca.outputs.tipo != '' && !inputs.tiktok && !inputs.ensayo }}
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: '[ ! -f "$RUNNER_TEMP/video/video.json" ] || python3 tools/redes/youtube.py subir "$RUNNER_TEMP/video"'
       # Solo enlaces y recuentos (el repositorio es público); lo lee equipo.propitae.es › Revisión de la mañana.
       - name: Comentarios sin contestar
         if: always() && !inputs.tiktok && !inputs.ensayo && !inputs.portadas
@@ -141,7 +162,7 @@ jobs:
         run: |
           git config user.name "propitae-bot"
           git config user.email "hola@propitae.es"
-          git add tools/redes/publicado-meta.json 2>/dev/null || true
+          git add tools/redes/publicado-meta.json tools/redes/publicado-youtube.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "Redes: pieza publicada"
           for i in 1 2 3 4 5; do
@@ -149,3 +170,7 @@ jobs:
             sleep $((i * 10))
           done
           echo "No se pudo guardar lo publicado: apúntalo a mano en tools/redes/publicado-meta.json" && exit 1
+      # Va lo último: que falle YouTube no impide publicar en Meta ni guardar lo publicado, pero se ve.
+      - name: Avisar si YouTube ha fallado
+        if: always() && steps.youtube.outcome == 'failure'
+        run: echo "::error::No se ha subido el vídeo a YouTube. El motivo está en el paso «Subir a YouTube»." && exit 1

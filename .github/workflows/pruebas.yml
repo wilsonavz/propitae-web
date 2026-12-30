@@ -25,3 +25,5 @@ jobs:
         run: python3 test/portales_test.py
       - name: Mapa para buscadores (fechas reales y fotos)
         run: python3 test/buscadores_test.py
+      - name: Vídeo del día en YouTube (sin conectar)
+        run: python3 test/youtube_test.py
